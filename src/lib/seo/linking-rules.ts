@@ -58,9 +58,24 @@ export interface PageNode {
   maxBodyLinks?: number;
 }
 
+/**
+ * Direktlinks der Startseite auf Produktseiten (Ebene 3), die vom Hub-Ebenen-Übersprung
+ * (`skip-hub-level`) ausgenommen sind und das Startseiten-Budget um genau ihre Zahl erweitern.
+ * Begründung: Produktseiten mit hoher Nachfrage, die ohne Startseiten-Link zu schwach verlinkt
+ * sind (Kopfbegriff „begehbarer Kleiderschrank“ 12.100 Suchen im Monat, DataForSEO 29.11.2026).
+ * Setzung Max 29.11.2026. Jede weitere Seite braucht eine eigene Begründung.
+ */
+export const HOME_DEEP_LINKS: { to: string; why: string }[] = [
+  { to: "/einbauschraenke-nach-mass/begehbarer-kleiderschrank-nach-mass/", why: "Kopfbegriff, 12.100 Suchen im Monat" },
+  { to: "/einbauschraenke-nach-mass/kleiderschrank-nach-mass/", why: "Kleiderschrank nach Maß, hohe Nachfrage" },
+  { to: "/einbauschraenke-nach-mass/garderobe-nach-mass/", why: "Garderobe nach Maß, nur im Cluster verlinkt" },
+  { to: "/badmoebel-nach-mass/waschtisch-nach-mass/", why: "Waschtisch nach Maß, nur im Cluster verlinkt" },
+];
+
 export const PAGES: PageNode[] = [
   // Level 0
-  { slug: "/", type: "homepage", silo: "", audience: "neutral", parent: null, built: true, contentModule: "home" },
+  // maxBodyLinks 15 + HOME_DEEP_LINKS: die Direktlinks auf Produktseiten zählen zusätzlich zum Basisbudget (Setzung Max 29.11.2026).
+  { slug: "/", type: "homepage", silo: "", audience: "neutral", parent: null, built: true, contentModule: "home", maxBodyLinks: 15 + HOME_DEEP_LINKS.length },
 
   // Privat silo
   { slug: "/moebel-nach-mass/", type: "pillar-hub", silo: "moebel", audience: "privat", parent: "/", built: true, contentModule: "moebel-nach-mass" },
@@ -453,8 +468,8 @@ export const ANCHORS: Record<string, AnchorSet> = {
     descriptive: ["Schrank in die Nische planen", "Nischenschrank ansehen"],
   },
   "/einbauschraenke-nach-mass/begehbarer-kleiderschrank-nach-mass/": {
-    exact: ["begehbarer Kleiderschrank nach Maß"],
-    partial: ["begehbaren Kleiderschrank nach Maß", "begehbare Ankleide nach Maß", "begehbaren Ankleide nach Maß", "Ankleide nach Maß", "Ankleidezimmer nach Maß", "Schrankraum nach Maß"],
+    exact: ["begehbarer Kleiderschrank"],
+    partial: ["begehbarer Kleiderschrank nach Maß", "begehbaren Kleiderschrank", "begehbaren Kleiderschrank nach Maß", "begehbare Ankleide nach Maß", "begehbaren Ankleide nach Maß", "Ankleide nach Maß", "Ankleidezimmer nach Maß", "Schrankraum nach Maß"],
     brand: ["Fast Systemmöbel Ankleide"],
     descriptive: ["begehbaren Kleiderschrank planen", "Ankleide nach Maß ansehen"],
   },

@@ -50,6 +50,15 @@ export const homeBereiche = {
       title: "Möbel nach Maß für Privatkunden",
       body: "Küche, Schrank, Bad und Wohnbereich – durchgängig geplant, in einer Werkstatt gefertigt und vom eigenen Team montiert.",
       cta: { label: "Alle Möbel nach Maß", href: "/moebel-nach-mass/" },
+      more: {
+        text: "Auch gefragt:",
+        links: [
+          { label: "begehbarer Kleiderschrank", href: "/einbauschraenke-nach-mass/begehbarer-kleiderschrank-nach-mass/" },
+          { label: "Kleiderschrank nach Maß", href: "/einbauschraenke-nach-mass/kleiderschrank-nach-mass/" },
+          { label: "Garderobe nach Maß", href: "/einbauschraenke-nach-mass/garderobe-nach-mass/" },
+          { label: "Waschtisch nach Maß", href: "/badmoebel-nach-mass/waschtisch-nach-mass/" },
+        ],
+      },
       cards: [
         {
           title: "Küchen nach Maß",

@@ -35,6 +35,10 @@ export const NAV_ITEMS: NavItem[] = [
       // stand als einzige Produktseite im Menü und war die einzige mit Sichtbarkeit.
       // Bad und Büro haben noch keine Daten — dort reicht vorerst der Cluster.
       // Die Auswahl wird monatlich anhand der GSC-Daten neu vorgeschlagen.
+      // Erweitert 29.11.2026 (Max): Produktseiten mit hoher Nachfrage, die bis dahin
+      // nur aus ihrem Cluster verlinkt waren, stehen zusätzlich im Menü (begehbarer
+      // Kleiderschrank, Kleiderschrank, Garderobe, Waschtisch, Waschmaschinenschrank).
+      // Regal nach Maß gehört thematisch zu Wohnräume.
       {
         title: "Wohnräume",
         items: [
@@ -43,17 +47,22 @@ export const NAV_ITEMS: NavItem[] = [
           { label: "Küche planen", href: "/kuechen-nach-mass/kueche-planen/" },
           { label: "Küche mit Dachschräge", href: "/kuechen-nach-mass/kueche-mit-dachschraege/" },
           { label: "Badmöbel nach Maß", href: "/badmoebel-nach-mass/" },
+          { label: "Waschtisch nach Maß", href: "/badmoebel-nach-mass/waschtisch-nach-mass/" },
           { label: "Wohnmöbel nach Maß", href: "/wohnmoebel-nach-mass/" },
+          { label: "Regal nach Maß", href: "/wohnmoebel-nach-mass/regal-nach-mass/" },
         ],
       },
       {
         title: "Schränke & Stauraum",
         items: [
           { label: "Einbauschränke nach Maß", href: "/einbauschraenke-nach-mass/" },
+          { label: "Kleiderschrank nach Maß", href: "/einbauschraenke-nach-mass/kleiderschrank-nach-mass/" },
+          { label: "Begehbarer Kleiderschrank", href: "/einbauschraenke-nach-mass/begehbarer-kleiderschrank-nach-mass/" },
           { label: "Schrank für Dachschräge nach Maß", href: "/einbauschraenke-nach-mass/einbauschrank-dachschraege/" },
+          { label: "Garderobe nach Maß", href: "/einbauschraenke-nach-mass/garderobe-nach-mass/" },
           { label: "Schrank unter der Treppe", href: "/einbauschraenke-nach-mass/schrank-unter-treppe/" },
-          { label: "Regal nach Maß", href: "/wohnmoebel-nach-mass/regal-nach-mass/" },
           { label: "Hauswirtschaftsraum nach Maß", href: "/hauswirtschaftsraum/" },
+          { label: "Waschmaschinenschrank", href: "/hauswirtschaftsraum/waschmaschinenschrank-nach-mass/" },
           { label: "Alle Leistungen ansehen →", href: "/leistungen/#privat" },
         ],
       },
