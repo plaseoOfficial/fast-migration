@@ -16,21 +16,25 @@ import {
   bkFormen,
   bkRaumtiefe,
   bkFronten,
+  bkDachschraege,
+  bkDachschraegeGeht,
   bkMaterial,
   bkZonen,
   bkLicht,
+  bkWege,
   bkProcess,
   bkKosten,
   bkTestimonialsHeading,
   bkFaq,
   bkJsonLd,
 } from "@/lib/content/begehbarer-kleiderschrank-nach-mass";
+import { planerPreis } from "@/lib/content/anfrage";
 import { stripJsonLdLinks } from "@/lib/seo/jsonld";
 
 export const metadata: Metadata = {
-  title: "Begehbarer Kleiderschrank nach Maß | Fast Systemmöbel",
+  title: "Begehbarer Kleiderschrank: Maße, Formen und Planung | Fast Systemmöbel",
   description:
-    "Begehbarer Kleiderschrank nach Maß vom Meisterbetrieb in Espelkamp: Ankleide in I-, L- oder U-Form, offen oder mit Fronten. Kostenloses Aufmaß vor Ort.",
+    "Begehbarer Kleiderschrank planen: Raumtiefe rechnen, Form wählen, im Möbelplaner skizzieren oder vom Tischler planen lassen. Kostenloses Aufmaß.",
   alternates: { canonical: "/einbauschraenke-nach-mass/begehbarer-kleiderschrank-nach-mass/" },
   openGraph: {
     images: [
@@ -41,9 +45,9 @@ export const metadata: Metadata = {
         alt: "Fast Systemmöbel – Möbel nach Maß aus dem Meisterbetrieb in Espelkamp",
       },
     ],
-    title: "Begehbarer Kleiderschrank nach Maß | Fast Systemmöbel",
+    title: "Begehbarer Kleiderschrank: Maße, Formen und Planung | Fast Systemmöbel",
     description:
-      "Begehbarer Kleiderschrank nach Maß: Ankleidezimmer in I-, L- oder U-Form, geplant, gefertigt und montiert vom Meisterbetrieb in Espelkamp.",
+      "Begehbarer Kleiderschrank planen: Maße, Formen und Dachschräge, selbst im Möbelplaner skizzieren oder vom Tischler planen lassen. Gefertigt in Espelkamp.",
     url: "/einbauschraenke-nach-mass/begehbarer-kleiderschrank-nach-mass/",
     locale: "de_DE",
     type: "website",
@@ -67,14 +71,18 @@ export default function BegehbarerKleiderschrankNachMassPage() {
         variante="privat"
         seite="Begehbarer Kleiderschrank"
         ueberschrift="Ihren begehbaren Kleiderschrank planen wir bei Ihnen vor Ort"
+        preisZeile={planerPreis("ankleide")}
       />
 
       <SegmentCards {...bkFormen} />
       <SpecTable {...bkRaumtiefe} />
       <SegmentCards {...bkFronten} />
+      <UspHighlight {...bkDachschraege} />
+      <SegmentCards {...bkDachschraegeGeht} />
       <UspHighlight {...bkMaterial} />
       <SegmentCards {...bkZonen} />
       <UspHighlight {...bkLicht} />
+      <SegmentCards {...bkWege} />
       <ProcessSteps {...bkProcess} />
       <SpecTable {...bkKosten} />
       <TestimonialsSection heading={bkTestimonialsHeading} />

@@ -109,6 +109,8 @@ export const PLANER_BEISPIELE = {
     "Eine offene Regalwand in Sandbeige, 3 m breit und 2,50 m hoch, kostet rund 2.200 Euro. Eine Regalwand mit 1,50 × 1,50 m und farbigen Türen liegt bei rund 1.500 Euro.",
   regalwand:
     "Eine offene Regalwand in Sandbeige, 3 m breit und 2,50 m hoch, kostet rund 2.200 Euro.",
+  ankleide:
+    "Eine Schrankwand für die Ankleide, 2,30 m hoch, 3,60 m breit und 60 cm tief, in Eiche, offen mit Einlegeböden, Kleiderstangen und Schubkästen, kostet rund 4.500 Euro. Mit vielen offenen Fächern, Garderobenstange und Schubladen, 2,40 m hoch und 3,60 m breit, in Eiche greige, sind es rund 8.700 Euro. Eine Regalwand in Eiche, 3 m breit und 2,40 m hoch, liegt bei rund 3.600 Euro. Das sind Schrankwände, keine ganze Ankleide. Der Preis hängt auch vom Dekor ab.",
 } as const;
 
 export type PlanerBeispiel = keyof typeof PLANER_BEISPIELE;
