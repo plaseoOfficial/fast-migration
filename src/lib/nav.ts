@@ -35,6 +35,10 @@ export const NAV_ITEMS: NavItem[] = [
       // stand als einzige Produktseite im Menü und war die einzige mit Sichtbarkeit.
       // Bad und Büro haben noch keine Daten — dort reicht vorerst der Cluster.
       // Die Auswahl wird monatlich anhand der GSC-Daten neu vorgeschlagen.
+      // Erweitert 29.11.2026 (Max): Produktseiten mit hoher Nachfrage, die bis dahin
+      // nur aus ihrem Cluster verlinkt waren, stehen zusätzlich im Menü (begehbarer
+      // Kleiderschrank, Kleiderschrank, Garderobe, Waschtisch, Waschmaschinenschrank).
+      // Regal nach Maß gehört thematisch zu Wohnräume.
       {
         title: "Wohnräume",
         items: [
