@@ -32,6 +32,7 @@ import {
   FOOTER_ALLOWED_TYPES,
   MAX_BRIDGES_PER_PAGE,
   MIN_INBOUND,
+  HOME_DEEP_LINKS,
   bridgeBetween,
   EXTERNAL_SOURCE_ALLOWLIST,
   MAX_EXTERNAL_PER_PAGE,
@@ -434,7 +435,7 @@ async function main() {
       }
       // Geschwister unter demselben Cluster sind kein Ebenen-Sprung: Ein Ratgeber
       // (Ebene 3) verlinkt seine Produktseiten (Ebene 3) — das ist sogar sein MUSS.
-      if (rule.darfNicht.includes("skip-hub-level") && ["product", "cluster-article", "ratgeber-pillar"].includes(t.type) && t.parent !== node.slug && t.parent !== node.parent) {
+      if (rule.darfNicht.includes("skip-hub-level") && ["product", "cluster-article", "ratgeber-pillar"].includes(t.type) && t.parent !== node.slug && t.parent !== node.parent && !(node.slug === "/" && HOME_DEEP_LINKS.some((d) => d.to === t.slug))) {
         add("Warnung", "darf-nicht", `${node.slug}: Hub-Ebenen-Übersprung → \`${t.slug}\` (Ebene 3). Über den Cluster-Pillar verlinken.`, loc(l));
       }
       if (rule.darfNicht.includes("cross-silo") && isCrossSilo(node, t) && !bridgeBetween(node.slug, t.slug)) {

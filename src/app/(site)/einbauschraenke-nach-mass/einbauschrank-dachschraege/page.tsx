@@ -61,7 +61,7 @@ export const metadata: Metadata = {
  * Silo-konforme Karten für MnmWeitereLeistungen: kein Cross-Silo in den Gewerbe-
  * Bereich (internal-linking.md Silo-Integrität). Der keyword-reiche Up-Link zeigt
  * auf den Cluster-Pillar /einbauschraenke-nach-mass/ (parent), dazu die Schwester
- * /einbauschraenke-nach-mass/garderobe-nach-mass/ und der Trust-Link /referenzen/. /kontakt/ und /moebelplaner/
+ * /einbauschraenke-nach-mass/begehbarer-kleiderschrank-nach-mass/ und der Trust-Link /referenzen/. /kontakt/ und /moebelplaner/
  * werden über IntroStats, den Anfrageblock (Möbelplaner-Zeile) und die
  * FaqSection verlinkt (Conversion-MUSS, wie beim Pillar).
  */
@@ -76,11 +76,11 @@ const WEITERE_LEISTUNGEN_CARDS: ServiceCard[] = [
   },
   {
     icon: "/images/2024/03/interior-design-white-icons-22.svg",
-    title: "Garderobe nach Maß",
+    title: "Begehbarer Kleiderschrank",
     description:
-      "Läuft der Flur unter die Schräge, planen wir die Garderobe nach demselben Prinzip: Fronten und Fächer folgen dem Winkel, Jacken und Schuhe finden ihren festen Platz.",
-    href: "/einbauschraenke-nach-mass/garderobe-nach-mass/",
-    moreLabel: "Flurgarderobe nach Maß",
+      "Ein ganzer Ankleidebereich unter dem Dach: Stangen, wo der Raum hoch ist, Fächer und Auszüge in den niedrigen Zonen.",
+    href: "/einbauschraenke-nach-mass/begehbarer-kleiderschrank-nach-mass/",
+    moreLabel: "Begehbaren Kleiderschrank ansehen",
   },
   {
     icon: "/images/2024/03/interior-design-white-icons-07.svg",

@@ -160,7 +160,7 @@ export const dachTypische = {
     {
       title: "Begehbare Ankleide unterm Dach",
       description:
-        "Ein ganzer Ankleidebereich, geplant um Ihre Wege und die Höhen der Schräge, bis in die niedrigen Seiten hinein.",
+        "Ein ganzer Ankleidebereich, geplant um Ihre Wege und die Höhen der Schräge, bis in die niedrigen Seiten hinein. Mehr dazu beim [begehbaren Kleiderschrank](/einbauschraenke-nach-mass/begehbarer-kleiderschrank-nach-mass/).",
     },
     {
       title: "Ausziehbare Elemente für die tiefe Schräge",
