@@ -234,7 +234,7 @@
       "check": "canonical",
       "message": "`/leistungen/#privat` → kanonisch `/leistungen/` (Trailing-Slash, vermeidet Redirect-Hop).",
       "file": "src/lib/nav.ts",
-      "line": 62,
+      "line": 66,
       "href": "/leistungen/#privat"
     },
     {
@@ -242,7 +242,7 @@
       "check": "canonical",
       "message": "`/leistungen/#gewerbe` → kanonisch `/leistungen/` (Trailing-Slash, vermeidet Redirect-Hop).",
       "file": "src/lib/nav.ts",
-      "line": 93,
+      "line": 97,
       "href": "/leistungen/#gewerbe"
     },
     {

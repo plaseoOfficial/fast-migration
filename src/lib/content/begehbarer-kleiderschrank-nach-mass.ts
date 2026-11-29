@@ -36,7 +36,7 @@ export const bkHero = {
     "Begehbare Ankleide nach Maß in Weiß mit offenen Regalfächern, Schubladen, Kleiderstangen und Ablage, beleuchtet von Deckenspots",
   title: "Begehbarer Kleiderschrank nach Maß planen",
   intro:
-    "Ein begehbarer Kleiderschrank nach Maß, auch Ankleidezimmer, begehbarer Schrank oder Walk-in-Closet genannt, macht aus einem Raum oder einem Teil davon einen Schrank: die Kammer, den Bereich hinter dem Bett, die Zone unter der Schräge. Wir planen ihn nach Ihrer Garderobe und Ihrem Grundriss und bauen ihn in unserer Werkstatt in Espelkamp. Montiert wird er von unserem eigenen Team. Das Aufmaß vor Ort ist kostenlos.",
+    "Ein begehbarer Kleiderschrank macht aus einem Raum oder einem Teil davon einen Schrank: die Kammer, den Bereich hinter dem Bett, die Zone unter der Schräge. Wir planen ihn nach Ihrer Garderobe und Ihrem Grundriss und bauen ihn in unserer Werkstatt in Espelkamp. Montiert wird er von unserem eigenen Team. Das Aufmaß vor Ort ist kostenlos.",
   breadcrumb: [
     { label: "Fast Systemmöbel", href: "/" },
     { label: "Möbel nach Maß", href: "/moebel-nach-mass/" },
@@ -87,7 +87,7 @@ export const bkFormen = {
 export const bkRaumtiefe = {
   heading: "Maße und Platzbedarf: Reicht mein Raum?",
   intro:
-    "So rechnen Sie selbst nach: Eine Schrankzeile mit Kleiderbügeln braucht rund 60 cm Tiefe, der Gang davor mindestens 90 cm. Diesen Wert leiten wir aus [DIN 18040-2 (nullbarriere.de)](https://nullbarriere.de/din18040-2-wohnraum-schlafraum.htm) ab: Für barrierefreies Wohnen fordert sie mindestens 90 cm Bewegungsfläche vor Möbeln, rollstuhlgerecht 150 cm. Eine Ankleide-Norm ist das nicht. Auch ein kleiner Raum kann reichen: Für eine I-Form genügen rund 1,50 m Raumtiefe. Genaue Maße klären wir beim kostenlosen Aufmaß.",
+    "So rechnen Sie selbst nach: Eine Schrankzeile mit Kleiderbügeln braucht rund 60 cm Tiefe, der Gang davor mindestens 90 cm. Diesen Wert leiten wir aus [DIN 18040-2 (nullbarriere.de)](https://nullbarriere.de/din18040-2-wohnraum-schlafraum.htm) ab: Für barrierefreies Wohnen fordert sie mindestens 90 cm Bewegungsfläche vor Möbeln, rollstuhlgerecht 150 cm. Eine Ankleide-Norm ist das nicht. Genaue Maße klären wir beim kostenlosen Aufmaß.",
   firstColLabel: "Form",
   columns: ["So rechnen Sie", "Raumtiefe rund"],
   highlightColumn: 1,
@@ -177,7 +177,7 @@ export const bkDachschraegeGeht = {
  */
 export const bkWege = {
   heading: "Ankleide selbst skizzieren oder planen lassen",
-  intro: "Zum begehbaren Kleiderschrank führen zwei Wege. Beide enden im persönlichen Gespräch mit Andreas Fast und seinem Team.",
+  intro: "Sie können selbst im Möbelplaner anfangen oder den ganzen Raum gleich von uns planen lassen.",
   segments: [
     {
       title: "Selbst skizzieren im Möbelplaner",
@@ -185,7 +185,7 @@ export const bkWege = {
     },
     {
       title: "Vom Tischler planen lassen",
-      body: "Sie schildern uns Raum und Garderobe, am Telefon oder bei Ihnen zu Hause. Wir messen kostenlos auf und planen das Ankleidezimmer als Ganzes in 3D. Form, Zonen und Fronten sehen Sie vorab und sagen uns, was wir ändern sollen.",
+      body: "Sie schildern uns Raum und Garderobe, am Telefon oder bei Ihnen zu Hause. Wir messen kostenlos auf und planen das ganze Ankleidezimmer, mit allen Wänden, Ecken und Schrägen. Das ist der richtige Weg für eine L- oder U-Form, eine Insel oder einen Raum unter dem Dach.",
     },
     {
       title: "Beide Wege enden im Gespräch",
@@ -212,7 +212,7 @@ export const bkProcess = {
 export const bkKosten = {
   heading: "Was den Preis einer Ankleide bestimmt",
   intro:
-    "Was eine Ankleide kostet, hängt an Ihrem Raum und an Ihrer Ausstattung. Einen Pauschalpreis gibt es bei uns deshalb nicht. Zur Orientierung aus unserem Möbelplaner (Stand November 2026): Eine Schrankwand für die Ankleide, 2,30 m hoch, 3,60 m breit und 60 cm tief, in Eiche-Dekor, offen mit Einlegeböden, Kleiderstangen und Schubkästen, kostet rund 4.500 Euro. Mit vielen offenen Fächern, Garderobenstange und Schubladen, 2,40 m hoch und 3,60 m breit, in Dekor Eiche greige, sind es rund 8.700 Euro. Eine Regalwand in Eiche-Dekor, 3 m breit und 2,40 m hoch, liegt bei rund 3.600 Euro. Das sind Schrankwände, keine ganze Ankleide. Der Preis hängt auch vom Dekor ab. Das ist der Möbelpreis inkl. MwSt., Lieferung und Montage kommen dazu. Den Preis für Ihre Ankleide nennen wir nach dem kostenlosen Aufmaß. Diese sechs Punkte bewegen ihn. Wie sich die Kosten zusammensetzen, erklärt der [Ratgeber zu den Einbauschrank-Kosten](/einbauschraenke-nach-mass/einbauschrank-kosten/).",
+    "Was eine Ankleide kostet, hängt an Ihrem Raum und an Ihrer Ausstattung. Einen Pauschalpreis gibt es bei uns deshalb nicht. Zur Orientierung drei Schrankwände aus unserem Möbelplaner (Stand November 2026): Eine Regalwand in Eiche-Dekor, 3 m breit und 2,40 m hoch, kostet rund 3.600 Euro. Eine offene Schrankwand in Eiche-Dekor mit Einlegeböden, Kleiderstangen und Schubkästen, 3,60 m breit, 2,30 m hoch und 60 cm tief, kostet rund 4.500 Euro. Mit vielen offenen Fächern, Garderobenstange und Schubladen im Dekor Eiche greige, 3,60 m breit und 2,40 m hoch, sind es rund 8.700 Euro. Das sind Möbelpreise inkl. MwSt. für jeweils eine Wand, Lieferung und Montage kommen dazu. Den Preis für Ihre ganze Ankleide nennen wir nach dem kostenlosen Aufmaß. Diese sechs Punkte bewegen ihn. Wie sich die Kosten zusammensetzen, erklärt der [Ratgeber zu den Einbauschrank-Kosten](/einbauschraenke-nach-mass/einbauschrank-kosten/).",
   firstColLabel: "Kostentreiber",
   columns: ["Was ihn beeinflusst"],
   highlightColumn: 0,
@@ -233,10 +233,10 @@ export const bkFaq = {
   items: [
     { question: "Kann ich aus einem Abstellraum oder einer Kammer eine Ankleide machen?", answer: "Ja, wenn die Raumtiefe für Schrankzeile und Gang reicht. Achten Sie auf die Tür: Schlägt sie nach innen auf, nimmt sie Stauraum weg. Und überlegen Sie vorher, wo Staubsauger, Getränkekisten und Vorräte künftig stehen, die heute in der Kammer lagern." },
     { question: "Geht ein begehbarer Kleiderschrank auch mit Schiebetüren?", answer: "Ja. Schiebetüren eignen sich an der Schrankzeile und als Abschluss der Ankleide zum Schlafzimmer. Sie brauchen keinen Schwenkbereich, der Gang bleibt frei. Dafür ist immer nur ein Teil der Front offen. Mit Spiegel belegt, ersetzt eine Schiebetür den Standspiegel. Welche Lösung passt, klären wir beim Aufmaß." },
-    { question: "Geht ein begehbarer Kleiderschrank auch in einem kleinen Schlafzimmer?", answer: "Ja, wenn neben der Schrankzeile ein Gang bleibt. Für eine I-Form rechnen wir mit rund 1,50 m Raumtiefe, siehe die Tabelle oben. Ohne eigenen Raum trennt eine Schrankwand hinter dem Bett einen Bereich ab, ein seitlicher Durchgang führt dorthin. Schiebetüren helfen in kleinen Räumen, weil sie keinen Platz zum Aufschwenken brauchen." },
+    { question: "Geht ein begehbarer Kleiderschrank auch in einem kleinen Schlafzimmer?", answer: "Ja. Für eine Schrankzeile mit Gang davor reichen rund 1,50 m Raumtiefe. Gibt es keine Kammer, trennt eine Schrankwand hinter dem Bett einen Bereich ab, mit einem seitlichen Durchgang." },
     { question: "Lohnt sich Maßanfertigung gegenüber einem Systemschrank wie Pax?", answer: "In einem glatten, rechtwinkligen Raum kann ein Systemschrank reichen. Er arbeitet mit festen Rastermaßen, Lücken zu Wand und Decke schließen Blenden. Nach Maß lohnt es sich, sobald Ecken, Schrägen, Nischen oder Türen die Planung bestimmen oder die Aufteilung genau zu Ihrer Garderobe passen soll." },
-    { question: "Was kostet ein begehbarer Kleiderschrank nach Maß?", answer: "Einen Festpreis nennen wir nicht, weil jede Ankleide nach Raum und Ausstattung anders ausfällt. Zur Orientierung aus unserem Möbelplaner (Stand November 2026): Eine Schrankwand für die Ankleide, 2,30 m hoch, 3,60 m breit und 60 cm tief, in Eiche-Dekor, offen mit Einlegeböden, Kleiderstangen und Schubkästen, kostet rund 4.500 Euro. Mit vielen offenen Fächern, Garderobenstange und Schubladen, 2,40 m hoch und 3,60 m breit, in Dekor Eiche greige, sind es rund 8.700 Euro. Eine Regalwand in Eiche-Dekor, 3 m breit und 2,40 m hoch, liegt bei rund 3.600 Euro. Das sind Schrankwände, keine ganze Ankleide. Der Preis hängt auch vom Dekor ab. Das ist der Möbelpreis inkl. MwSt., Lieferung und Montage kommen dazu. Nach dem kostenlosen Aufmaß erhalten Sie ein individuelles Angebot für Möbel und Montage. Als Privatkunde können Sie die Ankleide auf Wunsch auch finanzieren." },
-    { question: "Kann ich meine Ankleide online im Möbelplaner planen?", answer: "Zum Teil. Im Möbelplaner finden Sie unter „Ankleideraum“ Vorlagen für Schrankwände. Sie passen Maße und Dekor an und sehen den Möbelpreis. Der Planer zeigt einzelne Schrankwände, keinen ganzen Raum. Eine L- oder U-Form mit Insel planen wir nach dem kostenlosen Aufmaß als Ganzes in 3D. Ihre Skizze aus dem Planer können Sie uns als Anfrage senden." },
+    { question: "Was kostet ein begehbarer Kleiderschrank nach Maß?", answer: "Einen Festpreis nennen wir nicht, weil jede Ankleide nach Raum und Ausstattung anders ausfällt. Zur Orientierung: Eine einzelne Schrankwand für die Ankleide kostet in unseren Beispielen aus dem Möbelplaner rund 3.600 bis 8.700 Euro, je nach Breite, Ausstattung und Dekor (Möbelpreis inkl. MwSt., Stand November 2026, ohne Lieferung und Montage). Nach dem kostenlosen Aufmaß erhalten Sie ein individuelles Angebot für Möbel und Montage. Als Privatkunde können Sie die Ankleide auf Wunsch auch finanzieren." },
+    { question: "Kann ich meine Ankleide online im Möbelplaner planen?", answer: "Zum Teil. Der Möbelplaner zeigt unter „Ankleideraum“ einzelne Schrankwände mit Möbelpreis, aber keinen ganzen Raum. Eine Wand können Sie dort skizzieren und uns als Anfrage senden. Den ganzen Raum, auch eine L- oder U-Form mit Insel, planen wir nach dem kostenlosen Aufmaß in 3D." },
     { question: "Muss ich vor dem Aufmaß selbst messen?", answer: "Nein. Das genaue Maß nehmen wir beim kostenlosen Aufmaß vor Ort. Fürs erste Gespräch hilft eine grobe Raumskizze mit Tür und Fenster. Dazu ein paar Fotos und eine Vorstellung, wie viel Lang- und Kurzhang Sie brauchen. Damit können wir schon eine passende Form vorschlagen." },
     { question: "Bis wohin kommen Sie zum Aufmaß und zur Montage?", answer: "Aufmaß und Montage übernimmt immer unser eigenes Team, deutschlandweit auf Anfrage. Zu Hause sind wir rund um Espelkamp, etwa in Minden, Lübbecke, Bielefeld und Osnabrück. Ob und wann wir bei Ihnen einbauen, klären wir im ersten Gespräch, gern am Telefon unter 05771 9138312." },
   ],
