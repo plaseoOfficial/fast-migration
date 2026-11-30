@@ -181,3 +181,41 @@ curl -s -X POST "${NEXT_PUBLIC_MATOMO_URL}index.php" \
   eintragen. Kein weiterer Code nötig.
 - **Ohne `NEXT_PUBLIC_MATOMO_URL` / `_SITE_ID` passiert nichts** (No-op) — lokale
   Entwicklung und Builds bleiben sauber.
+
+## 6. PostHog (seit 30.11.2026): wo steigen Besucher vor der Anfrage aus?
+
+Matomo zählt Leads. PostHog soll zeigen, **warum es nicht mehr sind**: Trichter,
+Heatmaps, Scrolltiefe, tote Klicks, Formularabbrüche. Projekt „Fast Systemmöbel“
+(ID 375963) in der EU-Cloud, Organisation plaseo. Code: `src/lib/posthog.ts`
+(Start, Warteschlange), `src/components/PostHogAnalytics.tsx` (Trichter),
+`src/lib/kanal.ts` (Herkunft).
+
+**Cookielos** (`cookieless_mode: "always"`, im Projekt „Cookieless server hash
+mode“ = stateful): keine Cookies, kein Local/Session Storage, kein Banner. Folge:
+**keine Sitzungsaufnahmen** (posthog-js braucht dafür eine Sitzungs-ID im Browser).
+Wer Aufnahmen will, braucht einen Einwilligungsbanner und `cookieless_mode: "on_reject"`.
+
+Gleiche Regeln wie Matomo (`src/lib/tracking-erlaubt.ts`): nur Live-Domain,
+`?notrack=1` meldet beide ab, `/library` wird verworfen. posthog-js wird erst nach
+dem ersten Rendern als eigener Chunk geladen.
+
+### Was ankommt
+
+| Event | Woher | Props |
+|---|---|---|
+| `$pageview`, `$pageleave` | posthog-js | `$pageleave` trägt die Scrolltiefe (`$prev_pageview_max_scroll_percentage`) |
+| `$autocapture`, `$rageclick`, `$dead_click`, Heatmap-Daten | posthog-js | Klickziel, Text des Elements, nie Eingaben |
+| alle Events aus §2 | `trackEvent` | dieselben Props wie für Vercel plus `kategorie` |
+| `Anfrageblock gesehen` | Trichter | `seite`, `variante`; einmal je Seitenaufruf, wenn 30 % von `#anfrage` sichtbar sind |
+| `Formular begonnen` | Trichter | `formular` (`anfrageblock-<variante>` oder `kontaktseite`), `seite`, `erstes_feld` |
+| `Formular abgebrochen` | Trichter | `formular`, `seite`, `letztes_feld`, `felder_ausgefuellt`; beim Verlassen der Seite/Route oder Wegwischen der App, wenn begonnen und nicht gesendet |
+
+An jedem Event hängen zusätzlich `kanal` (google-ads, google-organisch,
+bing-organisch, suche-sonstige, ki, gbp, social, meta, verweis, direkt, intern,
+moebelplaner), `einstieg` (erste Seite des Besuchs) und `geraet` (handy, tablet,
+desktop). Neue Kanäle in `src/lib/kanal.ts` ergänzen.
+
+Ein Abbruch wird beim Wegwechseln vom Tab schon gemeldet, auch wenn der Besucher
+zurückkommt und doch absendet. Für Quoten deshalb den Trichter bis
+`Kontaktformular gesendet` nehmen; `Formular abgebrochen` dient nur der Frage,
+**an welchem Feld** aufgehört wurde.

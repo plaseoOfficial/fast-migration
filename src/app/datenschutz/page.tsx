@@ -85,7 +85,7 @@ export default function DatenschutzPage() {
       <p>
         Beim Besuch dieser Website kann Ihr Surf-Verhalten statistisch ausgewertet werden. Das
         geschieht vor allem mit Cookies und mit Analyseprogrammen. Wir setzen hierfür Matomo
-        (selbst gehostet) sowie Google Analytics ein. Diese Analyse erfolgt nur mit Ihrer
+        (selbst gehostet), PostHog sowie Google Analytics ein. Diese Analyse erfolgt nur mit Ihrer
         Einwilligung.
       </p>
       <p>
@@ -503,6 +503,43 @@ export default function DatenschutzPage() {
         Die Speicherung von Matomo-Cookies und der Einsatz dieses Analyse-Tools erfolgen auf
         Grundlage Ihrer Einwilligung (Art. 6 Abs. 1 lit. a DSGVO und § 25 Abs. 1 TTDSG). Die
         Einwilligung ist jederzeit widerrufbar.
+      </p>
+
+      <h3>PostHog</h3>
+      <p>
+        Diese Website nutzt den Analysedienst PostHog. Anbieter ist die PostHog Inc., 2261 Market
+        Street #4008, San Francisco, CA 94114, USA. Wir nutzen die EU-Cloud von PostHog; die Daten
+        werden auf Servern in Frankfurt am Main (Deutschland) verarbeitet.
+      </p>
+      <p>
+        PostHog läuft auf dieser Website ohne Cookies und ohne Speicherung im Browser (kein Local
+        Storage, kein Session Storage). Es werden keine Informationen auf Ihrem Endgerät abgelegt
+        oder ausgelesen. Damit Besuche zusammengefasst werden können, bildet PostHog auf seinen
+        Servern aus IP-Adresse, Browserkennung und einem täglich wechselnden Zufallswert einen
+        Hashwert, der nach spätestens einem Tag nicht mehr zugeordnet werden kann. Die IP-Adresse
+        selbst wird nicht gespeichert. Sitzungsaufzeichnungen finden nicht statt.
+      </p>
+      <p>
+        Erfasst werden aufgerufene Seiten, Herkunft des Besuchs (z. B. Suchmaschine oder
+        Kampagnenparameter), Gerätetyp, Browser, Scrolltiefe, Klicks auf Seitenelemente sowie, ob ein
+        Anfrageformular begonnen und abgeschickt wurde. Inhalte, die Sie in Formulare eingeben, werden
+        nicht an PostHog übermittelt. Wir nutzen diese Auswertung, um zu verstehen, an welcher Stelle
+        unsere Seiten Fragen offenlassen, und die Website zu verbessern.
+      </p>
+      <p>
+        Rechtsgrundlage ist unser berechtigtes Interesse an der Analyse und Verbesserung unseres
+        Webangebots (Art. 6 Abs. 1 lit. f DSGVO). Da keine Informationen auf Ihrem Endgerät
+        gespeichert oder ausgelesen werden, ist keine Einwilligung nach § 25 Abs. 1 TDDDG
+        erforderlich. Sie können der Verarbeitung jederzeit widersprechen; eine kurze Nachricht an
+        uns genügt.
+      </p>
+      <p>
+        Mit PostHog haben wir einen Vertrag zur Auftragsverarbeitung geschlossen. Für einen möglichen
+        Zugriff aus den USA gelten die Standardvertragsklauseln der EU-Kommission. Details:{" "}
+        <a href="https://posthog.com/privacy" target="_blank" rel="noopener noreferrer">
+          https://posthog.com/privacy
+        </a>
+        .
       </p>
 
       <h3>Google Analytics</h3>

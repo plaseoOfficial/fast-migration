@@ -3,6 +3,7 @@ import { Poppins, Urbanist, Open_Sans } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { AnalyticsEvents } from "@/components/AnalyticsEvents";
 import { MatomoAnalytics } from "@/components/MatomoAnalytics";
+import { PostHogAnalytics } from "@/components/PostHogAnalytics";
 import { SITE_URL } from "@/lib/content";
 import { SmoothScroll } from "@/components/SmoothScroll";
 import "lenis/dist/lenis.css";
@@ -68,6 +69,7 @@ export default function RootLayout({
         <Analytics />
         <AnalyticsEvents />
         <MatomoAnalytics />
+        <PostHogAnalytics />
       </body>
     </html>
   );
