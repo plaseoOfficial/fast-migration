@@ -1,4 +1,5 @@
 import { track } from "@vercel/analytics";
+import { phCapture } from "@/lib/posthog";
 
 declare global {
   interface Window {
@@ -8,6 +9,9 @@ declare global {
 }
 
 type EventWert = string | number | boolean | null;
+
+/** Fenster-Event nach erfolgreichem Absenden, damit der PostHog-Trichter das Formular nicht als Abbruch meldet. */
+export const ANFRAGE_GESENDET = "fast:anfrage-gesendet";
 type EventProps = Record<string, EventWert>;
 
 /**
@@ -43,8 +47,8 @@ const MATOMO_KATEGORIE: Record<string, string> = {
 const NAME_KEYS = ["label", "netzwerk", "frage", "ziel", "seite"] as const;
 
 /**
- * Zentrales Event-Tracking: feuert denselben Event an Vercel Analytics UND an
- * Matomo (cookieless). Eine Signatur — beide Systeme bleiben automatisch synchron.
+ * Zentrales Event-Tracking: feuert denselben Event an Vercel Analytics, Matomo und
+ * PostHog (beide cookieless). Eine Signatur, alle Systeme bleiben automatisch synchron.
  *
  * Signaturgleich zum bisherigen `track` aus @vercel/analytics, daher ein
  * 1:1-Ersatz an den bestehenden Aufrufstellen.
@@ -53,8 +57,13 @@ export function trackEvent(aktion: string, props?: EventProps): void {
   // 1) Vercel Analytics — unverändertes Verhalten wie zuvor.
   track(aktion, props);
 
-  // 2) Matomo — trackEvent(category, action, [name]).
   if (typeof window === "undefined") return;
+
+  // 2) PostHog — gleicher Name, Props unverändert (dort filterbar statt in einen Namen gepresst).
+  phCapture(aktion, { ...props, kategorie: MATOMO_KATEGORIE[aktion] ?? "Interaktion" });
+  if (aktion === "Kontaktformular gesendet") window.dispatchEvent(new Event(ANFRAGE_GESENDET));
+
+  // 3) Matomo — trackEvent(category, action, [name]).
   const _paq = (window._paq = window._paq ?? []);
   const kategorie = MATOMO_KATEGORIE[aktion] ?? "Interaktion";
 

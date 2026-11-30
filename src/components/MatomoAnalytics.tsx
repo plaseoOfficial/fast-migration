@@ -2,6 +2,7 @@
 
 import { usePathname } from "next/navigation";
 import { useEffect, useRef } from "react";
+import { trackingErlaubt } from "@/lib/tracking-erlaubt";
 
 /**
  * Matomo-Server: seit 26.11.2026 selbst gehostet (analytics.sideboost.de, Hetzner Nürnberg, betrieben
@@ -17,28 +18,6 @@ const SITE_ID = process.env.NEXT_PUBLIC_MATOMO_SITE_ID;
  * auf Safari/iOS Testwerte in localStorage. Die Daten gehen weiter an die Cloud (setTrackerUrl).
  */
 const MATOMO_SKRIPT = "/matomo/matomo-5.14.0.js";
-
-/** Nur die Live-Domain zählt. localhost, Vercel-Vorschauen und Spiegel bleiben draußen. */
-const LIVE_HOSTS = ["www.fast-systemmoebel.de", "fast-systemmoebel.de"];
-
-/**
- * Eigene Besuche abmelden: einmal `?notrack=1` aufrufen setzt den Merker auf diesem
- * Gerät/Browser, `?notrack=0` hebt ihn wieder auf. Er liegt nur dort, wo ihn jemand
- * selbst gesetzt hat; normale Besucher bekommen nichts gespeichert.
- */
-const OPT_OUT_KEY = "fast-kein-tracking";
-
-function trackingErlaubt(): boolean {
-  if (!LIVE_HOSTS.includes(window.location.hostname)) return false;
-  try {
-    const notrack = new URLSearchParams(window.location.search).get("notrack");
-    if (notrack === "1") localStorage.setItem(OPT_OUT_KEY, "1");
-    if (notrack === "0") localStorage.removeItem(OPT_OUT_KEY);
-    return localStorage.getItem(OPT_OUT_KEY) !== "1";
-  } catch {
-    return true; // localStorage gesperrt (z. B. privater Modus) → normal zählen
-  }
-}
 
 /**
  * Lädt Matomo cookieless (kein Consent-Banner nötig, IP wird anonymisiert) und
