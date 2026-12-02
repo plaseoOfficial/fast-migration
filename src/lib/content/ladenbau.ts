@@ -197,6 +197,7 @@ export const ladenTypische = {
  * Tiefe-/Entity-Fläche (Branchen-Begriffe aus der WDF·IDF-Liste). BEWUSST OHNE
  * Links auf die Geschwister-Cluster: internal-linking.md §"Silo integrity"
  * verbietet Cluster→Cluster lateral; die Verteilung läuft über den /gewerbe/-Hub.
+ * Links nach unten auf eigene Kinder (/ladenbau/<kind>/) sind erlaubt (Kachel = 1 Satz + Link).
  */
 export const ladenSegments = {
   eyebrow: "Für Ihre Branche",
@@ -206,7 +207,7 @@ export const ladenSegments = {
   segments: [
     {
       title: "Einzelhandel & Boutique",
-      body: "Verkaufstheken, Wandregale und Präsentationsflächen für Mode, Schmuck, Buch oder Concept Store, abgestimmt auf Sortiment, Laufwege und Warenpräsentation.",
+      body: "Verkaufstheken, Wandregale und Präsentationsflächen für Mode, Schmuck, Buch oder Concept Store, abgestimmt auf Sortiment, Laufwege und Warenpräsentation. Was ein Modegeschäft braucht, zeigt die Seite [Boutique einrichten](/ladenbau/boutique-einrichten/).",
     },
     {
       title: "Lebensmittel & Markt",

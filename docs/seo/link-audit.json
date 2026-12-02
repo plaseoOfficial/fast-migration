@@ -1,15 +1,15 @@
 {
   "summary": {
-    "pagesBuilt": 47,
+    "pagesBuilt": 48,
     "pagesPlanned": 6,
-    "linksFound": 581,
+    "linksFound": 594,
     "partialExtraction": [
       "/"
     ],
     "counts": {
       "Fehler": 0,
       "Warnung": 0,
-      "Hinweis": 32
+      "Hinweis": 33
     }
   },
   "external": {
@@ -356,6 +356,12 @@
     {
       "severity": "Hinweis",
       "check": "missing-soll",
+      "message": "/ladenbau/boutique-einrichten/: empfohlener SOLL-Link fehlt → `/referenzen/`. Social Proof",
+      "page": "/ladenbau/boutique-einrichten/"
+    },
+    {
+      "severity": "Hinweis",
+      "check": "missing-soll",
       "message": "/bueroeinrichtung/: empfohlener SOLL-Link fehlt → `/kontakt/`. Conversion",
       "page": "/bueroeinrichtung/"
     },
@@ -424,7 +430,7 @@
     {
       "severity": "Hinweis",
       "check": "backlog",
-      "message": "Im Backlog erwähnte, jetzt gebaute Ziele (Verlinkung prüfen): `/badmoebel-nach-mass/`."
+      "message": "Im Backlog erwähnte, jetzt gebaute Ziele (Verlinkung prüfen): `/ladenbau/boutique-einrichten/`, `/badmoebel-nach-mass/`."
     }
   ]
 }
