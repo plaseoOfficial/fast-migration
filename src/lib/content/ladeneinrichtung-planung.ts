@@ -399,7 +399,7 @@ export const ladenPlanungFaq = {
     },
     {
       question: "Worauf kommt es je nach Branche an?",
-      answer: "Mode: Die Ware hängt, dazu kommen Umkleiden. Lebensmittel: Kühlmöbel, leicht zu reinigende Oberflächen und Licht, unter dem Obst und Gemüse frisch aussehen. Fachhandel: ein Beratungsplatz, an dem Sie mit Kunden in Ruhe Ware ansehen.",
+      answer: "Mode: Die Ware hängt, dazu kommen Umkleiden. Mehr dazu auf unserer Seite zur [Einrichtung für Boutique und Mode](/ladenbau/boutique-einrichten/). Lebensmittel: Kühlmöbel, leicht zu reinigende Oberflächen und Licht, unter dem Obst und Gemüse frisch aussehen. Fachhandel: ein Beratungsplatz, an dem Sie mit Kunden in Ruhe Ware ansehen.",
     },
   ],
 };

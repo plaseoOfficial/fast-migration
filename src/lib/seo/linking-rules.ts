@@ -140,6 +140,9 @@ export const PAGES: PageNode[] = [
   // Ladenbau-Ratgeber (cluster-article): Ladeneinrichtung planen (Entscheidungsweg des Ladeninhabers, branchenneutral).
   // Route im Cluster laut keyword-map (wie kueche-planen). Kein /moebelplaner/: Der Planer deckt keine Ladenmöbel ab.
   { slug: "/ladenbau/ladeneinrichtung-planung/", type: "cluster-article", silo: "ladenbau", audience: "gewerbe", parent: "/ladenbau/", built: true, contentModule: "ladeneinrichtung-planung", mustExempt: ["/moebelplaner/"] },
+  // Boutique einrichten (product): Branchen-Kind Mode (Ware hängt und liegt, Anprobe, kleine Kasse, Kollektionswechsel).
+  // Kein /moebelplaner/: Der Planer deckt keine Ladenmöbel ab (Kleiderstangen, Umkleide, Theke).
+  { slug: "/ladenbau/boutique-einrichten/", type: "product", silo: "ladenbau", audience: "gewerbe", parent: "/ladenbau/", built: true, contentModule: "boutique-einrichten", mustExempt: ["/moebelplaner/"] },
   { slug: "/bueroeinrichtung/", type: "cluster-pillar", silo: "buero", audience: "gewerbe", parent: "/gewerbe/", built: true, contentModule: "bueroeinrichtung" },
   { slug: "/gastronomieeinrichtung/", type: "cluster-pillar", silo: "gastronomie", audience: "gewerbe", parent: "/gewerbe/", built: true, contentModule: "gastronomieeinrichtung" },
   { slug: "/serienmoebel/", type: "cluster-pillar", silo: "serienmoebel", audience: "gewerbe", parent: "/gewerbe/", built: true, contentModule: "serienmoebel", mustExempt: ["/moebelplaner/"] },
@@ -586,6 +589,12 @@ export const ANCHORS: Record<string, AnchorSet> = {
     partial: ["Ladenplanung", "Ladeneinrichtung Schritt für Schritt planen", "Ratgeber zur Ladenplanung"],
     brand: ["Ladenplanung mit Fast Systemmöbel"],
     descriptive: ["in welcher Reihenfolge Sie Ihren Laden planen", "zum Ratgeber Ladenplanung"],
+  },
+  "/ladenbau/boutique-einrichten/": {
+    exact: ["Boutique einrichten"],
+    partial: ["Boutique-Einrichtung nach Maß", "Ladeneinrichtung für Modegeschäfte"],
+    brand: ["Boutique-Einrichtung von Fast Systemmöbel"],
+    descriptive: ["Einrichtung für Boutique und Mode", "was eine Boutique an Möbeln braucht"],
   },
   "/bueroeinrichtung/": {
     exact: ["Büroeinrichtung"],
