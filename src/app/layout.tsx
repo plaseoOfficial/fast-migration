@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: "Fast Systemmöbel Espelkamp: Möbel nach Maß seit 1996",
   description:
-    "Maßmöbel vom Meisterbetrieb in Espelkamp. Planung, Fertigung und Montage aus einer Hand. Kostenlos online planen oder direkt beraten lassen.",
+    "Möbel nach Maß vom Meisterbetrieb in Espelkamp: Planung, Fertigung und Montage aus einer Hand, deutschlandweit auf Anfrage. Online planen oder beraten lassen.",
   openGraph: {
     title: "Fast Systemmöbel Espelkamp: Möbel nach Maß seit 1996",
     description:

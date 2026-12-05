@@ -29,7 +29,7 @@ import { stripJsonLdLinks } from "@/lib/seo/jsonld";
 export const metadata: Metadata = {
   title: "Nischenschrank nach Maß | Fast Systemmöbel",
   description:
-    "Nischenschrank nach Maß vom Meisterbetrieb in Espelkamp: passgenau in Nische, Ecke oder Aussparung, auch bei schiefen Wänden. Kostenloses Aufmaß vor Ort.",
+    "Nischenschrank nach Maß vom Meisterbetrieb in Espelkamp: passgenau in Nische oder Ecke, auch bei schiefen Wänden. Montage deutschlandweit auf Anfrage.",
   alternates: { canonical: "/einbauschraenke-nach-mass/nischenschrank-nach-mass/" },
   openGraph: {
     images: [

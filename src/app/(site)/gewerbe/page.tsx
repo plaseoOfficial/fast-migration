@@ -23,7 +23,7 @@ import { SITE_URL } from "@/lib/content";
 import { buildServicePageJsonLd } from "@/lib/seo/jsonld";
 
 const DESCRIPTION =
-  "Funktionale Gewerbeeinrichtung nach Maß für Büro, Praxis, Ladenbau und Gastro. Geplant, in Espelkamp gefertigt und vor Ort montiert.";
+  "Gewerbeeinrichtung nach Maß für Büro, Praxis, Ladenbau und Gastronomie: in Espelkamp gefertigt, montiert vom eigenen Team deutschlandweit auf Anfrage.";
 
 export const metadata: Metadata = {
   title: "Gewerbeeinrichtung nach Maß: Büro, Praxis & Ladenbau",

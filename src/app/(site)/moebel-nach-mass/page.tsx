@@ -26,7 +26,7 @@ import { SITE_URL } from "@/lib/content";
 import { buildServicePageJsonLd } from "@/lib/seo/jsonld";
 
 const DESCRIPTION =
-  "Individuelle Maßmöbel für Küche, Bad, Wohnraum und Homeoffice. Millimetergenau geplant und gefertigt im Meisterbetrieb. Beratung kostenlos.";
+  "Maßmöbel für Küche, Bad, Wohnraum und Homeoffice, millimetergenau gefertigt im Meisterbetrieb. Beratung kostenlos, Montage deutschlandweit auf Anfrage.";
 
 export const metadata: Metadata = {
   title: "Möbel nach Maß: Planung, Fertigung, Montage | Fast Systemmöbel",

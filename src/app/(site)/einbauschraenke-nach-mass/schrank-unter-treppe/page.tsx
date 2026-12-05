@@ -28,7 +28,7 @@ import {
 export const metadata: Metadata = {
   title: "Einbauschrank unter der Treppe nach Maß vom Tischler",
   description:
-    "Einbauschrank unter der Treppe nach Maß vom Meisterbetrieb in Espelkamp: Treppen- und Stufenschränke, passgenau an die Treppe geplant, gefertigt und vom eigenen Team montiert. Kostenloses Aufmaß.",
+    "Schrank unter der Treppe nach Maß vom Meisterbetrieb in Espelkamp: Treppen- und Stufenschränke. Aufmaß kostenlos, Montage deutschlandweit auf Anfrage.",
   alternates: { canonical: "/einbauschraenke-nach-mass/schrank-unter-treppe/" },
   openGraph: {
     images: [

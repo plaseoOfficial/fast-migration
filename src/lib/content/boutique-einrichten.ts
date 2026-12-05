@@ -14,7 +14,7 @@ const PATH = "/ladenbau/boutique-einrichten/";
 /** Page metadata (page.tsx liest sie). Title ≤ 60 Z., Description ≤ 155 Z. */
 export const boutiqueMeta = {
   metaTitle: "Boutique einrichten: Ladenmöbel nach Maß vom Tischler",
-  metaDescription: "Wandsystem, Anprobe, Kassentheke, Stauraum: Ihre Boutique-Einrichtung nach Maß, umbaubar für jede Kollektion. Gefertigt in Espelkamp, Aufmaß kostenlos.",
+  metaDescription: "Wandsystem, Anprobe, Kassentheke, Stauraum: Ihre Boutique-Einrichtung nach Maß, umbaubar für jede Kollektion. Montage deutschlandweit auf Anfrage.",
 };
 
 export const boutiqueHero = {

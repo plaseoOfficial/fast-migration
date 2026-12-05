@@ -34,7 +34,7 @@ import {
 
 const PAGE_PATH = "/praxiseinrichtung";
 const DESCRIPTION =
-  "Praxiseinrichtung und Praxismöbel nach Maß vom Tischler: Empfangstresen, Behandlungszeilen und Praxisschränke, geplant und montiert. Aufmaß kostenlos.";
+  "Praxiseinrichtung nach Maß vom Tischler: Empfangstresen, Behandlungszeilen und Praxisschränke. Aufmaß kostenlos, Montage deutschlandweit auf Anfrage.";
 
 export const metadata: Metadata = {
   title: "Praxiseinrichtung nach Maß: Praxismöbel und Empfangstresen",

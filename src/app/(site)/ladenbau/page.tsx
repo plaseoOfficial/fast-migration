@@ -34,7 +34,7 @@ import {
 
 const PAGE_PATH = "/ladenbau";
 const DESCRIPTION =
-  "Ladenbau nach Maß aus Espelkamp: Verkaufstheken, Shopkonzepte und maßgefertigte Ladeneinrichtung, geplant, gefertigt und montiert aus einer Hand.";
+  "Ladenbau nach Maß aus Espelkamp: Verkaufstheken, Shopkonzepte und Ladeneinrichtung aus einer Hand, montiert ohne Subunternehmer, deutschlandweit auf Anfrage.";
 
 export const metadata: Metadata = {
   title: "Ladenbau nach Maß: Theke bis Shopkonzept",

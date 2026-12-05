@@ -29,7 +29,7 @@ import { stripJsonLdLinks } from "@/lib/seo/jsonld";
 export const metadata: Metadata = {
   title: "Waschtisch nach Maß | Fast Systemmöbel",
   description:
-    "Waschtischplatte nach Maß vom Meisterbetrieb in Espelkamp: Wand zu Wand, passgenauer Ausschnitt für Ihr Becken, PU-Kante. Kostenloses Aufmaß vor Ort.",
+    "Waschtischplatte nach Maß vom Meisterbetrieb Espelkamp: Wand zu Wand, mit Ausschnitt für Ihr Becken. Aufmaß kostenlos, Montage deutschlandweit auf Anfrage.",
   alternates: { canonical: "/badmoebel-nach-mass/waschtisch-nach-mass/" },
   openGraph: {
     images: [

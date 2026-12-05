@@ -35,7 +35,7 @@ import { stripJsonLdLinks } from "@/lib/seo/jsonld";
 export const metadata: Metadata = {
   title: "Wohnmöbel & Wohnzimmermöbel nach Maß | Fast Systemmöbel",
   description:
-    "Wohnzimmermöbel nach Maß vom Meisterbetrieb in Espelkamp: Wohnwand, TV-Wand, Sideboard und Regal, passgenau geplant. Kostenloses Aufmaß vor Ort.",
+    "Wohnzimmermöbel nach Maß vom Meisterbetrieb in Espelkamp: Wohnwand, TV-Wand, Sideboard und Regal. Aufmaß kostenlos, Montage deutschlandweit auf Anfrage.",
   alternates: { canonical: "/wohnmoebel-nach-mass/" },
   openGraph: {
     images: [

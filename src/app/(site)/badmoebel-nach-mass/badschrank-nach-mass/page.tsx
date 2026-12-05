@@ -28,7 +28,7 @@ import { stripJsonLdLinks } from "@/lib/seo/jsonld";
 export const metadata: Metadata = {
   title: "Badschrank nach Maß | Fast Systemmöbel",
   description:
-    "Badschrank nach Maß vom Meisterbetrieb Espelkamp: Hoch-, Hänge- oder Einbauschrank, millimetergenau in die Nische, feuchtebeständig. Kostenloses Aufmaß.",
+    "Badschrank nach Maß vom Meisterbetrieb Espelkamp: Hoch-, Hänge- oder Einbauschrank für Ihre Nische. Aufmaß kostenlos, Montage deutschlandweit auf Anfrage.",
   alternates: { canonical: "/badmoebel-nach-mass/badschrank-nach-mass/" },
   openGraph: {
     images: [

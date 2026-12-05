@@ -27,7 +27,7 @@ import {
 
 const PAGE_PATH = "/bueroeinrichtung";
 const DESCRIPTION =
-  "Büroeinrichtung nach Maß vom Meisterbetrieb in Espelkamp: Schreibtische, Aktenschränke und Konferenztische – alles aus einer Hand gefertigt und montiert.";
+  "Büroeinrichtung nach Maß vom Meisterbetrieb in Espelkamp: Schreibtische, Aktenschränke und Konferenztische aus einer Hand, Montage deutschlandweit auf Anfrage.";
 
 export const metadata: Metadata = {
   title: "Büroeinrichtung nach Maß: Arbeitsplatz, Empfang & Konferenz",

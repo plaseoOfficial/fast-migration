@@ -29,7 +29,7 @@ import { stripJsonLdLinks } from "@/lib/seo/jsonld";
 export const metadata: Metadata = {
   title: "Wohnwand nach Maß | Fast Systemmöbel",
   description:
-    "Wohnwand nach Maß vom Meisterbetrieb in Espelkamp: raumhoch von Wand zu Wand, mit TV-Nische und Vitrine. Kostenloses Aufmaß, eigene Montage.",
+    "Wohnwand nach Maß vom Meisterbetrieb in Espelkamp: raumhoch von Wand zu Wand, mit TV-Nische und Vitrine. Aufmaß kostenlos, Montage deutschlandweit auf Anfrage.",
   alternates: { canonical: "/wohnmoebel-nach-mass/wohnwand-nach-mass/" },
   openGraph: {
     images: [

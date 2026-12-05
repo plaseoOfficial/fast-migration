@@ -27,7 +27,7 @@ const IMG = "/images/wohnmoebel";
 export const rtMeta = {
   metaTitle: "Raumteiler nach Maß | Fast Systemmöbel",
   metaDescription:
-    "Raumteiler nach Maß vom Meisterbetrieb in Espelkamp: frei stehend oder raumhoch eingepasst, von beiden Seiten nutzbar. Kostenloses Aufmaß, eigene Montage.",
+    "Raumteiler nach Maß vom Meisterbetrieb in Espelkamp: frei stehend oder raumhoch, beidseitig nutzbar. Aufmaß kostenlos, Montage deutschlandweit auf Anfrage.",
   ogDescription:
     "Raumteiler nach Maß vom Meisterbetrieb aus Espelkamp: offen als Regal, halboffen oder geschlossen als Sichtschutz, mit Stauraum auf beiden Seiten.",
 };

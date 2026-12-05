@@ -29,7 +29,7 @@ import { stripJsonLdLinks } from "@/lib/seo/jsonld";
 export const metadata: Metadata = {
   title: "Büroschränke nach Maß vom Tischler | Fast Systemmöbel",
   description:
-    "Büro- und Aktenschränke nach Maß, geplant nach Ihren Ordnern und auf Wunsch abschließbar. Kostenloses Aufmaß, Montage durch unser eigenes Team.",
+    "Büro- und Aktenschränke nach Maß, geplant nach Ihren Ordnern und auf Wunsch abschließbar. Aufmaß kostenlos, eigene Montage deutschlandweit auf Anfrage.",
   alternates: { canonical: "/bueroeinrichtung/bueroschraenke-nach-mass/" },
   openGraph: {
     images: [
