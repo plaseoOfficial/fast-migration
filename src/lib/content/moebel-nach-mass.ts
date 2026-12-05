@@ -133,12 +133,14 @@ export const mnmGeschichte = {
 export const mnmCtas = {
   intro: {
     image: "/images/2025/11/IMG_6123-scaled.jpg",
+    alt: "Kochfeld flächenbündig in eine Arbeitsplatte in Holzoptik eingelassen, dahinter Sprossenfenster",
     heading: "Maßmöbel nach Ihren Vorstellungen",
     linkText: "Sprechen Sie mit uns über Ihr Projekt",
     href: "/kontakt/",
   },
   final: {
     image: "/images/2025/11/DSC_9938.jpg",
+    alt: "Regalboden in Holzoptik mit senkrechter LED-Lichtleiste, darauf eine kleine Staffelei mit Karte von Fast Systemmöbel",
     heading: "Ihr Raum verdient mehr als Standard.",
     linkText: "Kostenlose Beratung anfragen",
     href: "/kontakt/",

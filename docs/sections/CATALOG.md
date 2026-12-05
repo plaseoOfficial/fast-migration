@@ -123,6 +123,7 @@ _Prop-less (page-specific content)._
 | Prop | Type | Required |
 | --- | --- | --- |
 | `image` | `string` | yes |
+| `alt` | `string` | yes |
 | `heading` | `string` | yes |
 | `linkText` | `string` | yes |
 | `href` | `string` | yes |

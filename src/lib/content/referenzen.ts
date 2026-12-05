@@ -187,6 +187,7 @@ export const referenzenGrid = {
 export const referenzenCtas = {
   final: {
     image: "/images/2025/11/DSC_9934.jpg",
+    alt: "Offenes Regal in Holzoptik mit LED-Lichtleisten zwischen den Fächern, daneben eine dunkle Schrankfront in Betonoptik",
     heading: "Erst planen, dann in der Werkstatt sehen.",
     linkText: "Möbel jetzt online planen",
     href: "/moebelplaner/",

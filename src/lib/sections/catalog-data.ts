@@ -346,6 +346,7 @@ export const SECTION_META = [
     description: "Full-width image block with a gradient overlay, an oversized heading and an underline CTA link.",
     propsSummary: [
       { name: "image", type: "string", required: true },
+      { name: "alt", type: "string", required: true },
       { name: "heading", type: "string", required: true },
       { name: "linkText", type: "string", required: true },
       { name: "href", type: "string", required: true },
