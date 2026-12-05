@@ -57,7 +57,7 @@ export const nsIntroStats = {
   counterDuration: 2000,
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",
-  col3Body: "Mehr als 72.000 Einzelteile hat unsere Fertigung verlassen. Zum Aufmaß und zum Einbau kommen wir mit unserem eigenen Team zu Ihnen, deutschlandweit auf Anfrage.",
+  col3Body: "Mehr als 81.000 Einzelteile hat unsere Fertigung verlassen. Zum Aufmaß und zum Einbau kommen wir mit unserem eigenen Team zu Ihnen, deutschlandweit auf Anfrage.",
   col3CtaLabel: "Nischenschrank im Möbelplaner skizzieren",
   col3CtaHref: "/moebelplaner/",
 };

@@ -67,7 +67,7 @@ export const bsIntroStats = {
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",
   col3Body:
-    "Mehr als 72.000 Einzelteile hat unsere Fertigung verlassen. Aufmaß, Einbau und Montage übernimmt unser eigenes Team, deutschlandweit auf Anfrage. Fertige Möbel liefern wir auch bundesweit.",
+    "Mehr als 81.000 Einzelteile hat unsere Fertigung verlassen. Aufmaß, Einbau und Montage übernimmt unser eigenes Team, deutschlandweit auf Anfrage. Fertige Möbel liefern wir auch bundesweit.",
   col3CtaLabel: "Badschrank online planen",
   col3CtaHref: "/moebelplaner/",
 };

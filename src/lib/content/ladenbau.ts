@@ -106,7 +106,7 @@ export const ladenIntroStats = {
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",
   col3Body:
-    "Mehr als 72.000 Einzelteile hat unsere Fertigung verlassen. Wir fertigen in Espelkamp und montieren mit eigenem Montageteam, deutschlandweit auf Anfrage und ohne Subunternehmer. Geliefert wird bundesweit. Auf Wunsch bauen wir außerhalb Ihrer Öffnungszeiten auf, dann bleibt Ihr Geschäft so kurz wie möglich zu.",
+    "Mehr als 81.000 Einzelteile hat unsere Fertigung verlassen. Wir fertigen in Espelkamp und montieren mit eigenem Montageteam, deutschlandweit auf Anfrage und ohne Subunternehmer. Geliefert wird bundesweit. Auf Wunsch bauen wir außerhalb Ihrer Öffnungszeiten auf, dann bleibt Ihr Geschäft so kurz wie möglich zu.",
   col3CtaLabel: "Einsatzgebiet prüfen",
   col3CtaHref: "#anfrage",
 };
@@ -375,11 +375,11 @@ export const ladenGeschichte = {
   stats: [
     { value: "1996", label: "Gegründet" },
     { value: "1.000 m²", label: "Eigene Fertigung" },
-    { value: "72K+", label: "Gefertigte Einzelteile" },
+    { value: "81K+", label: "Gefertigte Einzelteile" },
     { value: "bundesweit", label: "Lieferung" },
   ],
   paragraphs: [
-    "Fast Systemmöbel begann 1996 in einer Garage in Rahden-Tonnenheide. 2001 zog die Fertigung nach Espelkamp, wo wir heute auf über 1.000 m² mit Homag-Technologie und einem eingespielten Team arbeiten. Seit 2010 stehen mit Andreas und Peter Fast die Nachkommen des Gründers Johann Fast im Betrieb, ein echter Familienbetrieb in zweiter Generation. Über 72.000 gefertigte Einzelteile stehen für diese Erfahrung.",
+    "Fast Systemmöbel begann 1996 in einer Garage in Rahden-Tonnenheide. 2001 zog die Fertigung nach Espelkamp, wo wir heute auf über 1.000 m² mit Homag-Technologie und einem eingespielten Team arbeiten. Seit 2010 stehen mit Andreas und Peter Fast die Nachkommen des Gründers Johann Fast im Betrieb, ein echter Familienbetrieb in zweiter Generation. Über 81.000 gefertigte Einzelteile stehen für diese Erfahrung.",
     "Was im Möbelbau für Privatkunden entstand, zahlt sich im Gewerbe doppelt aus: Wir kennen die Anforderungen an Belastbarkeit, Termintreue und Funktion, die ein Ladenbau-Projekt mitbringt, und planen entsprechend praxisnah. Für die Umkleide- und Spielerkabine von Arminia Bielefeld haben wir den kompletten Innenausbau übernommen, ein Beleg dafür, dass unsere Einbauten auch hoher Beanspruchung standhalten.",
     "Vom einzelnen Tresen über die Boutique bis zur Filialausstattung in Serie fertigen wir in Espelkamp und liefern deutschlandweit. Auf Anfrage montiert unser eigenes Team überall in Deutschland. Sie möchten sich vorab unsere [Arbeiten ansehen](/referenzen/)? Dort finden Sie Projekte aus Einzelhandel und Gewerbe.",
   ],

@@ -64,7 +64,7 @@ export const bkIntroStats = {
   counterDuration: 2000,
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",
-  col3Body: "Mehr als 72.000 Einzelteile hat unsere Fertigung verlassen. Zum Aufmaß und zur Montage kommen wir zu Ihnen, deutschlandweit auf Anfrage. Eingebaut wird immer von unserem eigenen Montageteam.",
+  col3Body: "Mehr als 81.000 Einzelteile hat unsere Fertigung verlassen. Zum Aufmaß und zur Montage kommen wir zu Ihnen, deutschlandweit auf Anfrage. Eingebaut wird immer von unserem eigenen Montageteam.",
   col3CtaLabel: "Ankleide im Möbelplaner skizzieren",
   col3CtaHref: "/moebelplaner/",
 };

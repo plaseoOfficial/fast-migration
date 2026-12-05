@@ -11,7 +11,7 @@
  * Copy folgt der Fast Systemmöbel Brand Voice (Sie-Anrede, handwerklich, konkret,
  * belegt, keine em-dashes). Siehe docs/seo/brand/BRAND_VOICE.md und
  * docs/seo/brand/FACTS.md. Firmen-/Zahlenfakten (Telefon, Adresse, Geo, 1996,
- * 2. Generation Andreas & Peter Fast, 4.000+ Projekte, 1.000 m² Fertigung,
+ * 2. Generation Andreas & Peter Fast, 4.600+ Projekte, 1.000 m² Fertigung,
  * Montage deutschlandweit auf Anfrage, Homag, PU-Kanten) stammen aus dem Pillar-Modul/FACTS.md.
  *
  * Bilder: echte Fast-Projektfotos unter /images/schrank-unter-treppe/
@@ -61,7 +61,7 @@ export const suIntroStats = {
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",
   col3Body:
-    "Mehr als 72.000 Einzelteile hat unsere Fertigung verlassen. Wir kommen zu Ihnen und nehmen die Treppe vor Ort auf, deutschlandweit auf Anfrage. Treppen sind für uns Alltag, ob gerade oder gewendelt, im Neubau, im Altbau oder im offenen Wohnraum.",
+    "Mehr als 81.000 Einzelteile hat unsere Fertigung verlassen. Wir kommen zu Ihnen und nehmen die Treppe vor Ort auf, deutschlandweit auf Anfrage. Treppen sind für uns Alltag, ob gerade oder gewendelt, im Neubau, im Altbau oder im offenen Wohnraum.",
   col3CtaLabel: "Treppenschrank online planen",
   col3CtaHref: "/moebelplaner/",
 };
@@ -157,13 +157,13 @@ export const suGeschichte = {
     "Drei Männer aus dem Team von Fast Systemmöbel vor einem hellen Rolltor",
   stats: [
     { value: "1996", label: "Gegründet" },
-    { value: "4.000+", label: "Projekte" },
+    { value: "4.600+", label: "Projekte" },
     { value: "1.000 m²", label: "Eigene Fertigung" },
-    { value: "72K+", label: "Gefertigte Einzelteile" },
+    { value: "81K+", label: "Gefertigte Einzelteile" },
   ],
   paragraphs: [
     "Fast Systemmöbel begann 1996 als Ein-Mann-Betrieb in einer Garage in Rahden-Tonnenheide. 2001 zog die Fertigung nach Espelkamp, und aus dem Gründungsbetrieb von Johann Fast wurde ein Familienunternehmen.",
-    "Heute führen Andreas und Peter Fast den Betrieb mit, die zweite Generation, seit 2010 fest im Unternehmen. Mehr als 4.000 Projekte zeigen, was dabei entstanden ist: ein Meisterbetrieb mit über 1.000 m² Fertigung, moderner Homag-Technik und einem festen Team. Darunter unzählige Treppen, Stufen und verwinkelte Ecken, die wir zu passgenauem Stauraum gemacht haben.",
+    "Heute führen Andreas und Peter Fast den Betrieb mit, die zweite Generation, seit 2010 fest im Unternehmen. Mehr als 4.600 Projekte zeigen, was dabei entstanden ist: ein Meisterbetrieb mit über 1.000 m² Fertigung, moderner Homag-Technik und einem festen Team. Darunter unzählige Treppen, Stufen und verwinkelte Ecken, die wir zu passgenauem Stauraum gemacht haben.",
     "Jeder Schrank entsteht bei uns im Haus. Gefertigt in Espelkamp, eingebaut von unserem eigenen Team, deutschlandweit auf Anfrage. Freistehende Schränke liefern wir bundesweit.",
   ],
 };

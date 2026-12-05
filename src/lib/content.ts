@@ -50,8 +50,8 @@ export const PARALLAX_BG = "/images/2025/11/IMG_2673-scaled.jpg";
 
 export const HANDWERK_STATS: CounterStat[] = [
   { value: "30", suffix: "+", label: "Jahre Maßanfertigung – seit 1996" },
-  { value: "4000", suffix: "+", label: "realisierte Wohn- und Geschäftsräume in OWL" },
-  { value: "72.000", suffix: "+", label: "gefertigte Einzelteile aus eigener Werkstatt" },
+  { value: "4600", suffix: "+", label: "realisierte Projekte" },
+  { value: "81.000", suffix: "+", label: "gefertigte Einzelteile aus eigener Werkstatt" },
 ];
 
 export const HANDWERK_TABS: TabPanel[] = [

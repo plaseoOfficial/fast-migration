@@ -12,9 +12,25 @@
  * Inhaber Johann Fast, Alte Waldstraße 32, 32339 Espelkamp, Tel. 05771 9138312.
  */
 import { SITE_URL } from "@/lib/content";
+import { ANSPRECHPARTNER } from "@/lib/content/anfrage";
 import { stripInlineLinks } from "@/lib/inline-links/parse";
 
 const ORG_ID = `${SITE_URL}/#organization`;
+
+const TELEPHONE = "+49 5771 9138312";
+const EMAIL = "anfrage@fast-systemmoebel.de";
+
+/**
+ * Öffnungszeiten wie auf /kontakt/ (KontaktStandort) und im Google-Profil
+ * (Stand 05.12.2026): Mo–Fr 6–17 Uhr, Sa–So geschlossen. Ändern sich die
+ * Zeiten, müssen Kontaktseite, Google-Profil und dieser Wert gleich bleiben.
+ */
+const OPENING_HOURS = {
+  "@type": "OpeningHoursSpecification",
+  dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+  opens: "06:00",
+  closes: "17:00",
+} as const;
 
 /**
  * Recursively strips `[Anker](/ziel/)` inline-link markers from every string
@@ -96,8 +112,25 @@ function organizationNode() {
     image: abs("/images/2025/11/logo_fast-systemmoebel.svg"),
     foundingDate: "1996",
     founder: { "@type": "Person", name: "Johann Fast" },
-    telephone: "+49 5771 9138312",
+    employee: {
+      "@type": "Person",
+      name: ANSPRECHPARTNER.name,
+      jobTitle: ANSPRECHPARTNER.funktion,
+    },
+    telephone: TELEPHONE,
     faxNumber: "+49 5771 9138314",
+    email: EMAIL,
+    openingHoursSpecification: [OPENING_HOURS],
+    contactPoint: {
+      "@type": "ContactPoint",
+      contactType: "Beratung und Anfragen",
+      name: `${ANSPRECHPARTNER.name}, ${ANSPRECHPARTNER.funktion}`,
+      telephone: TELEPHONE,
+      email: EMAIL,
+      areaServed: "DE",
+      availableLanguage: "de",
+      hoursAvailable: OPENING_HOURS,
+    },
     address: {
       "@type": "PostalAddress",
       streetAddress: "Alte Waldstraße 32",

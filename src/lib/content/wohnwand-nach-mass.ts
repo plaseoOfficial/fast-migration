@@ -61,7 +61,7 @@ export const wwIntroStats = {
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",
   col3Body:
-    "Mehr als 72.000 Einzelteile hat unsere Fertigung verlassen. Zum Aufmaß und zur Montage kommt unser eigenes Team, deutschlandweit auf Anfrage. Geliefert wird bundesweit.",
+    "Mehr als 81.000 Einzelteile hat unsere Fertigung verlassen. Zum Aufmaß und zur Montage kommt unser eigenes Team, deutschlandweit auf Anfrage. Geliefert wird bundesweit.",
   col3CtaLabel: "Wohnwand online vorplanen",
   col3CtaHref: "/moebelplaner/",
 };

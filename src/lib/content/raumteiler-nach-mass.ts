@@ -70,7 +70,7 @@ export const rtIntroStats = {
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",
   col3Body:
-    "Mehr als 72.000 Einzelteile hat unsere Fertigung verlassen. Wir messen kostenlos auf und montieren mit eigenem Team, deutschlandweit auf Anfrage. Einen frei stehenden Raumteiler liefern wir bundesweit.",
+    "Mehr als 81.000 Einzelteile hat unsere Fertigung verlassen. Wir messen kostenlos auf und montieren mit eigenem Team, deutschlandweit auf Anfrage. Einen frei stehenden Raumteiler liefern wir bundesweit.",
   col3CtaLabel: "Raumteiler online vorplanen",
   col3CtaHref: "/moebelplaner/",
 };

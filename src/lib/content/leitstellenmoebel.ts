@@ -8,7 +8,7 @@
  *
  * Voice = Fast Systemmöbel (sachlich-handwerklich, Sie-Form, Präsens). Fakten gegen
  * docs/seo/brand/FACTS.md (Abschnitt „Leitstellenmöbel“): rund 1.000 m² Fertigung,
- * Homag-/CNC-Technik, 72.000+ Teile, PU-Kantenverleimung (fugenlos, feuchtigkeitsbeständig),
+ * Homag-/CNC-Technik, 81.000+ Teile, PU-Kantenverleimung (fugenlos, feuchtigkeitsbeständig),
  * 3D-Planung, kostenloses Aufmaß, eigenes Montageteam, Montage deutschlandweit auf
  * Anfrage, Lieferung bundesweit. Keine Normen, Zertifikate, Prüfzeugnisse,
  * Ausschreibungen, Auftraggeber, Zahlen, Preise, Lieferzeiten und keine Betriebsdauer
@@ -53,7 +53,7 @@ export const leitstellenIntroStats = {
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",
   col3Body:
-    "Mehr als 72.000 Einzelteile hat unsere Fertigung verlassen. Wir liefern bundesweit, unser eigenes Montageteam baut deutschlandweit auf Anfrage auf. Das Aufmaß vor Ort ist kostenlos.",
+    "Mehr als 81.000 Einzelteile hat unsere Fertigung verlassen. Wir liefern bundesweit, unser eigenes Montageteam baut deutschlandweit auf Anfrage auf. Das Aufmaß vor Ort ist kostenlos.",
   col3CtaLabel: "Leitstelle persönlich besprechen",
   col3CtaHref: "#anfrage",
 };
@@ -105,7 +105,7 @@ export const leitstellenSerie = {
   heading: "Ein Standard für alle Plätze",
   body:
     "Eine Leitstelle besteht selten aus einem Tisch. Wir fertigen mehrere gleiche Arbeitsplätze und bauen auf Wunsch ein Mustermöbel zur Freigabe, damit jeder Platz dem anderen entspricht. Wird die Leitstelle später erweitert, fertigen wir weitere Plätze nach, weil Programm und Muster bleiben. Wie wir gleiche Möbel in größerer Zahl fertigen, steht unter [Möbel in Serie](/serienmoebel/).",
-  stat: { value: "72.000+", label: "gefertigte Einzelteile" },
+  stat: { value: "81.000+", label: "gefertigte Einzelteile" },
   image: "/images/leitstellenmoebel/leitstellenmoebel-fertigung-cnc-absaugung-detail.jpg",
   imageAlt: "Homag-CNC-Bearbeitungszentrum mit Absaugschlauch und Bedienpult in der Werkhalle in Espelkamp",
 };

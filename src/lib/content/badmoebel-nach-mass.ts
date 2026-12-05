@@ -53,7 +53,7 @@ export const badIntroStats = {
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",
   col3Body:
-    "Mehr als 72.000 gefertigte Einzelteile haben unsere Fertigung schon verlassen. Die Homag-Technik arbeitet jedes Bauteil millimetergenau aus, danach prüft die Hand des Tischlers, ob alles sitzt. Deshalb schließt Ihr Badmöbel sauber mit Wand und Becken ab.",
+    "Mehr als 81.000 gefertigte Einzelteile haben unsere Fertigung schon verlassen. Die Homag-Technik arbeitet jedes Bauteil millimetergenau aus, danach prüft die Hand des Tischlers, ob alles sitzt. Deshalb schließt Ihr Badmöbel sauber mit Wand und Becken ab.",
   col3CtaLabel: "Badmöbel online planen",
   col3CtaHref: "/moebelplaner/",
 };
@@ -281,13 +281,13 @@ export const badGeschichte = {
     "Waschtisch nach Maß mit Holzbank und raumhoher Spiegelwand, gefertigt in Espelkamp",
   stats: [
     { value: "1996", label: "Gegründet" },
-    { value: "4.000+", label: "Projekte" },
+    { value: "4.600+", label: "Projekte" },
     { value: "1.000 m²", label: "Eigene Fertigung" },
-    { value: "72K+", label: "Gefertigte Einzelteile" },
+    { value: "81K+", label: "Gefertigte Einzelteile" },
   ],
   paragraphs: [
     "Fast Systemmöbel hat 1996 klein angefangen, als Ein-Mann-Betrieb in einer Garage in Rahden-Tonnenheide. Fünf Jahre später zog die Fertigung nach Espelkamp, und aus dem Gründungsbetrieb von Johann Fast wurde ein Familienunternehmen.",
-    "Inzwischen ist die zweite Generation an Bord: Andreas und Peter Fast, seit 2010 mit im Unternehmen. Hinter jedem Auftrag stehen mehr als 4.000 Projekte, über 1.000 m² eigene Fertigung und ein festes Team. Auch hinter Ihrem Bad, wo die Feuchte der Verarbeitung mehr abverlangt als im Wohnraum.",
+    "Inzwischen ist die zweite Generation an Bord: Andreas und Peter Fast, seit 2010 mit im Unternehmen. Hinter jedem Auftrag stehen mehr als 4.600 Projekte, über 1.000 m² eigene Fertigung und ein festes Team. Auch hinter Ihrem Bad, wo die Feuchte der Verarbeitung mehr abverlangt als im Wohnraum.",
     "Jedes Möbel entsteht bei uns im Haus, gefertigt in Espelkamp und von unserem eigenen Team eingebaut, deutschlandweit auf Anfrage. Freistehende Badmöbel liefern wir bundesweit.",
   ],
 };

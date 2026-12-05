@@ -72,7 +72,7 @@ export const wmsIntroStats = {
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",
   col3Body:
-    "Mehr als 72.000 Einzelteile hat unsere Fertigung verlassen. Wir messen kostenlos auf und bauen den Schrank mit unserem eigenen Team ein, deutschlandweit auf Anfrage. Freistehende Möbel liefern wir bundesweit.",
+    "Mehr als 81.000 Einzelteile hat unsere Fertigung verlassen. Wir messen kostenlos auf und bauen den Schrank mit unserem eigenen Team ein, deutschlandweit auf Anfrage. Freistehende Möbel liefern wir bundesweit.",
   col3CtaLabel: "Schrank online vorplanen",
   col3CtaHref: "/moebelplaner/",
 };

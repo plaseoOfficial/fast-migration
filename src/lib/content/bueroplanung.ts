@@ -62,7 +62,7 @@ export const bpIntroStats = {
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",
   col3Body:
-    "Mehr als 72.000 Einzelteile hat unsere Fertigung verlassen. Beratung, Aufmaß und Montage übernimmt unser eigenes Team, deutschlandweit auf Anfrage. Die reine Lieferung geht bundesweit.",
+    "Mehr als 81.000 Einzelteile hat unsere Fertigung verlassen. Beratung, Aufmaß und Montage übernimmt unser eigenes Team, deutschlandweit auf Anfrage. Die reine Lieferung geht bundesweit.",
   col3CtaLabel: "Projekt anfragen",
   col3CtaHref: "#anfrage",
 };

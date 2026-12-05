@@ -119,7 +119,7 @@ export const mnmGeschichte = {
   stats: [
     { value: "1996", label: "Gegründet" },
     { value: "1.000 m²", label: "Eigene Fertigung" },
-    { value: "72K+", label: "Gefertigte Einzelteile" },
+    { value: "81K+", label: "Gefertigte Einzelteile" },
     { value: "bundesweit", label: "Lieferung" },
   ],
   paragraphs: [

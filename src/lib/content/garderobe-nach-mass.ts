@@ -13,7 +13,7 @@
  * Copy follows the Fast Systemmöbel brand voice (Sie-Anrede, handwerklich,
  * konkret, belegt, keine em-dashes). See docs/seo/brand/BRAND_VOICE.md und
  * docs/seo/brand/FACTS.md. Firmen-/Zahlenfakten (Telefon, Adresse, Geo,
- * 2. Generation, 4.000+ Projekte, 1.000 m² Fertigung, Montage deutschlandweit auf Anfrage,
+ * 2. Generation, 4.600+ Projekte, 1.000 m² Fertigung, Montage deutschlandweit auf Anfrage,
  * Homag, PU-Kanten) stammen aus dem Pillar-Modul/FACTS.md.
  *
  * Copy: Authoring-Engine (Writer/Humanizer/QC/Chefredakteur) aus dem Research-Kit
@@ -65,7 +65,7 @@ export const garIntroStats = {
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",
   col3Body:
-    "Mehr als 72.000 Einzelteile hat unsere Fertigung verlassen. Aufmaß und Montage übernehmen wir mit unserem eigenen Team, deutschlandweit auf Anfrage. Geliefert wird bundesweit.",
+    "Mehr als 81.000 Einzelteile hat unsere Fertigung verlassen. Aufmaß und Montage übernehmen wir mit unserem eigenen Team, deutschlandweit auf Anfrage. Geliefert wird bundesweit.",
   col3CtaLabel: "Garderobe online planen",
   col3CtaHref: "/moebelplaner/",
 };

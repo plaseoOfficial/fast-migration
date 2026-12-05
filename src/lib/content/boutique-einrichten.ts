@@ -3,7 +3,7 @@
  * Struktur wie die Gewerbe-Schwesterseite bueroschraenke-nach-mass (Vorlage = Obergrenze
  * der Textdichte). Copy aus dem Authoring-Lauf 2026-11-25 (Chef-Fixes eingearbeitet) +
  * Retry 2026-12-02 (FACTS 2026-11-25: Montage deutschlandweit auf Anfrage, kein km-Radius).
- * Facts: seit 1996, eigene Werkstatt Espelkamp, >72.000 Einzelteile, eigenes Montageteam,
+ * Facts: seit 1996, eigene Werkstatt Espelkamp, >81.000 Einzelteile, eigenes Montageteam,
  * kostenloses Aufmaß (auch Gewerbe), Lieferung bundesweit, PU-Kantenverleimung.
  * Keine Preise, keine Maße, kein Boutique-Referenzprojekt (Kit §8/§9b).
  */
@@ -59,7 +59,7 @@ export const boutiqueIntroStats = {
   counterDuration: 2000,
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",
-  col3Body: "Über 72.000 Einzelteile haben unsere Fertigung schon verlassen. Aufmaß und Montage übernimmt unser eigenes Team, deutschlandweit auf Anfrage. Geliefert wird bundesweit.",
+  col3Body: "Über 81.000 Einzelteile haben unsere Fertigung schon verlassen. Aufmaß und Montage übernimmt unser eigenes Team, deutschlandweit auf Anfrage. Geliefert wird bundesweit.",
   col3CtaLabel: "Projekt anfragen",
   col3CtaHref: "#anfrage",
 };
