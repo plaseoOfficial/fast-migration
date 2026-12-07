@@ -25,9 +25,10 @@ interface MnmHeroProps {
   /**
    * Zusätzliche Abdunklung unten rechts hinter dem Einstiegstext. Nur für helle
    * Fotos setzen (z. B. weiße Fronten rechts im Bild). Ohne Angabe bleibt die
-   * Seite unverändert.
+   * Seite unverändert. Ein String ersetzt den Standard-Verlauf (voller CSS-`background`-Wert),
+   * für sehr helle Fotos, auf denen der Standard nicht reicht.
    */
-  introScrim?: boolean;
+  introScrim?: boolean | string;
 }
 
 const DEFAULT_HEADER_SCRIM =
@@ -67,7 +68,9 @@ export function MnmHero({ bgImage, imageAlt, title, intro, breadcrumb, headerScr
           className="absolute inset-0 z-[1]"
           style={{
             background:
-              "linear-gradient(0deg, rgba(0,0,0,0.45) 0%, rgba(0,0,0,0.2) 40%, rgba(0,0,0,0) 70%), linear-gradient(270deg, rgba(0,0,0,0.35) 0%, rgba(0,0,0,0) 45%)",
+              typeof introScrim === "string"
+                ? introScrim
+                : "linear-gradient(0deg, rgba(0,0,0,0.45) 0%, rgba(0,0,0,0.2) 40%, rgba(0,0,0,0) 70%), linear-gradient(270deg, rgba(0,0,0,0.35) 0%, rgba(0,0,0,0) 45%)",
           }}
           aria-hidden="true"
         />

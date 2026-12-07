@@ -64,7 +64,7 @@ export const bsIntroStats = {
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",
   col3Body:
-    "Mehr als 72.000 Einzelteile hat unsere Fertigung verlassen. Wir messen selbst auf und bauen selbst ein, deutschlandweit auf Anfrage. Geliefert wird bundesweit.",
+    "Mehr als 81.000 Einzelteile hat unsere Fertigung verlassen. Wir messen selbst auf und bauen selbst ein, deutschlandweit auf Anfrage. Geliefert wird bundesweit.",
   col3CtaLabel: "Projekt anfragen",
   col3CtaHref: "#anfrage",
 };

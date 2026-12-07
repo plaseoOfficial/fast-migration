@@ -12,7 +12,7 @@
  * Copy follows the Fast Systemmöbel brand voice (Sie-Anrede, handwerklich,
  * konkret, belegt, keine em-dashes). See docs/seo/brand/BRAND_VOICE.md und
  * docs/seo/brand/FACTS.md. Firmen-/Zahlenfakten (Telefon, Adresse, Geo,
- * 2. Generation, 4.000+ Projekte, 1.000 m² Fertigung, Montage deutschlandweit auf Anfrage,
+ * 2. Generation, 4.600+ Projekte, 1.000 m² Fertigung, Montage deutschlandweit auf Anfrage,
  * Homag, PU-Kanten) stammen aus dem Pillar-Modul/FACTS.md.
  *
  * Copy: Authoring-Engine (Writer/Humanizer/QC/Chefredakteur) aus dem Research-Kit
@@ -62,7 +62,7 @@ export const regIntroStats = {
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",
   col3Body:
-    "Mehr als 72.000 Einzelteile hat unsere Fertigung verlassen. Aufmaß und Montage macht unser eigenes Montageteam, deutschlandweit auf Anfrage. Frei stehende Regale liefern wir bundesweit.",
+    "Mehr als 81.000 Einzelteile hat unsere Fertigung verlassen. Aufmaß und Montage macht unser eigenes Montageteam, deutschlandweit auf Anfrage. Frei stehende Regale liefern wir bundesweit.",
   col3CtaLabel: "Regal online vorplanen",
   col3CtaHref: "/moebelplaner/",
 };

@@ -21,12 +21,17 @@ interface UeberHeroProps {
    * readability. Override per page via a full CSS `background` value.
    */
   headerScrim?: string;
+  /**
+   * Zusätzliche Abdunklung hinter dem Einstiegstext rechts, als voller CSS-`background`-Wert.
+   * Nur für helle Fotos setzen; ohne Angabe bleibt die Seite unverändert.
+   */
+  introScrim?: string;
 }
 
 const DEFAULT_HEADER_SCRIM =
   "linear-gradient(180deg, rgba(0,0,0,0.5) 0%, rgba(0,0,0,0.25) 45%, rgba(0,0,0,0) 100%)";
 
-export function UeberHero({ bgImage, imageAlt, title, intro, breadcrumb, headerScrim }: UeberHeroProps) {
+export function UeberHero({ bgImage, imageAlt, title, intro, breadcrumb, headerScrim, introScrim }: UeberHeroProps) {
   return (
     <section
       className={cn(
@@ -55,6 +60,9 @@ export function UeberHero({ bgImage, imageAlt, title, intro, breadcrumb, headerS
         }}
         aria-hidden="true"
       />
+      {introScrim && (
+        <div className="absolute inset-0 z-[1]" style={{ background: introScrim }} aria-hidden="true" />
+      )}
 
       {/* Top scrim — keeps the transparent header (white logo + nav) readable
           over the photo. Tunable per page via the headerScrim prop. */}

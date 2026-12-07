@@ -13,6 +13,9 @@ const DARK = "rgb(61,61,61)";
 const MUTED = "rgb(102,102,102)";
 const GOLD = "rgb(237,168,33)";
 
+/** Cards per marquee half: 6 × 340 px + gaps is wider than the 1920 px screen. */
+const MIN_CARDS_PER_LOOP = 6;
+
 /** German "1,0"-style one-decimal number, e.g. 4.9 → "4,9". */
 function formatAverage(value: number): string {
   return value.toLocaleString("de-DE", {
@@ -102,7 +105,12 @@ export async function TestimonialsSection({
     await getReviews();
 
   // Duplicate the list so the marquee can loop seamlessly (translateX -50%).
-  const looped = [...reviews, ...reviews];
+  // With only a few reviews one half would be narrower than a wide screen and
+  // leave an empty gap while it scrolls, so each half holds at least
+  // MIN_CARDS_PER_LOOP cards (the same reviews repeated in order).
+  const repeats = reviews.length > 0 ? Math.ceil(MIN_CARDS_PER_LOOP / reviews.length) : 0;
+  const half = Array.from({ length: repeats }, () => reviews).flat();
+  const looped = [...half, ...half];
 
   return (
     <section

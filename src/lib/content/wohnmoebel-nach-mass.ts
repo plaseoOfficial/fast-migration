@@ -53,7 +53,7 @@ export const wohnIntroStats = {
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",
   col3Body:
-    "Mehr als 72.000 Einzelteile haben unsere Fertigung schon verlassen, jedes millimetergenau ausgearbeitet und für ein bestimmtes Möbel zugeschnitten.",
+    "Mehr als 81.000 Einzelteile haben unsere Fertigung schon verlassen, jedes millimetergenau ausgearbeitet und für ein bestimmtes Möbel zugeschnitten.",
   col3CtaLabel: "Wohnmöbel online planen",
   col3CtaHref: "/moebelplaner/",
 };
@@ -285,13 +285,13 @@ export const wohnGeschichte = {
     "Garderobe nach Maß in Anthrazit mit Kommode, Ablagen und Spiegel im Flur",
   stats: [
     { value: "1996", label: "Gegründet" },
-    { value: "4.000+", label: "Projekte" },
+    { value: "4.600+", label: "Projekte" },
     { value: "1.000 m²", label: "Eigene Fertigung" },
-    { value: "72K+", label: "Gefertigte Einzelteile" },
+    { value: "81K+", label: "Gefertigte Einzelteile" },
   ],
   paragraphs: [
     "Angefangen hat Fast Systemmöbel 1996 klein, als Ein-Mann-Betrieb in einer Garage in Rahden-Tonnenheide. Fünf Jahre später zog die Fertigung nach Espelkamp, und aus dem Handwerker wurde ein Familienbetrieb.",
-    "Heute ist die zweite Generation an Bord: Andreas und Peter Fast sind seit 2010 im Unternehmen und rücken Schritt für Schritt in die Geschäftsführung. Dahinter stehen über 4.000 Projekte und mehr als 1.000 m² eigene Fertigung, dazu ein Meisterbetrieb, der weiß, was er verspricht.",
+    "Heute ist die zweite Generation an Bord: Andreas und Peter Fast sind seit 2010 im Unternehmen und rücken Schritt für Schritt in die Geschäftsführung. Dahinter stehen über 4.600 Projekte und mehr als 1.000 m² eigene Fertigung, dazu ein Meisterbetrieb, der weiß, was er verspricht.",
     "Jedes Möbel entsteht bei uns im Haus, in Eigenregie in Espelkamp gefertigt und von unserem eigenen Team eingebaut, deutschlandweit auf Anfrage. Freistehende Wohnmöbel liefern wir darüber hinaus bundesweit.",
   ],
 };

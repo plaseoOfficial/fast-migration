@@ -72,6 +72,7 @@ export const SECTION_META = [
       { name: "headingLines", type: "string[]", required: true },
       { name: "paragraphs", type: "string[]", required: true },
       { name: "images", type: "string[]", required: true },
+      { name: "imageAlts", type: "string[]", required: false },
     ],
     usedOn: ["/"],
     screenshot: `${REF}/sec3-quality.png`,
@@ -132,6 +133,7 @@ export const SECTION_META = [
     propsSummary: [
       { name: "heading / subheading / body", type: "string", required: true },
       { name: "story/kitchen/bath images + captions", type: "string", required: true },
+      { name: "kitchenImageAlt", type: "string", required: false },
       { name: "badge", type: "string", required: true },
     ],
     usedOn: ["/"],
@@ -346,6 +348,7 @@ export const SECTION_META = [
     description: "Full-width image block with a gradient overlay, an oversized heading and an underline CTA link.",
     propsSummary: [
       { name: "image", type: "string", required: true },
+      { name: "alt", type: "string", required: true },
       { name: "heading", type: "string", required: true },
       { name: "linkText", type: "string", required: true },
       { name: "href", type: "string", required: true },
@@ -610,6 +613,7 @@ usedOn: ["/", "/kuechen-nach-mass", "/einbauschraenke-nach-mass/einbauschrank-da
       { name: "title", type: "string", required: true },
       { name: "breadcrumb", type: "BreadcrumbItem[]", required: true },
       { name: "bgImage", type: "string", required: true },
+      { name: "bgAlt", type: "string", required: false },
     ],
     usedOn: ["/kontakt"],
     screenshot: `${REF}/kontakt/band-0.jpg`,

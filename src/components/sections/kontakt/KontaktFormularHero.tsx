@@ -30,6 +30,8 @@ interface KontaktFormularHeroProps {
   title: string;
   breadcrumb: BreadcrumbItem[];
   bgImage: string;
+  /** Beschreibt das Hintergrundbild; ohne Angabe gilt der Titel. */
+  bgAlt?: string;
   /**
    * Top-to-bottom scrim behind the transparent header, for white-on-photo
    * readability. Override via a full CSS `background` value.
@@ -45,7 +47,7 @@ const INPUT_STYLE: React.CSSProperties = URBANIST;
 const LABEL_CLASS = FORM_LABEL_CLASS;
 const INPUT_CLASS = FORM_FIELD_CLASS;
 
-export function KontaktFormularHero({ title, breadcrumb, bgImage, headerScrim }: KontaktFormularHeroProps) {
+export function KontaktFormularHero({ title, breadcrumb, bgImage, bgAlt, headerScrim }: KontaktFormularHeroProps) {
   const [submitted, setSubmitted] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [isPending, startTransition] = useTransition();
@@ -84,7 +86,7 @@ export function KontaktFormularHero({ title, breadcrumb, bgImage, headerScrim }:
       {/* Background image */}
       <Image
         src={bgImage}
-        alt={title}
+        alt={bgAlt ?? title}
         fill
         priority
         className="object-cover object-[50%_50%] z-0"

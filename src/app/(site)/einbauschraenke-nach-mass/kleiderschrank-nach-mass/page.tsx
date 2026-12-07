@@ -29,7 +29,7 @@ import { stripJsonLdLinks } from "@/lib/seo/jsonld";
 export const metadata: Metadata = {
   title: "Kleiderschrank nach Maß | Fast Systemmöbel",
   description:
-    "Kleiderschrank nach Maß vom Meisterbetrieb in Espelkamp: raumhoch Wand zu Wand, Dreh- oder Schiebetür, Innenausstattung nach Wunsch. Kostenloses Aufmaß.",
+    "Kleiderschrank nach Maß vom Meisterbetrieb in Espelkamp: raumhoch Wand zu Wand, Dreh- oder Schiebetür. Aufmaß kostenlos, Montage deutschlandweit auf Anfrage.",
   alternates: { canonical: "/einbauschraenke-nach-mass/kleiderschrank-nach-mass/" },
   openGraph: {
     images: [

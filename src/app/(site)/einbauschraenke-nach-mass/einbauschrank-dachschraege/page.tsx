@@ -36,7 +36,7 @@ import { stripJsonLdLinks } from "@/lib/seo/jsonld";
 export const metadata: Metadata = {
   title: "Drempelschrank nach Maß für Kniestock & Dachschräge",
   description:
-    "Drempelschrank und Kniestockschrank nach Maß vom Meisterbetrieb: passgenau an Ihre Schräge geplant, gefertigt, montiert. Kostenloses Aufmaß.",
+    "Drempelschrank und Kniestockschrank nach Maß vom Meisterbetrieb: passgenau an Ihre Schräge geplant. Aufmaß kostenlos, Montage deutschlandweit auf Anfrage.",
   alternates: { canonical: "/einbauschraenke-nach-mass/einbauschrank-dachschraege/" },
   openGraph: {
     images: [

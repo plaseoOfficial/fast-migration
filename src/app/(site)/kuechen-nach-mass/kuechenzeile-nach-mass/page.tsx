@@ -29,7 +29,7 @@ import { stripJsonLdLinks } from "@/lib/seo/jsonld";
 export const metadata: Metadata = {
   title: "Küchenzeile nach Maß vom Tischler | Fast Systemmöbel",
   description:
-    "Küchenzeile nach Maß vom Meisterbetrieb in Espelkamp: einzeilige Küche Wand zu Wand ohne Passleisten, für kleine und schmale Räume. Kostenloses Aufmaß.",
+    "Küchenzeile nach Maß vom Tischler aus Espelkamp: Wand zu Wand ohne Passleisten, auch für schmale Räume. Aufmaß kostenlos, Montage deutschlandweit auf Anfrage.",
   alternates: { canonical: "/kuechen-nach-mass/kuechenzeile-nach-mass/" },
   openGraph: {
     images: [

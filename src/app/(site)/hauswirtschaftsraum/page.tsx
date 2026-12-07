@@ -35,7 +35,7 @@ import { stripJsonLdLinks } from "@/lib/seo/jsonld";
 export const metadata: Metadata = {
   title: "Hauswirtschaftsraum einrichten nach Maß vom Tischler",
   description:
-    "Hauswirtschaftsraum einrichten nach Maß vom Meisterbetrieb in Espelkamp: Stauraum, Waschmaschinen-Verbau, Vorrat und Reinigung. Kostenloses Aufmaß vor Ort.",
+    "Hauswirtschaftsraum nach Maß vom Tischler aus Espelkamp: Stauraum, Waschmaschinen-Verbau und Vorrat. Aufmaß kostenlos, Montage deutschlandweit auf Anfrage.",
   alternates: { canonical: "/hauswirtschaftsraum/" },
   openGraph: {
     images: [

@@ -67,7 +67,7 @@ export const bsIntroStats = {
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",
   col3Body:
-    "Mehr als 72.000 Einzelteile hat unsere Fertigung verlassen. Aufmaß, Einbau und Montage übernimmt unser eigenes Team, deutschlandweit auf Anfrage. Fertige Möbel liefern wir auch bundesweit.",
+    "Mehr als 81.000 Einzelteile hat unsere Fertigung verlassen. Aufmaß, Einbau und Montage übernimmt unser eigenes Team, deutschlandweit auf Anfrage. Fertige Möbel liefern wir auch bundesweit.",
   col3CtaLabel: "Badschrank online planen",
   col3CtaHref: "/moebelplaner/",
 };
@@ -143,9 +143,8 @@ export const bsMaterial = {
   heading: "Kanten, die im feuchten Bad nicht aufquellen",
   body:
     "In billigen Schränken quellen die Kanten mit der Zeit auf, weil Wasser in die offene Klebefuge zieht. Jede Schnittkante verschließen wir mit PU-Kantenverleimung, fugenlos und feuchtigkeitsbeständig, ohne Angriffsfläche für Spritzwasser und Dampf. Wir fertigen aus Massivholz und hochwertigen, branchenüblichen Materialien. Am Markt übliche Platten wie MDF, Melaminharz oder HPL besprechen wir im Einzelfall. Etwas Wandabstand hält die Rückseite belüftet.",
-  image: `${IMG}/badezimmer-nach-mass-freistehende-badewanne.jpg`,
-  imageAlt:
-    "Freistehende Badewanne in einem Badezimmer nach Maß mit raumhohem Badschrank an der Wand",
+  image: "/images/badmoebel/badmoebel-spiegelschrank-doppelwaschtisch.jpg",
+  imageAlt: "Doppelwaschtisch mit Spiegelschrank in einem Bad mit Lotus-Tapete",
 };
 
 /** SegmentCards (shared): Ausstattung (Kit §3/MI5). Aufzählbares als Grid; nur Machbarkeit, keine Marken (Kit §9b-3). */

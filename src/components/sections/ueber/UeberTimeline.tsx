@@ -11,6 +11,8 @@ interface TimelineYear {
   title: string;
   body: string;
   image: string;
+  /** Beschreibt das Bild; ohne Angabe gilt der Titel (docs/seo/bilder.md). */
+  imageAlt?: string;
 }
 
 interface UeberTimelineProps {
@@ -237,7 +239,7 @@ export function UeberTimeline({
                     <div className="relative mb-6 aspect-[3/2] w-full overflow-hidden lg:mb-7">
                       <Image
                         src={y.image}
-                        alt={y.title}
+                        alt={y.imageAlt ?? y.title}
                         fill
                         sizes="(max-width: 1024px) 90vw, 600px"
                         className="object-cover object-top"

@@ -31,7 +31,7 @@ import {
 
 const PAGE_PATH = "/gastronomieeinrichtung";
 const DESCRIPTION =
-  "Theken, Tresen, Rückbuffets und Sitzbänke für Gastronomie und Hotel nach Maß: gebaut im Meisterbetrieb in Espelkamp, mit kostenlosem Aufmaß und Montage.";
+  "Theken, Tresen, Rückbuffets und Sitzbänke für die Gastronomie nach Maß, gebaut in Espelkamp. Aufmaß kostenlos, Montage deutschlandweit auf Anfrage.";
 
 export const metadata: Metadata = {
   title: "Gastronomieeinrichtung nach Maß: Thekenbau & Hotelmöbel",

@@ -26,7 +26,7 @@ import {
 const PAGE_PATH = "/leitstellenmoebel";
 const TITLE = "Leitstellenmöbel für Leitstand, Leitwarte und Kontrollraum";
 const DESCRIPTION =
-  "Leitstellentische, Pulte und Schränke für Leitstand und Kontrollraum: ergonomisch geplant, mit Kabelwegen und Rechnerfächern, auf Wunsch mit Technik.";
+  "Leitstellentische, Pulte und Schränke für Leitstand und Kontrollraum, mit Kabelwegen und auf Wunsch mit Technik. Montage deutschlandweit auf Anfrage.";
 
 export const metadata: Metadata = {
   title: TITLE,

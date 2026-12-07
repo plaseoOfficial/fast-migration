@@ -6,6 +6,12 @@ import { Reveal } from "@/components/Reveal";
 
 interface ExpandingImageCtaProps {
   image: string;
+  /**
+   * Beschreibt, was auf dem Bild zu sehen ist (nicht die Überschrift, nicht die
+   * Seite). Pflicht, damit kein Aufruf stillschweigend die Überschrift als
+   * Alt-Text bekommt; siehe docs/seo/bilder.md.
+   */
+  alt: string;
   heading: string;
   linkText: string;
   href: string;
@@ -14,6 +20,7 @@ interface ExpandingImageCtaProps {
 
 export function ExpandingImageCta({
   image,
+  alt,
   heading,
   linkText,
   href,
@@ -30,7 +37,7 @@ export function ExpandingImageCta({
       {/* Background image */}
       <Image
         src={image}
-        alt={heading}
+        alt={alt}
         fill
         className="object-cover"
         sizes="(max-width: 1024px) 100vw, 1224px"

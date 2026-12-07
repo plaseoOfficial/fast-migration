@@ -13,6 +13,8 @@ export interface Blurb {
 export interface TabPanel {
   title: string;
   background: string;
+  /** Beschreibt das Hintergrundbild; ohne Angabe gilt der Reitertitel. */
+  backgroundAlt?: string;
   cards: Blurb[];
 }
 

@@ -63,7 +63,7 @@ export const buchIntroStats = {
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",
   col3Body:
-    "Mehr als 72.000 Einzelteile hat unsere Fertigung verlassen. Aufmaß und Montage übernimmt unser eigenes Montageteam, deutschlandweit auf Anfrage. Steht das Regal frei, liefern wir es bundesweit.",
+    "Mehr als 81.000 Einzelteile hat unsere Fertigung verlassen. Aufmaß und Montage übernimmt unser eigenes Montageteam, deutschlandweit auf Anfrage. Steht das Regal frei, liefern wir es bundesweit.",
   col3CtaLabel: "Bücherregal online planen",
   col3CtaHref: "/moebelplaner/",
 };

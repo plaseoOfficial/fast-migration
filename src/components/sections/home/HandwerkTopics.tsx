@@ -172,7 +172,7 @@ export function HandwerkTopics({ tabs }: { tabs: TabPanel[] }) {
               <div className="topic-media">
                 <Image
                   src={t.background}
-                  alt={t.title}
+                  alt={t.backgroundAlt ?? t.title}
                   fill
                   sizes="(max-width: 1024px) 100vw, 50vw"
                   className="object-cover"
@@ -240,7 +240,7 @@ export function HandwerkTopics({ tabs }: { tabs: TabPanel[] }) {
                       <div className="topic-mini-media">
                         <Image
                           src={t.background}
-                          alt={t.title}
+                          alt={t.backgroundAlt ?? t.title}
                           fill
                           sizes="92px"
                           className="object-cover"

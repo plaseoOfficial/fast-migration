@@ -29,7 +29,7 @@ import { stripJsonLdLinks } from "@/lib/seo/jsonld";
 export const metadata: Metadata = {
   title: "Bücherregal nach Maß | Fast Systemmöbel",
   description:
-    "Bücherregal nach Maß vom Meisterbetrieb in Espelkamp: Fächer nach Buchformat, tragfähig geplant, bis unter die Decke. Kostenloses Aufmaß, eigene Montage.",
+    "Bücherregal nach Maß vom Meisterbetrieb in Espelkamp: Fächer nach Buchformat, bis unter die Decke. Aufmaß kostenlos, Montage deutschlandweit auf Anfrage.",
   alternates: { canonical: "/wohnmoebel-nach-mass/buecherregal-nach-mass/" },
   openGraph: {
     images: [

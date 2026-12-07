@@ -66,7 +66,7 @@ export const hwrIntroStats = {
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",
   col3Body:
-    "Mehr als 72.000 Einzelteile hat unsere Fertigung verlassen, jedes millimetergenau für ein bestimmtes Möbel zugeschnitten, viele für den Feuchtraum HWR.",
+    "Mehr als 81.000 Einzelteile hat unsere Fertigung verlassen, jedes millimetergenau für ein bestimmtes Möbel zugeschnitten, viele für den Feuchtraum HWR.",
   col3CtaLabel: "HWR online planen",
   col3CtaHref: "/moebelplaner/",
 };
@@ -288,13 +288,13 @@ export const hwrGeschichte = {
   anchorImageAlt: "Drei Männer aus dem Team von Fast Systemmöbel vor einem hellen Rolltor",
   stats: [
     { value: "1996", label: "Gegründet" },
-    { value: "4.000+", label: "Projekte" },
+    { value: "4.600+", label: "Projekte" },
     { value: "1.000 m²", label: "Eigene Fertigung" },
-    { value: "72K+", label: "Gefertigte Einzelteile" },
+    { value: "81K+", label: "Gefertigte Einzelteile" },
   ],
   paragraphs: [
     "Klein angefangen hat Fast Systemmöbel 1996, in einer Garage in Rahden-Tonnenheide, als Ein-Mann-Betrieb. Der Umzug nach Espelkamp kam fünf Jahre später, und mit ihm wurde aus dem einzelnen Handwerker ein Familienbetrieb.",
-    "Heute trägt die zweite Generation mit: Andreas und Peter Fast sind seit 2010 im Unternehmen und übernehmen Schritt für Schritt die Geschäftsführung. Hinter jedem Auftrag stehen mehr als 4.000 Projekte und über 1.000 m² eigene Fertigung, auch hinter Ihrem Hauswirtschaftsraum, wo Wasser und Feuchte der Verarbeitung mehr abverlangen als ein trockener Wohnraum.",
+    "Heute trägt die zweite Generation mit: Andreas und Peter Fast sind seit 2010 im Unternehmen und übernehmen Schritt für Schritt die Geschäftsführung. Hinter jedem Auftrag stehen mehr als 4.600 Projekte und über 1.000 m² eigene Fertigung, auch hinter Ihrem Hauswirtschaftsraum, wo Wasser und Feuchte der Verarbeitung mehr abverlangen als ein trockener Wohnraum.",
     "Jedes Möbel entsteht bei uns im Haus, in Eigenregie in Espelkamp. Eingebaut wird von unserem eigenen Team, deutschlandweit auf Anfrage. Freistehende HWR-Möbel liefern wir in ganz Deutschland.",
   ],
 };

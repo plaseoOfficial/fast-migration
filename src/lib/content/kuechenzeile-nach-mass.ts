@@ -10,7 +10,7 @@
  * Copy follows the Fast Systemmöbel brand voice (Sie-Anrede, handwerklich,
  * konkret, belegt, keine em-dashes). See docs/seo/brand/BRAND_VOICE.md and
  * docs/seo/brand/FACTS.md. Firmen-/Zahlenfakten (Telefon, Adresse, Geo, 1996,
- * 2. Generation, 4.000+ Projekte, 1.000 m² Fertigung, Montage deutschlandweit auf Anfrage,
+ * 2. Generation, 4.600+ Projekte, 1.000 m² Fertigung, Montage deutschlandweit auf Anfrage,
  * Homag, PU-Kanten) stammen aus dem Pillar-Modul/FACTS.md.
  *
  * Copy: Authoring-Engine (Writer/Humanizer/QC/Chefredakteur) aus dem Research-Kit
@@ -137,8 +137,8 @@ export const kzGeraete = {
   heading: "Wir planen die Zeile um Ihre Geräte herum",
   body:
     "Auf einer schmalen Zeile zählt jeder Gerätezentimeter. Wir bauen die Küchenzeile um Ihre Elektrogeräte herum, auch um die kompakten: Untertisch-Kühlschrank, schlanker 45-cm-Geschirrspüler, Kompaktbackofen oder ein Kochfeld mit zwei bis vier Zonen. Die Marken der Einbaugeräte wählen Sie frei. Wir sorgen dafür, dass alles bündig sitzt und die Zeile ihre klare Linie behält.",
-  image: `${IMG}/2025/11/IMG_9387-scaled.jpg`,
-  imageAlt: "Grifflose weiße Küchenzeile mit Rückwand in Holzoptik, Spots und Unterbaubeleuchtung",
+  image: "/images/kuechen/kuechenzeile-weiss-oberschraenke-eiche.jpg",
+  imageAlt: "Weiße Küchenzeile mit Oberschränken in Eiche, Glasvitrine, Unterbaubeleuchtung und Eichen-Arbeitsplatte",
 };
 
 /** SegmentCards (shared): Fronten & Material — nur allgemeine Kategorien (Kit §9b), Massivholz + PU-Kante belegt. */

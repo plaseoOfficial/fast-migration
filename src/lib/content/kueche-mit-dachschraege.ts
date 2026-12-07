@@ -22,8 +22,8 @@ const PATH = "/kuechen-nach-mass/kueche-mit-dachschraege/";
 const IMG = "/images";
 
 export const dsHero = {
-  bgImage: `${IMG}/einbauschraenke/einbauschrank-dachschraege-nach-mass.jpg`,
-  imageAlt: "Weißer Schrank mit Eichen-Abdeckplatte und flacher Schubladenzeile unter einer Dachschräge",
+  bgImage: "/images/kuechen/kueche-dachschraege-nach-mass-anthrazit-grifflos.jpg",
+  imageAlt: "Grifflose Küchenzeile in Anthrazit zwischen zwei Dachschrägen unter einem Dachfenster, mit Backofen und Spüle",
   title: "Küche mit Dachschräge nach Maß",
   introScrim: true,
   intro:

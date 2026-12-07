@@ -42,22 +42,30 @@ export const HOTSPOTS = [
 
 export const QUALITY_IMAGES = [
   "/images/2025/11/DSC_9747.jpg",
-  "/images/kuechen/kueche-nach-mass-u-form-weiss-eichen-esstisch.jpg",
+  "/images/kuechen/kueche-nach-mass-u-form-weiss-esstisch-eiche.jpg",
   "/images/2025/11/90d42e7b-fa9d-4a8d-a60e-ca1c5bf55cb3.jpg",
 ];
 
-export const PARALLAX_BG = "/images/2025/11/IMG_2673-scaled.jpg";
+/** Alt-Texte zu QUALITY_IMAGES, gleiche Reihenfolge: beschreiben das Bild (docs/seo/bilder.md). */
+export const QUALITY_IMAGE_ALTS = [
+  "Konferenztisch nach Maß in einem Besprechungsraum",
+  "Weiße U-Küche mit Kochinsel, davor ein Esstisch aus Eiche unter Glaskugel-Pendelleuchten",
+  "Garderobe nach Maß mit Eichen-Nische, Lamellen-Rückwand, Kleiderstange und Sitzbank zwischen grauen Hochschränken",
+];
+
+export const PARALLAX_BG = "/images/kuechen/kueche-grifflos-weiss-kochinsel-led-sockel.jpg";
 
 export const HANDWERK_STATS: CounterStat[] = [
   { value: "30", suffix: "+", label: "Jahre Maßanfertigung – seit 1996" },
-  { value: "4000", suffix: "+", label: "realisierte Wohn- und Geschäftsräume in OWL" },
-  { value: "72.000", suffix: "+", label: "gefertigte Einzelteile aus eigener Werkstatt" },
+  { value: "4600", suffix: "+", label: "realisierte Projekte" },
+  { value: "81.000", suffix: "+", label: "gefertigte Einzelteile aus eigener Werkstatt" },
 ];
 
 export const HANDWERK_TABS: TabPanel[] = [
   {
     title: "Farben",
-    background: "/images/2025/11/IMG_9387-scaled.jpg",
+    background: "/images/kuechen/kuechenzeile-weiss-oberschraenke-eiche.jpg",
+    backgroundAlt: "Weiße Küchenzeile mit Oberschränken in Eiche, Glasvitrine, Unterbaubeleuchtung und Eichen-Arbeitsplatte",
     cards: [
       { title: "Materialharmonie", description: "Wir kombinieren Holz, Lack und Stoff so, dass Farben wirken, ohne zu dominieren.", icon: "/icons/interior-design-black-icons-14.svg" },
       { title: "Stimmungsplanung", description: "Farbkonzepte entstehen bei uns aus Raumlicht und Nutzung – nicht aus dem Zufall.", icon: "/icons/interior-design-black-icons-18.svg" },
@@ -111,7 +119,8 @@ export const HANDWERK_TABS: TabPanel[] = [
   },
   {
     title: "Gewerbe",
-    background: "/images/2025/11/20181220_075204314_iOS-scaled.jpg",
+    background: "/images/bueroeinrichtung/besprechungsraum-glas-pflanzkasten-lamellen.jpg",
+    backgroundAlt: "Verglaster Besprechungsraum unter Pflanzkasten mit Eichenlamellen-Treppe",
     cards: [
       { title: "Nachhaltiges Bauen", description: "Nachhaltige Materialien und modulare Systeme ermöglichen langlebige Geschäftseinrichtungen, die sich anpassen statt veralten.", icon: "/icons/interior-design-black-icons-06.svg" },
       { title: "Flexible Raumgestaltung", description: "Vom Empfang bis zum Meetingraum – wir gestalten Arbeitswelten, die Kommunikation fördern und Produktivität steigern.", icon: "/icons/interior-design-black-icons-17.svg" },

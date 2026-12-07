@@ -17,7 +17,7 @@
  * Voice = Fast Systemmöbel (sachlich-handwerklich, "aus einer Hand", B2B,
  * Sie-Form). Facts checked against docs/seo/brand/FACTS.md: seit 1996
  * (Rahden-Tonnenheide; Espelkamp ab 2001), Meisterbetrieb (ohne Jahr), rund
- * 1.000 m² Fertigung, Homag-/CNC-Technik, 4.000+ Projekte, 72.000+ Teile,
+ * 1.000 m² Fertigung, Homag-/CNC-Technik, 4.600+ Projekte, 81.000+ Teile,
  * Familie 2. Gen. (Andreas & Peter Fast), PU-Kantenverleimung (fugenlos/feuchtigkeitsbeständig),
  * eigenes Montageteam, Montage deutschlandweit auf Anfrage, Lieferung bundesweit, Made in
  * Germany. No invented numbers, prices, lead times, awards or claims. Zero em-dashes.
@@ -60,7 +60,7 @@ export const serienIntroStats = {
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",
   col3Body:
-    "Mehr als 72.000 Einzelteile hat unsere Fertigung verlassen. Geliefert wird bundesweit in ganz Deutschland. Auf Wunsch montiert unser eigenes Team, deutschlandweit auf Anfrage. Was Sie genau brauchen, besprechen wir vorab in Ruhe mit Ihnen.",
+    "Mehr als 81.000 Einzelteile hat unsere Fertigung verlassen. Geliefert wird bundesweit in ganz Deutschland. Auf Wunsch montiert unser eigenes Team, deutschlandweit auf Anfrage. Was Sie genau brauchen, besprechen wir vorab in Ruhe mit Ihnen.",
   col3CtaLabel: "Serie persönlich besprechen",
   col3CtaHref: "#anfrage",
 };
@@ -116,7 +116,7 @@ export const serienTypische = {
     {
       title: "Sonderserien & Lohnfertigung",
       description:
-        "Sonderbauteile und Objektmöbel nach Ihrer Zeichnung oder CAD-Datei. Auch als Lohnfertigung für Tischlereien, denen für eine Serie Kapazität fehlt. Mehrere gleiche Arbeitsplätze für Leitstellen: [Leitstellenmöbel](/leitstellenmoebel/).",
+        "Sonderbauteile und Objektmöbel nach Ihrer Zeichnung oder CAD-Datei. Auch als Lohnfertigung für Tischlereien, denen für eine Serie Kapazität fehlt. Eigene Seite für Leitstellen: [Leitstellenmöbel](/leitstellenmoebel/).",
     },
   ],
 };
@@ -142,12 +142,12 @@ export const serienGeschichte = {
   stats: [
     { value: "1996", label: "Gegründet" },
     { value: "1.000 m²", label: "Eigene Fertigung" },
-    { value: "72.000+", label: "Gefertigte Teile" },
+    { value: "81.000+", label: "Gefertigte Teile" },
     { value: "bundesweit", label: "Lieferung" },
   ],
   paragraphs: [
     "Angefangen haben wir 1996 in einer Garage in Rahden-Tonnenheide. 2001 zog unsere Fertigung nach Espelkamp, wo wir heute auf rund 1.000 m² mit moderner Homag- und CNC-Technologie und einem eingespielten Team arbeiten.",
-    "Heute steht mit Andreas und Peter Fast die zweite Generation im Betrieb. Über 4.000 Projekte und mehr als 72.000 gefertigte Einzelteile stecken in unserer Erfahrung mit Maß und Stückzahl.",
+    "Heute steht mit Andreas und Peter Fast die zweite Generation im Betrieb. Über 4.600 Projekte und mehr als 81.000 gefertigte Einzelteile stecken in unserer Erfahrung mit Maß und Stückzahl.",
     "Was im Möbelbau nach Maß für einzelne Stücke entstand, zahlt sich in der Serie aus. Wir denken in Stückzahlen, Liefertreue und konstanter Qualität, ohne den handwerklichen Anspruch aufzugeben. Von der ersten Mustermöbel-Freigabe bis zur vollen Stückzahl fertigen wir in Espelkamp und liefern bundesweit. Einige [Beispielprojekte](/referenzen/) aus dieser Arbeit haben wir für Sie zusammengestellt.",
   ],
 };

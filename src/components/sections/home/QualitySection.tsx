@@ -7,9 +7,11 @@ interface QualitySectionProps {
   headingLines: string[];
   paragraphs: string[];
   images: string[];
+  /** Alt-Texte in derselben Reihenfolge wie images; fehlt einer, gilt der alte Sammeltext. */
+  imageAlts?: string[];
 }
 
-export function QualitySection({ headingLines, paragraphs, images }: QualitySectionProps) {
+export function QualitySection({ headingLines, paragraphs, images, imageAlts }: QualitySectionProps) {
   return (
     <section
       className="fast-section w-full"
@@ -52,7 +54,7 @@ export function QualitySection({ headingLines, paragraphs, images }: QualitySect
             >
               <Image
                 src={src}
-                alt="Fast Möbel Detail"
+                alt={imageAlts?.[i] ?? "Fast Möbel Detail"}
                 fill
                 sizes="(max-width: 768px) 100vw, 33vw"
                 className="object-cover transition-transform duration-700 group-hover:scale-105"

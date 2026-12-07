@@ -10,7 +10,7 @@
  * Copy follows the Fast Systemmöbel brand voice (Sie-Anrede, handwerklich,
  * konkret, belegt, keine em-dashes). See docs/seo/brand/BRAND_VOICE.md and
  * docs/seo/brand/FACTS.md. Firmen-/Zahlenfakten (Telefon, Adresse, Geo, 1996,
- * 2. Generation Andreas & Peter Fast, 4.000+ Projekte, 1.000 m² Fertigung,
+ * 2. Generation Andreas & Peter Fast, 4.600+ Projekte, 1.000 m² Fertigung,
  * Montage deutschlandweit auf Anfrage, Homag, PU-Kanten) stammen aus dem Pillar-Modul/FACTS.md.
  *
  * Bilder: echte Fast-Projektfotos unter /images/einbauschrank-dachschraege/
@@ -66,7 +66,7 @@ export const dachIntroStats = {
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",
   col3Body:
-    "Mehr als 72.000 Einzelteile hat unsere Fertigung verlassen. Die Schräge nehmen wir bei Ihnen vor Ort auf, die Montage übernimmt unser eigenes Team, deutschlandweit auf Anfrage. Unter derselben Schräge planen wir auf Wunsch auch Ihre [Küche mit Dachschräge](/kuechen-nach-mass/kueche-mit-dachschraege/).",
+    "Mehr als 81.000 Einzelteile hat unsere Fertigung verlassen. Die Schräge nehmen wir bei Ihnen vor Ort auf, die Montage übernimmt unser eigenes Team, deutschlandweit auf Anfrage. Unter derselben Schräge planen wir auf Wunsch auch Ihre [Küche mit Dachschräge](/kuechen-nach-mass/kueche-mit-dachschraege/).",
   col3CtaLabel: "Dachschräge online planen",
   col3CtaHref: "/moebelplaner/",
 };
@@ -296,13 +296,13 @@ export const dachGeschichte = {
     "Begehbare Ankleide unter Dachschräge nach Maß mit bronzefarbenen Schiebetüren und offenen Regalen",
   stats: [
     { value: "1996", label: "Gegründet" },
-    { value: "4.000+", label: "Projekte" },
+    { value: "4.600+", label: "Projekte" },
     { value: "1.000 m²", label: "Eigene Fertigung" },
-    { value: "72K+", label: "Gefertigte Einzelteile" },
+    { value: "81K+", label: "Gefertigte Einzelteile" },
   ],
   paragraphs: [
     "Fast Systemmöbel begann 1996 als Ein-Mann-Betrieb in einer Garage in Rahden-Tonnenheide. 2001 zog die Fertigung nach Espelkamp, und aus dem Gründungsbetrieb von Johann Fast wurde ein Familienunternehmen.",
-    "Heute führen Andreas und Peter Fast den Betrieb mit, die zweite Generation, seit 2010 fest im Unternehmen. Mehr als 4.000 Projekte zeigen, was dabei entstanden ist: ein Meisterbetrieb mit über 1.000 m² Fertigung, moderner Homag-Technik und einem festen Team. Darunter unzählige Dachschrägen, Drempel und Altbau-Schrägen, die wir zu passgenauem Stauraum gemacht haben.",
+    "Heute führen Andreas und Peter Fast den Betrieb mit, die zweite Generation, seit 2010 fest im Unternehmen. Mehr als 4.600 Projekte zeigen, was dabei entstanden ist: ein Meisterbetrieb mit über 1.000 m² Fertigung, moderner Homag-Technik und einem festen Team. Darunter unzählige Dachschrägen, Drempel und Altbau-Schrägen, die wir zu passgenauem Stauraum gemacht haben.",
     "Jeder Schrank entsteht bei uns im Haus. Gefertigt in Espelkamp, eingebaut von unserem eigenen Team, deutschlandweit auf Anfrage. Freistehende Schränke liefern wir bundesweit.",
   ],
 };

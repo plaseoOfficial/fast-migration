@@ -28,7 +28,7 @@ import { stripJsonLdLinks } from "@/lib/seo/jsonld";
 export const metadata: Metadata = {
   title: "Büromöbel nach Maß | Fast Systemmöbel",
   description:
-    "Büromöbel nach Maß vom Meisterbetrieb in Espelkamp: Schreibtisch, Aktenschrank, Sideboard und Regal als Programm aus einer Werkstatt. Kostenloses Aufmaß.",
+    "Büromöbel nach Maß vom Meisterbetrieb in Espelkamp: Schreibtisch, Aktenschrank, Sideboard und Regal aus einer Werkstatt. Montage deutschlandweit auf Anfrage.",
   alternates: { canonical: "/bueroeinrichtung/bueromoebel-nach-mass/" },
   openGraph: {
     images: [

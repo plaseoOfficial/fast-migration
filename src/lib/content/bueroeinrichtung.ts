@@ -50,7 +50,7 @@ export const bueroIntroStats = {
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",
   col3Body:
-    "Mehr als 72.000 Einzelteile hat unsere Fertigung verlassen. Die Montage übernimmt unser eigenes Team, deutschlandweit auf Anfrage. Lieferung bundesweit.",
+    "Mehr als 81.000 Einzelteile hat unsere Fertigung verlassen. Die Montage übernimmt unser eigenes Team, deutschlandweit auf Anfrage. Lieferung bundesweit.",
   col3CtaLabel: "Projekt anfragen",
   col3CtaHref: "#anfrage",
 };
@@ -182,7 +182,7 @@ export const bueroGeschichte = {
   stats: [
     { value: "1996", label: "Gegründet" },
     { value: "1.000 m²", label: "Eigene Fertigung" },
-    { value: "72K+", label: "Gefertigte Einzelteile" },
+    { value: "81K+", label: "Gefertigte Einzelteile" },
     { value: "bundesweit", label: "Lieferung" },
   ],
   paragraphs: [

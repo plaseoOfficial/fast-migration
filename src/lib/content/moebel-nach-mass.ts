@@ -102,11 +102,11 @@ export const mnmWarum = {
   paragraph:
     "Ihre Möbel nach Maß fertigen wir vollständig in Espelkamp, in unserem eigenen [Meisterbetrieb](/ueber-uns/). Stabile Konstruktionen und Präzision bis ins Detail sorgen dafür, dass Möbel und Raum eine Einheit bilden. Ob Kleiderschrank, Kommode, Regal oder Sideboard: Jedes Stück wird auf Ihre Bedürfnisse zugeschnitten, aus langlebigen Materialien sauber verarbeitet. Lieferung und Montage übernimmt unser eigenes Team.",
   images: [
-    { src: "/images/2025/11/20231204_095459232_iOS-scaled.jpg", alt: "Moderne Küche in Grau und Weiß", width: 600, height: 450 },
+    { src: "/images/kuechen/kueche-nach-mass-anthrazit-halbinsel-betonoptik.jpg", alt: "Küche in Anthrazit mit Halbinsel in Betonoptik, schwarzer Inselhaube und hohen Geräteschränken", width: 600, height: 335 },
     { src: "/images/2025/11/DSC_0001.jpg", alt: "Moderner Schreibtisch", width: 600, height: 400 },
     { src: "/images/2025/11/DSC_9814.jpg", alt: "Modernes, dunkelgraues Möbel", width: 600, height: 420 },
     { src: "/images/2025/11/IMG_4797-scaled.jpg", alt: "Moderne Küche mit weißen Schränken", width: 600, height: 800 },
-    { src: "/images/2025/11/20240126_145240570_iOS-scaled-e1767633226916.jpg", alt: "Moderne Küche mit hellen Schränken", width: 600, height: 380 },
+    { src: "/images/kuechen/kueche-nach-mass-creme-kochinsel-holz.jpg", alt: "Cremeweiße grifflose Küche mit Kochinsel in Holzoptik, heller Arbeitsplatte und raumhohen Hochschränken", width: 600, height: 335 },
     { src: "/images/2025/11/20181220_075204314_iOS-scaled.jpg", alt: "Moderne Sitzbank mit Holzsitz", width: 600, height: 450 },
   ],
 };
@@ -119,7 +119,7 @@ export const mnmGeschichte = {
   stats: [
     { value: "1996", label: "Gegründet" },
     { value: "1.000 m²", label: "Eigene Fertigung" },
-    { value: "72K+", label: "Gefertigte Einzelteile" },
+    { value: "81K+", label: "Gefertigte Einzelteile" },
     { value: "bundesweit", label: "Lieferung" },
   ],
   paragraphs: [
@@ -133,12 +133,14 @@ export const mnmGeschichte = {
 export const mnmCtas = {
   intro: {
     image: "/images/2025/11/IMG_6123-scaled.jpg",
+    alt: "Kochfeld flächenbündig in eine Arbeitsplatte in Holzoptik eingelassen, dahinter Sprossenfenster",
     heading: "Maßmöbel nach Ihren Vorstellungen",
     linkText: "Sprechen Sie mit uns über Ihr Projekt",
     href: "/kontakt/",
   },
   final: {
     image: "/images/2025/11/DSC_9938.jpg",
+    alt: "Regalboden in Holzoptik mit senkrechter LED-Lichtleiste, darauf eine kleine Staffelei mit Karte von Fast Systemmöbel",
     heading: "Ihr Raum verdient mehr als Standard.",
     linkText: "Kostenlose Beratung anfragen",
     href: "/kontakt/",

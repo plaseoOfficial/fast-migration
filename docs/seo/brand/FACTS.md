@@ -1,7 +1,11 @@
 # FACTS — Harte Fakten Fast Systemmöbel (verifiziert)
 
 > **Single Source of Truth für alle Zahlen/Aussagen in Texten & Schema.**
-> Stand: 2026-06-05. Recherchiert gegen die **echte Website** `fast-systemmoebel.de` + öffentliche Quellen.
+> Stand: 2026-06-05, Nachträge bis 2026-12-05. Recherchiert gegen die **echte Website** `fast-systemmoebel.de` + öffentliche Quellen.
+>
+> **Neu 2026-12-05 (vom Kunden bestätigt, gilt vor allen älteren Angaben in dieser Datei und in `docs/seo/research/*.kit.md`):**
+> **4.600+ Projekte** und **81.000+ gefertigte Einzelteile** (ersetzen 4.000+, 72.000, 72K+, „über tausend“) ·
+> **Team über 15 Personen** (ersetzt „ca. 5–10“) · Zitat **Christian Venghaus (Arminia Bielefeld)** ist echt und freigegeben.
 > Jeder Schreib-/QC-Agent prüft Claims hiergegen. **Keine Aussage in einen Text, die hier nicht ✅/🟢 ist.**
 
 **Konfidenz-Legende:**
@@ -43,15 +47,16 @@
 
 ### ⏳ Noch zu klären (Quelle prüfen, nicht raten)
 - **Garantie: GEKLÄRT → es gibt KEINE freiwillige Garantie.** Die alten AGB (Stand Mai 2021) regeln nur die gesetzliche **Sachmängelhaftung/Gewährleistung** („im Falle der Übernahme einer Garantie" nur als Wenn-dann-Klausel). → **„5 Jahre Garantie" streichen**; stattdessen Qualität/Langlebigkeit ohne Garantiezahl. ⚠️ Die AGB verkürzen die Verbraucher-Gewährleistung auf **1 Jahr** — für Neuware rechtlich heikel (§ 476 BGB = 2 Jahre); **vor 1:1-Übernahme anwaltlich prüfen.**
-- **„1.000 m² Fertigung" / „Homag-Maschinen" / „4.000+ Projekte" / „72K+ gefertigte Einzelteile": ✅ vom Kunden bestätigt (2026-06-05) → nutzbar.** (Standen auf dem Side-Boost-Staging; Fast hat die Zahlen bestätigt.)
+- **„1.000 m² Fertigung" / „Homag-Maschinen": ✅ vom Kunden bestätigt (2026-06-05) → nutzbar.** (Standen auf dem Side-Boost-Staging; Fast hat die Zahlen bestätigt.)
+- **„4.600+ Projekte" / „81.000+ gefertigte Einzelteile": ✅ vom Kunden bestätigt (2026-12-03) → nutzbar.** Kurzform im Zähler „81K+". Die alten Werte „4.000+ Projekte" und „72.000 / 72K+ Einzelteile" (bestätigt 2026-06-05) sind überholt und werden nicht mehr verwendet.
 
 ---
 
 ## ⚠️ Wichtigste Korrekturen am bestehenden Klon-Content
 1. **Gründung: 1996 in einer Garage in RAHDEN-TONNENHEIDE — nicht Espelkamp.** Espelkamp kam erst 2001. Die Formulierung „1996, Garage in Espelkamp" ist **falsch**. *(Heutige Fertigung in Espelkamp = korrekt.)* ✅ /unternehmen.html
 2. **„Meisterbetrieb seit 2013" ist nicht belegt** — Chronik nennt Tischlermeister-Einstellung 2011, kein „seit"-Jahr. ❌
-3. **Noch verboten:** „bis zu 5 Jahre Garantie" (gibt es nicht) · „25+ Jahre" · „12+ Mitarbeiter" (real ~5–10) · erfundene Preise/Preisspannen → nicht belegt/falsch. ❌ *(Inzwischen vom Kunden bestätigt → nutzbar: „1.000 m² / Homag / 4.000 Projekte / 72K Einzelteile / Montage deutschlandweit auf Anfrage / eigenes Montageteam / kostenloses Aufmaß".)*
-4. **Öffnungszeiten:** real **09:00–16:00 Uhr** (Termine nach Vereinbarung) — nicht „6–17 Uhr". ✅ /kontakt.html *(Wochentage ❓)*
+3. **Noch verboten:** „bis zu 5 Jahre Garantie" (gibt es nicht) · „25+ Jahre" · erfundene Preise/Preisspannen → nicht belegt/falsch. ❌ *(Inzwischen vom Kunden bestätigt → nutzbar: „1.000 m² / Homag / 4.600+ Projekte / 81.000+ Einzelteile / Team über 15 Personen / Montage deutschlandweit auf Anfrage / eigenes Montageteam / kostenloses Aufmaß".)*
+4. **Öffnungszeiten:** Die alte Website nannte **09:00–16:00 Uhr** (Termine nach Vereinbarung). **Stand 2026-12-05** zeigen die Kontaktseite und das Google-Unternehmensprofil **Mo–Fr 6:00–17:00 Uhr, Sa–So geschlossen**; danach richtet sich das Schema (`openingHoursSpecification`). Ob 6–17 Uhr die Werkstatt und 9–16 Uhr die Beratung meint, ist ❓ beim Kunden zu klären.
 5. **Tonalität:** Die echte Site spricht **„Du"** (Klon wurde auf „Sie" umgeschrieben) → Stil-Entscheidung nötig, siehe [BRAND_VOICE](BRAND_VOICE.md). ✅
 
 ---
@@ -87,7 +92,7 @@
 | Johann Fast | Inhaber | ✅ | Impressum |
 | Andreas Fast | Vertriebs- & Projektleitung (seine LinkedIn-Bezeichnung); „Geschäftsführer" laut Stadt-Espelkamp-Presse | 🟢/Widerspruch | LinkedIn, espelkamp.de |
 | Peter Fast | Berater vor Ort | 🟢 | kuechen-atlas |
-| Mitarbeiterzahl | ca. **5–10** (nicht „12+") | 🟢 | wlw, LinkedIn, kuechen-atlas |
+| Mitarbeiterzahl | **über 15 Personen** (Kunde, 2026-12-03; ältere Verzeichnisse nennen 5–10) | ✅ | Kunde |
 
 ## Status / Qualifikation
 - **Ausstellung rund 100 m²** in Espelkamp (ueber-uns.ts) ✅ bestätigt Max 2026-10-04.
@@ -122,11 +127,12 @@ Büroeinrichtungen · Ladenbau · **Küchen** · Badezimmer · **Einbauschränke
 ## Trust & Reputation
 | Signal | Wert | Konf. | Quelle |
 |---|---|---|---|
-| Google-Bewertungen | ~**4,2★ / ~14 Bewertungen** *(live gegenprüfen!)* | 🟢 | Aggregator |
+| Google-Bewertungen | **4,2★ / 14 Bewertungen** (Google-Unternehmensprofil, 2026-12-03) *(live gegenprüfen!)* | ✅ | Google-Profil |
+| Kundenstimmen mit Google-Logo | nur Bewertungen, die im Google-Profil stehen, **wörtlich** und ohne erfundenes Datum (Stand 2026-12-05: Fynn Sudermann, Thorsten Feldhaus, Martin K). Nicht kürzen, nicht ergänzen. | ✅ | Google-Profil |
 | Presse | **Bürgermeister-Besuch Stadt Espelkamp, 24.02.2023** (Andreas Fast, neue Maschine, Zitat zu „Qualität und Präzision") | 🟢 | espelkamp.de |
 | HWK/Innung-Mitgliedschaft | nicht belegt | ❌/❓ | — |
 | Auszeichnungen/Awards | keine gefunden | ❌/❓ | — |
-| Referenz **Arminia Bielefeld** (Zitat Christian Venghaus) | **nur Klon-Selbstaussage**, extern nicht belegt; Person Venghaus real (Head of Operations Arminia) | ❌ bis Freigabe | nur content.ts |
+| Referenz **Arminia Bielefeld** (Zitat Christian Venghaus) | echt, vom Kunden bestätigt (2026-12-03); Person Venghaus real (Head of Operations Arminia). Nur als Arminia-Zitat zeigen, **nicht als Google-Bewertung** (steht nicht im Google-Profil) | ✅ | Kunde, content.ts |
 
 ## Marken-O-Ton (✅ — zitierfähig für die Stimme)
 - „Professionell & Individuell – Weil Möbel einzigartig sind."
@@ -138,7 +144,7 @@ Büroeinrichtungen · Ladenbau · **Küchen** · Badezimmer · **Einbauschränke
 - **Anrede im Original: „Du".**
 
 ## ❌ VERBOTENE CLAIMS (nicht schreiben, bis ✅/🟢 belegt)
-„1996 in Espelkamp" (war Rahden-Tonnenheide) · „Meisterbetrieb seit 2013"/„seit <Jahr>" · „bis zu 5 Jahre Garantie" (es gibt keine) · „25+ Jahre" · „12+ Mitarbeiter" (real ~5–10) · exotische Holzarten als Alleinstellung · FSC/PEFC namentlich · „regionale Holzherkunft" · **erfundene Preise/Preisspannen** (Preise immer individuell). *(NICHT mehr verboten — Kunde bestätigt 2026-06-06: „eigenes Montageteam" (Montage seit 2026-11-25 deutschlandweit auf Anfrage statt ~200 km), „kostenloses Aufmaß".)*
+„1996 in Espelkamp" (war Rahden-Tonnenheide) · „Meisterbetrieb seit 2013"/„seit <Jahr>" · „bis zu 5 Jahre Garantie" (es gibt keine) · „25+ Jahre" · exotische Holzarten als Alleinstellung · FSC/PEFC namentlich · „regionale Holzherkunft" · **erfundene Preise/Preisspannen** (Preise immer individuell). *(NICHT mehr verboten — Kunde bestätigt 2026-06-06: „eigenes Montageteam" (Montage seit 2026-11-25 deutschlandweit auf Anfrage statt ~200 km), „kostenloses Aufmaß".)*
 
 ## ❓ Vom Kunden einzuholen (Intake)
 Hausnummer 32/32a · Öffnungszeiten-Wochentage · USt-IdNr/HRB · Garantiebedingungen · Fertigungsfläche & Maschinen · Projekt-/Kundenzahlen · „Meisterbetrieb seit"-Jahr · Andreas Fasts genauer Titel · Holzarten/Materialien · Arminia-Freigabe (Foto/Referenzschreiben) · Du vs. Sie für die neue Site.

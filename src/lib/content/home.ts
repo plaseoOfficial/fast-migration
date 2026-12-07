@@ -12,6 +12,7 @@ import {
   DISCOVER_BLURBS,
   HOTSPOTS,
   QUALITY_IMAGES,
+  QUALITY_IMAGE_ALTS,
   PARALLAX_BG,
   HANDWERK_STATS,
   HANDWERK_TABS,
@@ -142,6 +143,7 @@ export const homeQuality = {
     "Nach einem kostenlosen Aufmaß planen unsere Designer mit Ihnen jedes Detail in 3D – vom ersten Entwurf bis zur letzten Schraube. Gefertigt und montiert wird in einer Hand, von unserem eigenen Team.",
   ],
   images: QUALITY_IMAGES,
+  imageAlts: QUALITY_IMAGE_ALTS,
 };
 
 export const homeParallax = {
@@ -182,11 +184,12 @@ export const homeRaeume = {
   storyHref: "/ueber-uns/",
   storyTitle: "Unsere Geschichte",
   storyCtaLabel: "Über uns",
-  kitchenImage: "/images/kuechen/kueche-nach-mass-u-form-weiss-eichen-esstisch.jpg",
+  kitchenImage: "/images/kuechen/kueche-nach-mass-u-form-weiss-esstisch-eiche.jpg",
+  kitchenImageAlt: "Weiße U-Küche mit Kochinsel, davor ein Esstisch aus Eiche unter Glaskugel-Pendelleuchten",
   kitchenCaption: "Rückzugsort",
   bathImage: "/images/2025/11/20230829_030744000_iOS.jpg",
   bathCaption: "Wohnumgebung die Wohlfühlen verspricht",
-  badge: "Über 4 Tausend Kunden vertrauen Fast Systemmöbel",
+  badge: "Über 4.600 realisierte Projekte aus Espelkamp",
 };
 
 export const homeTestimonials = {

@@ -106,6 +106,17 @@ Ablage nach Thema: `public/images/<seite-oder-thema>/`, z. B. `public/images/lad
   neu, Browser halten die alte Fassung aber bis zu einer Woche. Deshalb ein geändertes
   Motiv unter neuem Namen ablegen.
 
+- **Wo der Alt-Text steht (Stand 12/2026).** Einige Bausteine setzten früher die
+  Überschrift oder Bildunterschrift als Alt-Text. Sie haben jetzt ein eigenes Feld,
+  das das Bild beschreibt: `ExpandingImageCta` → `alt` (Pflicht), Zeitstrahl
+  `UeberTimeline` → `imageAlt` je Jahr, `QualitySection` → `imageAlts`
+  (gleiche Reihenfolge wie `images`), `RaeumeSection` → `kitchenImageAlt`,
+  Reiter `HandwerkTopics` → `backgroundAlt` je `TabPanel`, `KontaktFormularHero`
+  → `bgAlt`. Ohne Angabe gilt das alte Verhalten; neue Bilder bekommen immer eins.
+- **Helle Kopfbilder brauchen einen Schleier.** `MnmHero` → `introScrim` (`true` =
+  Standard, ein String = eigener, stärkerer Verlauf), `UeberHero` → `introScrim`
+  (String). Weißer Text braucht mindestens 4,5 : 1 gegen den Bildhintergrund.
+
 ## 6. Vor dem Commit
 
 - [ ] Bild geöffnet und angesehen — nicht nur den Dateinamen gelesen

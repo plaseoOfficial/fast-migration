@@ -5,8 +5,11 @@
  */
 
 export const ueberHero = {
-  bgImage: "/images/2025/11/IMG_9120-scaled.jpg",
-  imageAlt: "Maßgefertigtes Möbelstück von Fast Systemmöbel",
+  bgImage: "/images/kuechen/wohnkueche-petrol-kochinsel-eiche.jpg",
+  imageAlt: "Wohnküche mit petrolfarbener Wand, Kochinsel mit dicker Eichenplatte und hellgrauen Fronten",
+  // Helle Schrankfronten rechts im Bild: Verlauf hinter dem Einstiegstext.
+  introScrim:
+    "linear-gradient(270deg, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0.35) 40%, rgba(0,0,0,0) 65%), linear-gradient(0deg, rgba(0,0,0,0.45) 0%, rgba(0,0,0,0) 60%)",
   title: "Möbel, die Ihr Zuhause verändern",
   intro:
     "Fast Systemmöbel steht für klare Planung, ehrliche Handwerksarbeit und Möbel, die exakt zu Ihrem Alltag passen. Kein Zufall. Kein Standard. Sondern präzise gefertigte Lösungen für Räume in Espelkamp und Umgebung.",
@@ -69,7 +72,8 @@ export const ueberTimeline = {
       year: "2018",
       title: "Präzision mit neuer CNC",
       body: "Eine moderne Homag-CNC ergänzt die Fertigung. Komplexere Möbel, exaktere Passungen und schnellere Abläufe. Kunden aus Minden, Hille und Rahden profitieren direkt.",
-      image: "/images/2025/11/IMG_2673-scaled.jpg",
+      image: "/images/kuechen/kueche-grifflos-weiss-kochinsel-led-sockel.jpg",
+      imageAlt: "Grifflose weiße Küche mit Kochinsel, Barhockern, zwei Backöfen in der Schrankwand und Licht im Sockel",
     },
     {
       year: "2023",
@@ -81,13 +85,15 @@ export const ueberTimeline = {
       year: "2024",
       title: "Das Team wächst weiter",
       body: "Mit Marco (Tischler) und Madi (Monteur) wächst das Know-how. Mehr Hände, mehr Erfahrung, mehr Qualität – besonders bei großen Systemmöbel-Projekten.",
-      image: "/images/kuechen/kueche-nach-mass-u-form-weiss-eichen-esstisch.jpg",
+      image: "/images/kuechen/kueche-nach-mass-u-form-weiss-esstisch-eiche.jpg",
+      imageAlt: "Weiße U-Küche mit Kochinsel, davor ein Esstisch aus Eiche unter Glaskugel-Pendelleuchten",
     },
     {
       year: "2025",
       title: "Ausbau Vertrieb & Produktion",
       body: "Ein neuer Vertriebsmitarbeiter kommt ins Team. Homag liefert eine Drillteq. Planung und Fertigung werden noch präziser – ein weiterer Schritt Richtung vollständiger Systemfertigung.",
-      image: "/images/2024/03/id-img-61.jpg",
+      image: "/images/leitstellenmoebel/leitstellenmoebel-fertigung-bearbeitungszentrum-halle.jpg",
+      imageAlt: "Bearbeitungszentrum in der Werkhalle von Fast Systemmöbel in Espelkamp",
     },
   ],
 };
@@ -146,7 +152,7 @@ export const ueberValues = {
     },
     {
       title: "Tradition",
-      body: "Seit 30 Jahren entstehen bei Fast Systemmöbel Möbel aus Erfahrung, nicht aus Trends. Planung, Materialverständnis und saubere Ausführung sind in über tausend [realisierten Projekten](/referenzen/) gewachsen, nicht über Nacht. Wir wissen, warum die Möbel halten.",
+      body: "Seit 30 Jahren entstehen bei Fast Systemmöbel Möbel aus Erfahrung, nicht aus Trends. Planung, Materialverständnis und saubere Ausführung sind in über 4.600 [realisierten Projekten](/referenzen/) gewachsen, nicht über Nacht. Wir wissen, warum die Möbel halten.",
     },
     {
       title: "Leidenschaft",

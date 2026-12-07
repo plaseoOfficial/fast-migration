@@ -27,7 +27,7 @@ const IMG = "/images/wohnmoebel";
 export const rtMeta = {
   metaTitle: "Raumteiler nach Maß | Fast Systemmöbel",
   metaDescription:
-    "Raumteiler nach Maß vom Meisterbetrieb in Espelkamp: frei stehend oder raumhoch eingepasst, von beiden Seiten nutzbar. Kostenloses Aufmaß, eigene Montage.",
+    "Raumteiler nach Maß vom Meisterbetrieb in Espelkamp: frei stehend oder raumhoch, beidseitig nutzbar. Aufmaß kostenlos, Montage deutschlandweit auf Anfrage.",
   ogDescription:
     "Raumteiler nach Maß vom Meisterbetrieb aus Espelkamp: offen als Regal, halboffen oder geschlossen als Sichtschutz, mit Stauraum auf beiden Seiten.",
 };
@@ -70,7 +70,7 @@ export const rtIntroStats = {
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",
   col3Body:
-    "Mehr als 72.000 Einzelteile hat unsere Fertigung verlassen. Wir messen kostenlos auf und montieren mit eigenem Team, deutschlandweit auf Anfrage. Einen frei stehenden Raumteiler liefern wir bundesweit.",
+    "Mehr als 81.000 Einzelteile hat unsere Fertigung verlassen. Wir messen kostenlos auf und montieren mit eigenem Team, deutschlandweit auf Anfrage. Einen frei stehenden Raumteiler liefern wir bundesweit.",
   col3CtaLabel: "Raumteiler online vorplanen",
   col3CtaHref: "/moebelplaner/",
 };
@@ -153,9 +153,8 @@ export const rtMaterial = {
   heading: "Ein Raumteiler hat keine Rückseite",
   body:
     "Einen Raumteiler sieht man von beiden Seiten, also bekommt er zwei Schauseiten. Auch hinter Schubladen schauen Sie von der anderen Seite auf eine fertige Fläche. Jede Plattenkante verschließen wir fugenlos und feuchtigkeitsbeständig mit PU-Kantenverleimung, auch an den Stirnseiten, die frei im Raum stehen. Den Korpus bauen wir aus Massivholz oder Plattenwerkstoff.",
-  image: "/images/einbauschraenke/einbauschrank-nach-mass-anthrazit-fenster.jpg",
-  imageAlt:
-    "Schrankwand in Anthrazit mit grifflosen Türen, beleuchteten offenen Fächern und Schubladen neben einer Fensterfront",
+  image: "/images/wohnmoebel/raumteiler-regal-hellblau-offene-faecher.jpg",
+  imageAlt: "Freistehendes Regal in Hellblau als Raumteiler mit offenen Fächern und Büchern in einem hellen Wohnraum",
 };
 
 /** SegmentCards (shared): Zonen, die ein Raumteiler trennt (Kit §3 Modul 3, MI 5). */

@@ -29,7 +29,7 @@ import { stripJsonLdLinks } from "@/lib/seo/jsonld";
 export const metadata: Metadata = {
   title: "Waschtischunterschrank nach Maß | Fast Systemmöbel",
   description:
-    "Waschtischunterschrank nach Maß vom Meisterbetrieb Espelkamp: hängend oder stehend, Auszüge um den Siphon, PU-Kante. Kostenloses Aufmaß vor Ort.",
+    "Waschtischunterschrank nach Maß aus Espelkamp: hängend oder stehend, Auszüge um den Siphon. Aufmaß kostenlos, Montage deutschlandweit auf Anfrage.",
   alternates: { canonical: "/badmoebel-nach-mass/waschtischunterschrank-nach-mass/" },
   openGraph: {
     images: [

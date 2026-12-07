@@ -29,7 +29,7 @@ import { stripJsonLdLinks } from "@/lib/seo/jsonld";
 export const metadata: Metadata = {
   title: "Regal nach Maß | Fast Systemmöbel",
   description:
-    "Regal nach Maß vom Meisterbetrieb in Espelkamp: offenes Regal Wand zu Wand, in Nische, Ecke und bis unter die Decke. Kostenloses Aufmaß, eigene Montage.",
+    "Regal nach Maß vom Meisterbetrieb in Espelkamp: Wand zu Wand, in Nische oder Ecke, bis unter die Decke. Aufmaß kostenlos, Montage deutschlandweit auf Anfrage.",
   alternates: { canonical: "/wohnmoebel-nach-mass/regal-nach-mass/" },
   openGraph: {
     images: [

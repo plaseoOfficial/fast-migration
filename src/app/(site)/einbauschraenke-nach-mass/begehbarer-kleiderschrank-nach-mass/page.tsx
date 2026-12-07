@@ -34,7 +34,7 @@ import { stripJsonLdLinks } from "@/lib/seo/jsonld";
 export const metadata: Metadata = {
   title: "Begehbarer Kleiderschrank: Maße, Formen und Planung | Fast Systemmöbel",
   description:
-    "Begehbarer Kleiderschrank planen: Raumtiefe rechnen, Form wählen, im Möbelplaner skizzieren oder vom Tischler planen lassen. Kostenloses Aufmaß.",
+    "Begehbarer Kleiderschrank planen: Raumtiefe rechnen, Form wählen, selbst skizzieren oder vom Tischler planen lassen. Montage deutschlandweit auf Anfrage.",
   alternates: { canonical: "/einbauschraenke-nach-mass/begehbarer-kleiderschrank-nach-mass/" },
   openGraph: {
     images: [

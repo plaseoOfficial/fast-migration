@@ -28,7 +28,7 @@ import { stripJsonLdLinks } from "@/lib/seo/jsonld";
 
 const TITLE = "Waschmaschinenschrank nach Maß | Fast Systemmöbel";
 const DESCRIPTION =
-  "Waschmaschinenschrank nach Maß vom Meisterbetrieb Espelkamp: Waschturm oder nebeneinander, um Ihre Geräte gebaut, Lüftung mitgeplant. Kostenloses Aufmaß.";
+  "Waschmaschinenschrank nach Maß aus Espelkamp: Waschturm oder nebeneinander, Lüftung mitgeplant. Aufmaß kostenlos, Montage deutschlandweit auf Anfrage.";
 
 export const metadata: Metadata = {
   title: TITLE,

@@ -28,7 +28,7 @@ import { stripJsonLdLinks } from "@/lib/seo/jsonld";
 export const metadata: Metadata = {
   title: "Garderobe nach Maß | Fast Systemmöbel",
   description:
-    "Garderobe nach Maß vom Meisterbetrieb in Espelkamp: Schrank, Sitzbank und Spiegel für den Flur, millimetergenau geplant. Kostenloses Aufmaß, eigene Montage.",
+    "Garderobe nach Maß vom Meisterbetrieb in Espelkamp: Schrank, Sitzbank und Spiegel für den Flur. Aufmaß kostenlos, eigene Montage deutschlandweit auf Anfrage.",
   alternates: { canonical: "/einbauschraenke-nach-mass/garderobe-nach-mass/" },
   openGraph: {
     images: [

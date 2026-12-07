@@ -55,7 +55,7 @@ export const praxisIntroStats = {
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",
   col3Body:
-    "Mehr als 72.000 Einzelteile hat unsere Fertigung verlassen. Komplette Praxen mit Möbeln und Montage realisieren wir deutschlandweit auf Anfrage. Einzelne Möbel liefern wir bundesweit.",
+    "Mehr als 81.000 Einzelteile hat unsere Fertigung verlassen. Komplette Praxen mit Möbeln und Montage realisieren wir deutschlandweit auf Anfrage. Einzelne Möbel liefern wir bundesweit.",
   col3CtaLabel: "Projekt anfragen",
   col3CtaHref: "#anfrage",
 };
@@ -248,8 +248,8 @@ export const praxisGeschichte = {
   stats: [
     { value: "1996", label: "Gegründet" },
     { value: "1.000 m²", label: "Eigene Fertigung" },
-    { value: "72K+", label: "Gefertigte Einzelteile" },
-    { value: "4.000+", label: "Projekte gefertigt" },
+    { value: "81K+", label: "Gefertigte Einzelteile" },
+    { value: "4.600+", label: "Projekte gefertigt" },
   ],
   paragraphs: [
     "Fast Systemmöbel begann 1996 als Ein-Mann-Betrieb in einer Garage in Rahden-Tonnenheide, 2001 zog die Fertigung nach Espelkamp. Heute führt die Familie Fast den Betrieb in zweiter Generation.",

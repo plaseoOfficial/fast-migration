@@ -29,7 +29,7 @@ import { stripJsonLdLinks } from "@/lib/seo/jsonld";
 export const metadata: Metadata = {
   title: "Büroplanung nach Maß | Fast Systemmöbel",
   description:
-    "Büroplanung vom Meisterbetrieb in Espelkamp: Flächen, Zonen und Arbeitsplätze geplant, gefertigt und montiert aus einer Hand. Kostenloses Aufmaß vor Ort.",
+    "Büroplanung vom Meisterbetrieb in Espelkamp: Flächen, Zonen und Arbeitsplätze aus einer Hand geplant und gefertigt. Montage deutschlandweit auf Anfrage.",
   alternates: { canonical: "/bueroeinrichtung/bueroplanung/" },
   openGraph: {
     images: [

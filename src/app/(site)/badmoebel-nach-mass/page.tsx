@@ -35,7 +35,7 @@ import { stripJsonLdLinks } from "@/lib/seo/jsonld";
 export const metadata: Metadata = {
   title: "Badmöbel nach Maß: Planung, Fertigung & Montage",
   description:
-    "Badmöbel nach Maß vom Meisterbetrieb in Espelkamp: Waschtisch, Unterschrank und Spiegelschrank, feuchtigkeitsbeständig verarbeitet. Kostenloses Aufmaß vor Ort.",
+    "Badmöbel nach Maß vom Meisterbetrieb in Espelkamp: Waschtisch, Unterschrank und Spiegelschrank. Aufmaß kostenlos, Montage deutschlandweit auf Anfrage.",
   alternates: { canonical: "/badmoebel-nach-mass/" },
   openGraph: {
     images: [
