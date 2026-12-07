@@ -14,6 +14,8 @@ interface RaeumeSectionProps {
   storyTitle: string;
   storyCtaLabel: string;
   kitchenImage: string;
+  /** Beschreibt das Küchenbild; ohne Angabe gilt die Bildunterschrift. */
+  kitchenImageAlt?: string;
   kitchenCaption: string;
   bathImage: string;
   bathCaption: string;
@@ -31,6 +33,7 @@ export function RaeumeSection({
   storyTitle,
   storyCtaLabel,
   kitchenImage,
+  kitchenImageAlt,
   kitchenCaption,
   bathImage,
   bathCaption,
@@ -130,7 +133,7 @@ export function RaeumeSection({
           <div className="group relative aspect-[4/5] overflow-hidden rounded-md bg-[rgb(61,61,61)]">
             <Image
               src={kitchenImage}
-              alt={kitchenCaption}
+              alt={kitchenImageAlt ?? kitchenCaption}
               fill
               sizes="(max-width: 1024px) 100vw, 33vw"
               className="object-cover transition-transform duration-700 group-hover:scale-105"

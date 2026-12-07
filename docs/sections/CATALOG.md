@@ -357,6 +357,7 @@ _Prop-less (page-specific content)._
 | `headingLines` | `string[]` | yes |
 | `paragraphs` | `string[]` | yes |
 | `images` | `string[]` | yes |
+| `imageAlts` | `string[]` | no |
 
 ![Home — Quality](../design-references/sec3-quality.png)
 
@@ -424,6 +425,7 @@ _Prop-less (page-specific content)._
 | --- | --- | --- |
 | `heading / subheading / body` | `string` | yes |
 | `story/kitchen/bath images + captions` | `string` | yes |
+| `kitchenImageAlt` | `string` | no |
 | `badge` | `string` | yes |
 
 ![Home — Räume Showcase](../design-references/sec7-raeume.png)
@@ -680,6 +682,7 @@ _Prop-less (page-specific content)._
 | `title` | `string` | yes |
 | `breadcrumb` | `BreadcrumbItem[]` | yes |
 | `bgImage` | `string` | yes |
+| `bgAlt` | `string` | no |
 
 ![Kontakt — Formular-Hero](../design-references/kontakt/band-0.jpg)
 

@@ -78,7 +78,8 @@ export default function KontaktPage() {
           { label: "Fast Systemmöbel", href: "/" },
           { label: "Kontakt" },
         ]}
-        bgImage="/images/2025/11/IMG_9387-scaled.jpg"
+        bgImage="/images/kuechen/kuechenzeile-weiss-oberschraenke-eiche.jpg"
+        bgAlt="Weiße Küchenzeile mit Oberschränken in Eiche, Glasvitrine, Unterbaubeleuchtung und Eichen-Arbeitsplatte"
       />
       <PartnerCarousel />
       <KontaktStandort />

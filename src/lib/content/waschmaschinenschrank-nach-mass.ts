@@ -37,9 +37,13 @@ const PATH = "/hauswirtschaftsraum/waschmaschinenschrank-nach-mass/";
 const IMG = "/images/einbauschraenke";
 
 export const wmsHero = {
-  bgImage: `${IMG}/einbauschrank-nach-mass-anthrazit-regalnische.jpg`,
-  imageAlt: "Einbauschrank nach Maß in Anthrazit mit offener Regalnische, Wand zu Wand",
+  bgImage: "/images/hauswirtschaftsraum/hauswirtschaftsraum-waschmaschine-ausgussbecken-hochschraenke.jpg",
+  imageAlt:
+    "Hauswirtschaftsraum mit Waschmaschine unter der Arbeitsplatte, Ausgussbecken, offenen Fächern, Hochschränken und Wäschestangen",
   title: "Waschmaschinenschrank nach Maß, gebaut um Ihre Geräte",
+  // Helles Foto (weißer Raum): stärkerer Verlauf, damit der Einstiegstext rechts lesbar bleibt.
+  introScrim:
+    "linear-gradient(270deg, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0.35) 40%, rgba(0,0,0,0) 65%), linear-gradient(0deg, rgba(0,0,0,0.45) 0%, rgba(0,0,0,0) 60%)",
   intro:
     "Ein Waschmaschinenschrank nach Maß ist der Verbau um die Waschmaschine und den Trockner, die Sie schon haben, millimetergenau in Nische, Hauswirtschaftsraum oder Waschküche. Luftwege und Anschlüsse planen wir von Anfang an mit. Wir fertigen ihn in unserem Tischler-Meisterbetrieb in Espelkamp und bauen ihn mit eigenem Team ein.",
   breadcrumb: [

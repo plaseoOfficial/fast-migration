@@ -137,8 +137,8 @@ export const kzGeraete = {
   heading: "Wir planen die Zeile um Ihre Geräte herum",
   body:
     "Auf einer schmalen Zeile zählt jeder Gerätezentimeter. Wir bauen die Küchenzeile um Ihre Elektrogeräte herum, auch um die kompakten: Untertisch-Kühlschrank, schlanker 45-cm-Geschirrspüler, Kompaktbackofen oder ein Kochfeld mit zwei bis vier Zonen. Die Marken der Einbaugeräte wählen Sie frei. Wir sorgen dafür, dass alles bündig sitzt und die Zeile ihre klare Linie behält.",
-  image: `${IMG}/2025/11/IMG_9387-scaled.jpg`,
-  imageAlt: "Grifflose weiße Küchenzeile mit Rückwand in Holzoptik, Spots und Unterbaubeleuchtung",
+  image: "/images/kuechen/kuechenzeile-weiss-oberschraenke-eiche.jpg",
+  imageAlt: "Weiße Küchenzeile mit Oberschränken in Eiche, Glasvitrine, Unterbaubeleuchtung und Eichen-Arbeitsplatte",
 };
 
 /** SegmentCards (shared): Fronten & Material — nur allgemeine Kategorien (Kit §9b), Massivholz + PU-Kante belegt. */

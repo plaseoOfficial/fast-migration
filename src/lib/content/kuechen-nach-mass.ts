@@ -31,8 +31,8 @@ export const kuechenIntroStats = {
   introBold: "Zentimeter",
   introAfter:
     ". So entsteht eine Küche, die genau in Ihren Raum passt, sich an Ihren Alltag anpasst und über Jahre hält.",
-  bandImage: "/images/2025/11/20240126_145240570_iOS-scaled-e1767633226916.jpg",
-  bandAlt: "Helle Küche nach Maß mit Kochinsel und Arbeitsplatte in Marmoroptik",
+  bandImage: "/images/kuechen/kueche-nach-mass-creme-kochinsel-holz-panorama.jpg",
+  bandAlt: "Cremeweiße grifflose Küche mit Kochinsel in Holzoptik, heller Arbeitsplatte und raumhohen Hochschränken",
   col1Title: "Küche planen",
   col1Body:
     "Wir planen Ihre Küche um Sie herum: Grundriss, Laufwege, Stauraum, Arbeitshöhen. Sie erzählen uns, wie Sie kochen und leben, danach richten wir die Küche aus. Markengeräte aller gängigen Hersteller planen wir passgenau ein, vom Backofen bis zur Dunstabzugshaube. Die Geräte wählen Sie frei. Wie Sie sich vorbereiten, zeigt unser Ratgeber, [Ihre Küche Schritt für Schritt zu planen](/kuechen-nach-mass/kueche-planen/).",
@@ -55,15 +55,15 @@ export const kuechenProcess = {
   paragraph:
     "Erst beraten wir und nehmen vor Ort kostenlos Maß. Dann [planen wir Ihre Küche in 3D](/kuechen-nach-mass/kueche-planen/), mit Geräten, Anschlüssen und Laufwegen, und Sie sehen Ihre Küche, bevor das erste Bauteil entsteht. Nach Ihrer Freigabe fertigen wir auf Homag-Technik in Espelkamp, montiert wird zum verbindlichen Termin von unserem eigenen Team. Ein Ansprechpartner von der Beratung bis zur Abnahme.",
   paragraphStrong: "Made in Germany.",
-  image: "/images/2025/11/20231204_095459232_iOS-scaled.jpg",
-  imageAlt: "Küche in Anthrazit mit heller Halbinsel und schwarzer Dunstabzugshaube",
+  image: "/images/kuechen/kueche-nach-mass-anthrazit-halbinsel-betonoptik.jpg",
+  imageAlt: "Küche in Anthrazit mit Halbinsel in Betonoptik, schwarzer Inselhaube und hohen Geräteschränken",
 };
 
 /** Kitchen types: drive the MnmTypische rows AND the JSON-LD ItemList / hasOfferCatalog. */
 export const kuechenTypische = {
   heading: "Küchen nach Maß für jeden Grundriss und Stil",
-  image1: "/images/kuechen/kueche-nach-mass-u-form-weiss-eichen-esstisch.jpg",
-  image1Alt: "Weiße U-Küche nach Maß mit Esstisch aus Eiche und Glas-Pendelleuchten",
+  image1: "/images/kuechen/kueche-nach-mass-u-form-weiss-esstisch-eiche.jpg",
+  image1Alt: "Weiße U-Küche mit Kochinsel, davor ein Esstisch aus Eiche unter Glaskugel-Pendelleuchten",
   image2: "/images/kuechen/kueche-nach-mass-marmor-insel-anthrazit.jpg",
   image2Alt: "Offene Küche nach Maß mit anthrazitfarbener Insel und Arbeitsplatten in Marmoroptik, hellen Hochschränken und Pendelleuchten",
   row1: [
@@ -107,7 +107,7 @@ export const kuechenWarum = {
   paragraph:
     "Im Küchenstudio wählen Sie meist aus dem Programm eines Herstellers, in dessen Rastermaßen. Für einen rechteckigen Raum mit freien Wänden passt das oft gut. Der Tischler lohnt sich, wenn der Raum nicht ins Raster passt: schräge Wände, Nischen, Pfeiler, niedrige Decken, oder wenn die Küche Wand zu Wand ohne Passleisten sitzen soll. Wir messen selbst auf, fertigen jedes Teil in Espelkamp und bauen es mit unserem eigenen Team ein. Fronten, Materialien und Geräte wählen Sie frei. Wie das aussieht, zeigen unsere [Referenzen](/referenzen/).",
   images: [
-    { src: "/images/2025/11/IMG_4797-scaled.jpg", alt: "Weiße Küche mit schwarzen Griffen, Holz-Arbeitsplatte und Metrofliesen", width: 600, height: 800 },
+    { src: "/images/kuechen/kuechenauszug-nach-mass-fast-etikett.jpg", alt: "Geöffneter Auszug einer weißen Küche, auf der Schubkasten-Innenseite das Etikett von Fast Systemmöbel", width: 600, height: 800 },
     { src: "/images/2025/11/IMG_6123-scaled.jpg", alt: "Kochfeld in einer Holz-Arbeitsplatte vor Sprossenfenstern", width: 600, height: 450 },
   ],
 };

@@ -35,7 +35,7 @@ export const referenzenHero = {
     "Maßanfertigung seit 1996, gebündelt an einem Ort: realisierte Küchen, Wohnmöbel, Büro- und Objekteinrichtungen aus unserer Werkstatt in Espelkamp. Jedes Projekt zeigt, wie aus Planung, Handwerk und Montage ein fertiger Raum wird.",
   // Collage of real, verified projects across both pillars (mobile 2×2, desktop strip).
   images: [
-    { src: "/images/kuechen/kueche-nach-mass-u-form-weiss-eichen-esstisch.jpg", alt: "Weiße U-Küche nach Maß mit Esstisch aus Eiche und Glas-Pendelleuchten" },
+    { src: "/images/kuechen/kueche-nach-mass-u-form-weiss-esstisch-eiche.jpg", alt: "Weiße U-Küche mit Kochinsel, davor ein Esstisch aus Eiche unter Glaskugel-Pendelleuchten" },
     { src: "/images/2025/11/DSC_9814.jpg", alt: "Sideboard nach Maß in Betonoptik" },
     { src: "/images/2025/11/DSC_9747.jpg", alt: "Konferenzraum mit Tisch nach Maß" },
     { src: "/images/2025/11/DSC_0001.jpg", alt: "Büromöbel nach Maß am Fenster" },
@@ -60,8 +60,8 @@ export const referenzenGrid = {
   ] satisfies ReferenzCategory[],
   projects: [
     {
-      image: "/images/kuechen/kueche-nach-mass-u-form-weiss-eichen-esstisch.jpg",
-      imageAlt: "Offene Küche nach Maß mit Kochinsel und grifflosen Fronten",
+      image: "/images/kuechen/kueche-nach-mass-u-form-weiss-esstisch-eiche.jpg",
+      imageAlt: "Weiße U-Küche mit Kochinsel, davor ein Esstisch aus Eiche unter Glaskugel-Pendelleuchten",
       category: "Küchen nach Maß",
       categoryKey: "kuechen",
       title: "Offene Wohnküche mit Kochinsel",

@@ -65,8 +65,8 @@ export const badIntroStats = {
 export const badProcessSteps = {
   eyebrow: "So läuft es ab",
   heading: "Ihre Badmöbel, alles aus einer Hand",
-  image: "/images/einbauschraenke/einbauschrank-montage-espelkamp.jpg",
-  imageAlt: "Monteure von Fast Systemmöbel bei der Montage eines Einbaumöbels vor Ort",
+  image: "/images/badmoebel/waschtisch-nach-mass-eiche-zwei-aufsatzbecken.jpg",
+  imageAlt: "Waschtisch mit Eichenfront, geöffnetem Schubkasten und zwei Aufsatzbecken",
   steps: [
     {
       title: "Beratung",

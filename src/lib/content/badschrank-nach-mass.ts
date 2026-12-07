@@ -143,9 +143,8 @@ export const bsMaterial = {
   heading: "Kanten, die im feuchten Bad nicht aufquellen",
   body:
     "In billigen Schränken quellen die Kanten mit der Zeit auf, weil Wasser in die offene Klebefuge zieht. Jede Schnittkante verschließen wir mit PU-Kantenverleimung, fugenlos und feuchtigkeitsbeständig, ohne Angriffsfläche für Spritzwasser und Dampf. Wir fertigen aus Massivholz und hochwertigen, branchenüblichen Materialien. Am Markt übliche Platten wie MDF, Melaminharz oder HPL besprechen wir im Einzelfall. Etwas Wandabstand hält die Rückseite belüftet.",
-  image: `${IMG}/badezimmer-nach-mass-freistehende-badewanne.jpg`,
-  imageAlt:
-    "Freistehende Badewanne in einem Badezimmer nach Maß mit raumhohem Badschrank an der Wand",
+  image: "/images/badmoebel/badmoebel-spiegelschrank-doppelwaschtisch.jpg",
+  imageAlt: "Doppelwaschtisch mit Spiegelschrank in einem Bad mit Lotus-Tapete",
 };
 
 /** SegmentCards (shared): Ausstattung (Kit §3/MI5). Aufzählbares als Grid; nur Machbarkeit, keine Marken (Kit §9b-3). */

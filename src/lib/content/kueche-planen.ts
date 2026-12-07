@@ -243,8 +243,8 @@ export const planenTischler = {
   heading: "Was ein Tischler bei der Planung anders macht",
   body:
     "Ein Online-Konfigurator rechnet mit festen Rastermaßen, eine Serienküche ebenso. Als Meisterbetrieb in Espelkamp planen wir Ihre Küche um den echten Raum herum: schiefe Wände, Nischen und [Dachschrägen](/kuechen-nach-mass/kueche-mit-dachschraege/) sind für uns Alltag, kein Sonderfall. Wir nehmen ein kostenloses Aufmaß, planen in 3D, fertigen in Eigenregie und bauen Wand zu Wand ohne Passleisten, montiert vom eigenen Team. Wie eine solche [Küche nach Maß](/kuechen-nach-mass/) entsteht, zeigt unsere Übersicht.",
-  image: "/images/2025/11/20231204_095459232_iOS-scaled.jpg",
-  imageAlt: "Küche in Anthrazit mit heller Halbinsel und schwarzer Dunstabzugshaube",
+  image: "/images/kuechen/kueche-nach-mass-anthrazit-halbinsel-betonoptik.jpg",
+  imageAlt: "Küche in Anthrazit mit Halbinsel in Betonoptik, schwarzer Inselhaube und hohen Geräteschränken",
   stat: { value: "kostenlos", label: "Aufmaß vor Ort" },
 };
 

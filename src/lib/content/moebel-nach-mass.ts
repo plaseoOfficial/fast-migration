@@ -102,11 +102,11 @@ export const mnmWarum = {
   paragraph:
     "Ihre Möbel nach Maß fertigen wir vollständig in Espelkamp, in unserem eigenen [Meisterbetrieb](/ueber-uns/). Stabile Konstruktionen und Präzision bis ins Detail sorgen dafür, dass Möbel und Raum eine Einheit bilden. Ob Kleiderschrank, Kommode, Regal oder Sideboard: Jedes Stück wird auf Ihre Bedürfnisse zugeschnitten, aus langlebigen Materialien sauber verarbeitet. Lieferung und Montage übernimmt unser eigenes Team.",
   images: [
-    { src: "/images/2025/11/20231204_095459232_iOS-scaled.jpg", alt: "Moderne Küche in Grau und Weiß", width: 600, height: 450 },
+    { src: "/images/kuechen/kueche-nach-mass-anthrazit-halbinsel-betonoptik.jpg", alt: "Küche in Anthrazit mit Halbinsel in Betonoptik, schwarzer Inselhaube und hohen Geräteschränken", width: 600, height: 335 },
     { src: "/images/2025/11/DSC_0001.jpg", alt: "Moderner Schreibtisch", width: 600, height: 400 },
     { src: "/images/2025/11/DSC_9814.jpg", alt: "Modernes, dunkelgraues Möbel", width: 600, height: 420 },
     { src: "/images/2025/11/IMG_4797-scaled.jpg", alt: "Moderne Küche mit weißen Schränken", width: 600, height: 800 },
-    { src: "/images/2025/11/20240126_145240570_iOS-scaled-e1767633226916.jpg", alt: "Moderne Küche mit hellen Schränken", width: 600, height: 380 },
+    { src: "/images/kuechen/kueche-nach-mass-creme-kochinsel-holz.jpg", alt: "Cremeweiße grifflose Küche mit Kochinsel in Holzoptik, heller Arbeitsplatte und raumhohen Hochschränken", width: 600, height: 335 },
     { src: "/images/2025/11/20181220_075204314_iOS-scaled.jpg", alt: "Moderne Sitzbank mit Holzsitz", width: 600, height: 450 },
   ],
 };

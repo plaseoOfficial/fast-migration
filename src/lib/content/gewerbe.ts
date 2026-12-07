@@ -70,16 +70,16 @@ export const gewerbeLadenGastro = {
   ladenImageAlt: "Ladeneinrichtung – OBST & GEMÜSE Markt",
   mosaic: [
     {
-      src: "/images/2025/11/20230829_030744000_iOS.jpg",
-      alt: "Modernes Bad mit Holzwaschtisch",
+      src: "/images/bueroeinrichtung/teekueche-nach-mass-schwarz-eichenlamellen.jpg",
+      alt: "Teeküche mit schwarzen Fronten vor einer Wand aus Eichenlamellen, darüber ein Wandboard",
     },
     {
       src: "/images/2025/11/DSC07129-Kopie-scaled.jpg",
       alt: "Zwei Personen blättern",
     },
     {
-      src: "/images/2025/11/20181220_075204314_iOS-scaled.jpg",
-      alt: "Moderne Sitzbank mit Holzsitz",
+      src: "/images/objekteinrichtung/lehrkueche-vier-kochinseln-nach-mass.jpg",
+      alt: "Gemeinschaftsküche mit vier Kochinseln in Weiß mit Eichen-Arbeitsplatten unter einer Rasterdecke",
     },
   ],
   gastroHeading: "Gastromöbel, die magisch anziehen",
@@ -145,11 +145,11 @@ export const gewerbeWarum = {
   eyebrow: "HANDWERK, TECHNIK UND KLARE PROZESSE.",
   gallery: [
     {
-      src: "/images/2025/11/IMG_9120-scaled.jpg",
-      alt: "Moderner Badschrank",
-      caption: "Maßgefertigter Schrank",
+      src: "/images/bueroeinrichtung/teekueche-nach-mass-weiss-glasrueckwand.jpg",
+      alt: "Teeküche mit weißen Hochglanzfronten, zwei Hochschränken und Glasrückwand mit Birkenwald-Motiv",
+      caption: "Teeküche nach Maß",
       width: 600,
-      height: 600,
+      height: 335,
     },
     {
       src: "/images/2025/11/DSC_9747.jpg",
@@ -166,18 +166,18 @@ export const gewerbeWarum = {
       height: 900,
     },
     {
-      src: "/images/2025/11/WhatsApp-Bild-2025-04-01-um-22.54.05_fab2d495.jpg",
-      alt: "Moderner Ankleidebereich",
-      caption: "Ankleide nach Maß",
+      src: "/images/bueroeinrichtung/schreibtisch-nach-mass-betonoptik-eiche.jpg",
+      alt: "Schreibtisch in Betonoptik mit Eichen-Seitenteil vor einer Fensterfront",
+      caption: "Schreibtisch nach Maß",
       width: 600,
-      height: 900,
+      height: 335,
     },
     {
-      src: "/images/2025/11/20231220_131839984_iOS-scaled.jpg",
-      alt: "Modernes Büro mit Holzlamellenwand",
-      caption: "Büro mit Holzlamellen",
+      src: "/images/bueroeinrichtung/besprechungsraum-glas-eichenlamellen-treppe.jpg",
+      alt: "Verglaster Besprechungsraum mit Pflanzkasten auf dem Dach, daneben eine Treppe hinter Eichenlamellen",
+      caption: "Besprechungsraum mit Glaswand",
       width: 600,
-      height: 900,
+      height: 335,
     },
   ],
   bodyParagraph:
