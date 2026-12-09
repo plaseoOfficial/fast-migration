@@ -157,6 +157,8 @@ export const PAGES: PageNode[] = [
   { slug: "/bueroeinrichtung/bueroschraenke-nach-mass/", type: "product", silo: "buero", audience: "gewerbe", parent: "/bueroeinrichtung/", built: true, contentModule: "bueroschraenke-nach-mass", mustExempt: ["/moebelplaner/"] },
   // Büro spoke (cluster child): Ratgeber „Konferenzraum einrichten" (How-to, Route im Cluster laut keyword-map)
   { slug: "/bueroeinrichtung/konferenzraum-einrichten/", type: "cluster-article", silo: "buero", audience: "gewerbe", parent: "/bueroeinrichtung/", built: true, contentModule: "konferenzraum-einrichten" },
+  // Büro spoke (cluster child): Konferenztisch nach Maß (der Besprechungstisch als Einzelmöbel; Live-Planer hat keinen Tisch → kein /moebelplaner/)
+  { slug: "/bueroeinrichtung/konferenztisch-nach-mass/", type: "product", silo: "buero", audience: "gewerbe", parent: "/bueroeinrichtung/", built: true, contentModule: "konferenztisch-nach-mass", mustExempt: ["/moebelplaner/"] },
 
   // Conversion + brand (neutral)
   { slug: "/moebelplaner/", type: "conversion", silo: "", audience: "neutral", parent: "/", built: true },
@@ -655,6 +657,12 @@ export const ANCHORS: Record<string, AnchorSet> = {
     partial: ["Besprechungsraum einrichten", "Konferenzraum planen"],
     brand: ["Konferenzraum-Ratgeber von Fast Systemmöbel"],
     descriptive: ["so richten Sie Ihren Besprechungsraum ein", "zum Ratgeber Konferenzraum"],
+  },
+  "/bueroeinrichtung/konferenztisch-nach-mass/": {
+    exact: ["Konferenztisch nach Maß"],
+    partial: ["Besprechungstisch nach Maß", "maßgefertigter Konferenztisch", "Konferenztisch vom Tischler", "Konferenztische nach Maß"],
+    brand: ["Konferenztische von Fast Systemmöbel"],
+    descriptive: ["den Besprechungstisch passend zum Raum bauen lassen", "zum Konferenztisch nach Maß"],
   },
 };
 

@@ -265,7 +265,7 @@ export const bmFaq = {
     {
       question: "Kann ich Kabel und Technik in die Möbel integrieren lassen?",
       answer:
-        "Ja. Strom, Daten und Kabelführung nehmen wir in der 3D-Planung gleich mit auf, damit später kein Kabel offen unter dem Tisch hängt. Wie genau das aussieht, klären wir gemeinsam. Für den Konferenztisch steht es im Ratgeber [Besprechungsraum einrichten](/bueroeinrichtung/konferenzraum-einrichten/).",
+        "Ja. Strom, Daten und Kabelführung nehmen wir in der 3D-Planung gleich mit auf, damit später kein Kabel offen unter dem Tisch hängt. Wie genau das aussieht, klären wir gemeinsam. Für den Konferenztisch steht es im Ratgeber [Besprechungsraum einrichten](/bueroeinrichtung/konferenzraum-einrichten/), den Tisch selbst zeigt die Seite [Besprechungstisch nach Maß](/bueroeinrichtung/konferenztisch-nach-mass/).",
     },
     {
       question: "Werden die Büromöbel geliefert und montiert, und in welchem Gebiet?",

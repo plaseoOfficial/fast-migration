@@ -43,6 +43,7 @@ const ROUTES: Array<{ path: string; priority: number }> = [
   { path: "/bueroeinrichtung/bueromoebel-nach-mass/", priority: 0.7 },
   { path: "/bueroeinrichtung/bueroschraenke-nach-mass/", priority: 0.7 },
   { path: "/bueroeinrichtung/konferenzraum-einrichten/", priority: 0.7 },
+  { path: "/bueroeinrichtung/konferenztisch-nach-mass/", priority: 0.7 },
   { path: "/gastronomieeinrichtung/", priority: 0.8 },
   { path: "/serienmoebel/", priority: 0.8 },
   { path: "/leitstellenmoebel/", priority: 0.8 },
