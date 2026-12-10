@@ -162,7 +162,8 @@ Plus die interne, nicht indexierte Showcase **`/library`**.
 
 - **Kontaktformular** (`/kontakt/`): Next.js Server Action `src/lib/actions/kontakt.ts` —
   serverseitige Validierung, Honeypot-Spamschutz, Versand via **Resend**
-  (`formular@mail.plaseo.de` → `anfrage@fast-systemmoebel.de`, Reply-To = Absender),
+  (Absender aus `KONTAKT_FROM_EMAIL`, Default `formular@mail.plaseo.de` →
+  `anfrage@fast-systemmoebel.de`, Reply-To = Absender),
   gebrandete HTML-Mail. Erfolgs-/Fehler-State im UI. **Live.**
 - **Analytics (beides live):**
   - **Vercel Analytics** (`<Analytics />` im Root-Layout, cookieless).
@@ -178,6 +179,7 @@ Plus die interne, nicht indexierte Showcase **`/library`**.
 |---|---|
 | `RESEND_API_KEY` | Mailversand Kontaktformular |
 | `KONTAKT_TO_EMAIL` | Empfänger (Default `anfrage@fast-systemmoebel.de`) |
+| `KONTAKT_FROM_EMAIL` | Absender (Default `Fast Systemmöbel <formular@mail.plaseo.de>`), muss zum Resend-Konto des Schlüssels passen |
 | `NEXT_PUBLIC_MATOMO_URL` / `NEXT_PUBLIC_MATOMO_SITE_ID` | Matomo |
 | `FEATURABLE_WIDGET_ID` | (optional) Live Google Reviews — aktuell leer |
 | `DATAFORSEO_AUTH` | (nur lokal) SEO-Datenchecks |

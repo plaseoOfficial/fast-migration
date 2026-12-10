@@ -27,7 +27,13 @@ const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
 /** Empfänger der Formular-Anfragen; per Env überschreibbar (z. B. fürs Testen). */
 const TO_EMAIL = process.env.KONTAKT_TO_EMAIL ?? "anfrage@fast-systemmoebel.de";
-const FROM_EMAIL = "Fast Systemmöbel <formular@mail.plaseo.de>";
+/**
+ * Absender der Formular-Mails; per Env überschreibbar. Muss zur Domain passen,
+ * die im Resend-Konto des gesetzten RESEND_API_KEY bestätigt ist. Ohne
+ * KONTAKT_FROM_EMAIL bleibt der bisherige Absender.
+ */
+const FROM_EMAIL =
+  process.env.KONTAKT_FROM_EMAIL ?? "Fast Systemmöbel <formular@mail.plaseo.de>";
 
 export async function sendeKontaktAnfrage(
   formData: FormData
