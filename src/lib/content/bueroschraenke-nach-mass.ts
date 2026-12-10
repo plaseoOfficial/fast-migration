@@ -59,7 +59,7 @@ export const bsIntroStats = {
   col1CtaHref: "#anfrage",
   col2Body:
     "Ihr Schrank entsteht in Espelkamp, in unserer eigenen Werkstatt. Soll gleich das ganze Büro neu werden? Dann kommt die [maßgefertigte Büroeinrichtung](/bueroeinrichtung/) aus derselben Hand.",
-  counterTarget: 72,
+  counterTarget: 81,
   counterDuration: 2000,
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",

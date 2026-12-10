@@ -1,8 +1,8 @@
 {
   "summary": {
-    "pagesBuilt": 48,
+    "pagesBuilt": 49,
     "pagesPlanned": 6,
-    "linksFound": 594,
+    "linksFound": 607,
     "partialExtraction": [
       "/"
     ],
@@ -214,6 +214,16 @@
           "inline": true,
           "allowed": true,
           "file": "src/lib/content/konferenzraum-einrichten.ts"
+        }
+      ],
+      "/bueroeinrichtung/konferenztisch-nach-mass/": [
+        {
+          "href": "https://publikationen.dguv.de/regelwerk/dguv-informationen/224/bueroraumplanung-hilfen-fuer-das-systematische-planen-und-gestalten-von-bueros",
+          "host": "publikationen.dguv.de",
+          "anchor": "DGUV Information 215-441 Büroraumplanung",
+          "inline": true,
+          "allowed": true,
+          "file": "src/lib/content/konferenztisch-nach-mass.ts"
         }
       ],
       "/ratgeber/holzarten-materialien-moebel/": [

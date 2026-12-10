@@ -56,7 +56,7 @@ export const wwIntroStats = {
   col1CtaHref: "#anfrage",
   col2Body:
     "Wer bei uns [maßgefertigte Wohnmöbel](/wohnmoebel-nach-mass/) bestellt, bekommt Korpusse und Fronten aus unserer Werkstatt in Espelkamp. Familie Fast führt den Meisterbetrieb, die zweite Generation arbeitet seit 2010 mit.",
-  counterTarget: 72,
+  counterTarget: 81,
   counterDuration: 2000,
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",

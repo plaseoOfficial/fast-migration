@@ -60,7 +60,7 @@ export const garIntroStats = {
   col1CtaHref: "#anfrage",
   col2Body:
     "Gefertigt wird in Espelkamp, mit PU-verleimten Kanten, die dem täglichen Flur-Alltag standhalten. Von der Beratung bis zur Montage haben Sie einen Ansprechpartner, nicht fünf. Mehr zum Prinzip lesen Sie bei unseren [maßgefertigten Einbauschränken](/einbauschraenke-nach-mass/).",
-  counterTarget: 72,
+  counterTarget: 81,
   counterDuration: 2000,
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",

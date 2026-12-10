@@ -57,7 +57,7 @@ export const regIntroStats = {
   col1CtaHref: "#anfrage",
   col2Body:
     "Jedes Regal entsteht bei uns in Espelkamp, mit fugenlos verschlossener PU-Kantenverleimung, feuchtigkeitsbeständig und stabil. Von der Beratung bis zur Montage kommt Ihr [maßgefertigtes Wohnmöbel](/wohnmoebel-nach-mass/) aus einer Hand, mit einem festen Ansprechpartner.",
-  counterTarget: 72,
+  counterTarget: 81,
   counterDuration: 2000,
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",

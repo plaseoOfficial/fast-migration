@@ -212,7 +212,7 @@ export const krWerkstatt = {
 export const krMass = {
   heading: "Wann lohnt sich ein Konferenztisch nach Maß?",
   intro:
-    "In drei Fällen lohnt sich ein Tisch nach Maß, im vierten tut es auch Serienware. Soll der Konferenzraum zum restlichen Büro passen, planen wir beides zusammen als [maßgefertigte Büroeinrichtung](/bueroeinrichtung/).",
+    "In drei Fällen lohnt sich ein [Konferenztisch nach Maß](/bueroeinrichtung/konferenztisch-nach-mass/), im vierten tut es auch Serienware. Soll der Konferenzraum zum restlichen Büro passen, planen wir beides zusammen.",
   segments: [
     {
       title: "Der Raum passt in kein Raster",

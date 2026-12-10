@@ -44,7 +44,7 @@ export const einbauIntroStats = {
   col1CtaHref: "#anfrage",
   col2Body:
     "Jede Front, jeder Korpus und jeder Auszug entsteht in unserer eigenen Fertigung in Espelkamp, wo auch alle unsere [individuellen Möbel](/moebel-nach-mass/) gefertigt werden. Kein Zwischenhändler, kein festes Rastermaß. Unsere Kanten verleimen wir mit PU-Technik, das verschließt sie fugenlos und feuchtigkeitsbeständig. Und Sie haben einen Ansprechpartner, von der ersten Beratung bis zur Montage.",
-  counterTarget: 72,
+  counterTarget: 81,
   counterDuration: 2000,
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",

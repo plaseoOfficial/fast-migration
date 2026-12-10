@@ -58,7 +58,7 @@ export const buchIntroStats = {
   col1CtaHref: "#anfrage",
   col2Body:
     "In Espelkamp fertigen wir jede Bücherwand selbst, mit fugenloser PU-Kantenverleimung, sauber und feuchtigkeitsbeständig verschlossen. Von der Beratung bis zur Montage bleibt es ein [maßgefertigtes Wohnmöbel](/wohnmoebel-nach-mass/) aus einer Hand.",
-  counterTarget: 72,
+  counterTarget: 81,
   counterDuration: 2000,
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",

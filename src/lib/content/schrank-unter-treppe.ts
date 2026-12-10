@@ -56,7 +56,7 @@ export const suIntroStats = {
   col1CtaHref: "#anfrage",
   col2Body:
     "Ein Schrank unter der Treppe lebt vom Verlauf der Stufen. Wir messen die Treppe an mehreren Punkten, erfassen jede Stufenhöhe und prüfen, ob die Ecken wirklich im rechten Winkel stehen. Aus diesen Werten fertigen wir Fronten und Korpus so, dass der Treppenschrank fugenlos an der Unterseite der Treppe anschließt. Kein toter Winkel, keine Passleiste, kein verschenkter Zentimeter.",
-  counterTarget: 72,
+  counterTarget: 81,
   counterDuration: 2000,
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",

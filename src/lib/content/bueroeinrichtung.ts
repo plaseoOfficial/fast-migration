@@ -45,7 +45,7 @@ export const bueroIntroStats = {
   col1CtaHref: "#anfrage",
   col2Body:
     "Beratung, Planung, Fertigung und Montage aus einer Hand, kein Abstimmen zwischen drei Gewerken. Sie sprechen mit den Leuten, die Ihre [Büromöbel nach Maß](/bueroeinrichtung/bueromoebel-nach-mass/) bauen.",
-  counterTarget: 72,
+  counterTarget: 81,
   counterDuration: 2000,
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",
@@ -121,7 +121,7 @@ export const bueroTypische = {
     {
       title: "Konferenz- & Besprechungstische nach Maß",
       description:
-        "Konferenztische nach Maß in der Größe Ihres Raums, mit integrierter Medientechnik und Anschlüssen für Strom und Daten. Stabil gebaut für den täglichen Einsatz im Besprechungsraum, vom kleinen Meetingpoint bis zur großen Tafel für die ganze Abteilung. Wie Sie den ganzen Raum planen, zeigt unser Ratgeber [Konferenzraum einrichten](/bueroeinrichtung/konferenzraum-einrichten/).",
+        "[Konferenztische nach Maß](/bueroeinrichtung/konferenztisch-nach-mass/) in der Größe Ihres Raums, mit integrierter Medientechnik und Anschlüssen für Strom und Daten. Stabil gebaut für den täglichen Einsatz im Besprechungsraum, vom kleinen Meetingpoint bis zur großen Tafel für die ganze Abteilung. Wie Sie den ganzen Raum planen, zeigt unser Ratgeber [Konferenzraum einrichten](/bueroeinrichtung/konferenzraum-einrichten/).",
     },
   ],
   row2: [

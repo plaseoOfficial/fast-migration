@@ -65,7 +65,7 @@ export const rtIntroStats = {
   col1CtaHref: "#anfrage",
   col2Body:
     "Jeden Raumteiler fertigen wir in unserer Werkstatt in Espelkamp, wie alle unsere [Wohnmöbel nach Maß](/wohnmoebel-nach-mass/). Seit 2010 packt bei Familie Fast die zweite Generation mit an.",
-  counterTarget: 72,
+  counterTarget: 81,
   counterDuration: 2000,
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",

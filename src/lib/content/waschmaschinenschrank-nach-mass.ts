@@ -71,7 +71,7 @@ export const wmsIntroStats = {
   col1CtaHref: "#anfrage",
   col2Body:
     "Jedes Teil fertigen wir im Familienbetrieb selbst, für genau eine Nische: Ihre. Soll es mehr werden als der Geräteverbau? Dann planen wir gern weiter bis zum kompletten [Hauswirtschaftsraum nach Maß](/hauswirtschaftsraum/).",
-  counterTarget: 72,
+  counterTarget: 81,
   counterDuration: 2000,
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",

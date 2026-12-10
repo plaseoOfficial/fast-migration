@@ -48,7 +48,7 @@ export const leitstellenIntroStats = {
   col1CtaHref: "#anfrage",
   col2Body:
     "Planung, Fertigung und Montage kommen aus einem Haus. Unsere eigenen Planer stimmen Möbel und Technik aufeinander ab, auf Wunsch liefern wir auch Technik, Stühle, Videowand und Akustik mit. Sie haben einen Ansprechpartner, vom ersten Gespräch bis zur Montage.",
-  counterTarget: 72,
+  counterTarget: 81,
   counterDuration: 2000,
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",

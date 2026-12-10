@@ -53,7 +53,7 @@ export const dsIntroStats = {
   col1CtaHref: "#anfrage",
   col2Body:
     "In unserer Werkstatt in Espelkamp verschließen wir die Kanten mit PU-Kantenverleimung, fugenlos und feuchtigkeitsbeständig, auch an spitzen Winkeln. Vom Aufmaß bis zur Montage bleibt es eine [maßgefertigte Küche vom Tischler](/kuechen-nach-mass/).",
-  counterTarget: 72,
+  counterTarget: 81,
   counterDuration: 2000,
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",

@@ -101,7 +101,7 @@ export const ladenIntroStats = {
   col1CtaHref: "#anfrage",
   col2Body:
     "Vom einzelnen Empfangstresen bis zur schlüsselfertigen Shopkonzeption bekommen Sie alles aus einer Hand: Beratung, 3D-Planung, Fertigung, baulichen Innenausbau, Beleuchtung und Montage. Sie sprechen dabei mit den Leuten, die Ihre Theke später auch bauen, und vermitteln nicht zwischen Händler, Hersteller und Monteur.",
-  counterTarget: 72,
+  counterTarget: 81,
   counterDuration: 2000,
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",

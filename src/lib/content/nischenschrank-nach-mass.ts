@@ -53,7 +53,7 @@ export const nsIntroStats = {
   col1CtaHref: "#anfrage",
   col2Body:
     "Als Meisterbetrieb in Familienhand fertigen wir in Espelkamp jedes Teil in der eigenen Werkstatt. Planung, Fertigung und Montage bleiben bei uns. Die Übersicht über [alle Einbauschränke nach Maß](/einbauschraenke-nach-mass/) zeigt weitere Bauformen.",
-  counterTarget: 72,
+  counterTarget: 81,
   counterDuration: 2000,
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",

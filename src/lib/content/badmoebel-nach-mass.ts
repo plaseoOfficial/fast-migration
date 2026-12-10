@@ -48,7 +48,7 @@ export const badIntroStats = {
   col1CtaHref: "#anfrage",
   col2Body:
     "Jede Front, jeder Korpus, jeder Auszug entsteht in unserer eigenen Werkstatt in Espelkamp, wo alle unsere [Möbel nach Maß](/moebel-nach-mass/) gebaut werden. Kein Zwischenhändler, kein festes Rastermaß. Die Schnittkanten verleimen wir mit PU-Technik, fugenlos und feuchtigkeitsbeständig. Im Bad zählt genau das: Spritzwasser und Wasserdampf arbeiten dort jeden Tag an den Möbeln.",
-  counterTarget: 72,
+  counterTarget: 81,
   counterDuration: 2000,
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",
