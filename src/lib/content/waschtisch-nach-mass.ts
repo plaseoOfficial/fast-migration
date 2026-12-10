@@ -61,7 +61,7 @@ export const wtIntroStats = {
   col1CtaHref: "#anfrage",
   col2Body:
     "Jede Platte entsteht bei uns in Espelkamp, von der PU-verleimten Kante bis zur Oberfläche. Von der Beratung bis zur Montage bleibt ein Ansprechpartner für Sie zuständig. Stauraum abseits des Waschplatzes schafft ein [Badschrank nach Maß](/badmoebel-nach-mass/badschrank-nach-mass/). Ihr Waschtisch gehört zu unseren [maßgefertigten Badmöbeln](/badmoebel-nach-mass/).",
-  counterTarget: 72,
+  counterTarget: 81,
   counterDuration: 2000,
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",

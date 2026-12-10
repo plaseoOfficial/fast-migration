@@ -61,7 +61,7 @@ export const dachIntroStats = {
   col1CtaHref: "#anfrage",
   col2Body:
     "Ein Schrank für die Dachschräge lebt vom Winkel. Aus Kniestockhöhe und Schrägenwinkel fertigen wir Fronten und Korpus, die fugenlos an der Schräge anschließen. Keine Passleiste, kein verschenkter Zentimeter.",
-  counterTarget: 72,
+  counterTarget: 81,
   counterDuration: 2000,
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",

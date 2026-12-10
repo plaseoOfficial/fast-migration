@@ -62,7 +62,7 @@ export const bsIntroStats = {
   col1CtaHref: "#anfrage",
   col2Body:
     "Jedes Teil fertigen wir selbst in Espelkamp, von der PU-verleimten Kante bis zur Front. Den passenden [Waschtischunterschrank nach Maß](/badmoebel-nach-mass/waschtischunterschrank-nach-mass/) am Becken und die [Waschtischplatte nach Maß](/badmoebel-nach-mass/waschtisch-nach-mass/) planen wir auf Wunsch gleich mit. Ihr Badschrank gehört zu unseren [maßgefertigten Badmöbeln](/badmoebel-nach-mass/).",
-  counterTarget: 72,
+  counterTarget: 81,
   counterDuration: 2000,
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",

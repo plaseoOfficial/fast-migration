@@ -58,7 +58,7 @@ export const bmIntroStats = {
   col1CtaHref: "#anfrage",
   col2Body:
     "In Espelkamp fertigen wir jedes Teil selbst, mit PU-Kantenverleimung, fugenlos und feuchtigkeitsbeständig. Von der Beratung bis zur Montage bleibt alles Teil Ihrer [Büroeinrichtung](/bueroeinrichtung/) aus einer Hand.",
-  counterTarget: 72,
+  counterTarget: 81,
   counterDuration: 2000,
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",

@@ -61,7 +61,7 @@ export const klIntroStats = {
   col1CtaHref: "#anfrage",
   col2Body:
     "Jedes Teil fertigen wir selbst in Espelkamp, von der PU-verleimten Kante bis zur Front. Ein Ansprechpartner bleibt von der Beratung bis zur Montage Ihr Kontakt. Ihr Kleiderschrank gehört zu unseren [Einbauschränken nach Maß](/einbauschraenke-nach-mass/).",
-  counterTarget: 72,
+  counterTarget: 81,
   counterDuration: 2000,
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",

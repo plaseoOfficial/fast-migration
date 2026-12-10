@@ -48,7 +48,7 @@ export const wohnIntroStats = {
   col1CtaHref: "#anfrage",
   col2Body:
     "Jede Front und jeder Korpus entsteht in unserer eigenen Werkstatt in Espelkamp, wo alle [Möbel nach Maß](/moebel-nach-mass/) von Fast gebaut werden. Die Schnittkanten verschließen wir fugenlos mit PU-Kantenverleimung. Das bleibt feuchtigkeitsbeständig und hält, was der Alltag ihm zumutet.",
-  counterTarget: 72,
+  counterTarget: 81,
   counterDuration: 2000,
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",

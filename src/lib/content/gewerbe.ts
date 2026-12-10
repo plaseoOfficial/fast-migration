@@ -48,7 +48,7 @@ export const gewerbeIntroStats = {
   col2Title: "Planung bis Montage",
   col2Body:
     "Wir begleiten Sie vollständig: Analyse vor Ort, technische Planung, Fertigung auf modernsten Homag-Systemen und saubere Montage. Für Sie bedeutet das: Ein Ansprechpartner, klare Prozesse, verlässliche Termine.",
-  counterTarget: 72,
+  counterTarget: 81,
   counterDuration: 2000,
   counterUnit: "K",
   counterPlus: "+",

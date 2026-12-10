@@ -60,7 +60,7 @@ export const bkIntroStats = {
   col1CtaHref: "#anfrage",
   col2Body:
     "Planung, Fertigung und Montage bleiben in einer Hand: bei Familie Fast, als Meisterbetrieb in Espelkamp. Jedes Teil Ihrer Ankleide entsteht in unserer Werkstatt. Was wir sonst bauen, zeigt die Übersicht über [alle Einbauschränke nach Maß](/einbauschraenke-nach-mass/).",
-  counterTarget: 72,
+  counterTarget: 81,
   counterDuration: 2000,
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",

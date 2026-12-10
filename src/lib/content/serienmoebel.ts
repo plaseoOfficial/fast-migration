@@ -55,7 +55,7 @@ export const serienIntroStats = {
   col1CtaHref: "#anfrage",
   col2Body:
     "Von der Musterfreigabe bis zur Auslieferung kommt alles aus einer Hand: Arbeitsvorbereitung, Fertigung, Qualitätskontrolle und Lieferung. Sie haben einen festen Ansprechpartner und beschaffen identische Möbel in kleinen wie großen Stückzahlen, ohne mehrere Lieferanten zu koordinieren.",
-  counterTarget: 72,
+  counterTarget: 81,
   counterDuration: 2000,
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",

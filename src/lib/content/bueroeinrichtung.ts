@@ -45,7 +45,7 @@ export const bueroIntroStats = {
   col1CtaHref: "#anfrage",
   col2Body:
     "Beratung, Planung, Fertigung und Montage aus einer Hand, kein Abstimmen zwischen drei Gewerken. Sie sprechen mit den Leuten, die Ihre [Büromöbel nach Maß](/bueroeinrichtung/bueromoebel-nach-mass/) bauen.",
-  counterTarget: 72,
+  counterTarget: 81,
   counterDuration: 2000,
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",

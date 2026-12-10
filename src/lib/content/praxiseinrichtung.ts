@@ -50,7 +50,7 @@ export const praxisIntroStats = {
   col1CtaHref: "#anfrage",
   col2Body:
     "Vom einzelnen Anmeldetresen bis zur kompletten Praxis bekommen Sie alles aus einer Hand: Beratung, Aufmaß, 3D-Planung, Fertigung und Montage, ohne Subunternehmer.",
-  counterTarget: 72,
+  counterTarget: 81,
   counterDuration: 2000,
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",

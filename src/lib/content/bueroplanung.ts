@@ -57,7 +57,7 @@ export const bpIntroStats = {
   col1CtaHref: "#anfrage",
   col2Body:
     "Beratung, Planung, Fertigung und Montage laufen bei uns zusammen. Sie sprechen mit den Leuten, die Ihr Büro planen und bauen, im Rahmen der [Büroeinrichtung](/bueroeinrichtung/) nach Maß.",
-  counterTarget: 72,
+  counterTarget: 81,
   counterDuration: 2000,
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",

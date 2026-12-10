@@ -55,7 +55,7 @@ export const boutiqueIntroStats = {
   col1CtaLabel: "Boutique-Einrichtung anfragen",
   col1CtaHref: "#anfrage",
   col2Body: "Jedes Teil bauen wir selbst, ohne Subunternehmer. Vom Aufmaß bis zur Montage haben Sie einen Ansprechpartner. Für eine zweite Filiale fertigen wir die Einrichtung noch einmal.",
-  counterTarget: 72,
+  counterTarget: 81,
   counterDuration: 2000,
   counterSuffix: "K+",
   col3Title: "gefertigte Einzelteile",
